@@ -5,8 +5,17 @@ _This page is under construction I will add more content later_
 If you want play in multiplayer in MMVS the host should open his ports 7777 or do a redirect to the ports 7777. 
 - Example (https://www.youtube.com/watch?v=jfSLxs40sIw)
 - Example with my own:
-
 <img src="https://user-images.githubusercontent.com/7216958/154976344-ea492156-61a2-4927-bcb3-2dd6d113511c.jpg" width="80%" height="80%">
+
+For host you can start a game with several players.
+
+<img src="https://user-images.githubusercontent.com/7216958/155290921-186fc3dd-80ca-4d0a-8d32-5ceb26690436.png" width="50%" height="50%">
+
+Or start an dedicated server with comande line
+```
+MacroMicroVRServiceServer.exe -log
+```
+
 
 ## Vlan Join/Host
 
