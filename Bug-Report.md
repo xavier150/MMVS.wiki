@@ -9,8 +9,7 @@ _This page is under construction I will add more content later_
 
 ### The game start and you can play but you found bugs?
 
-You can see the current issues and open a new one here: https://github.com/xavier150/MMVS/issues
-- Please add info how reproduct the bug
-- If you add images or video compress it
+You can see the current issues and open a new one here: [Game issues](https://github.com/xavier150/MMVS/issues)
+Please add info how reproduct the bug. You can add images direclty in the issues. If you add images or video please compress it.
 
 For compress video you can use [Veed.io](https://www.veed.io/video-compressor)
