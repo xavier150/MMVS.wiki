@@ -11,7 +11,8 @@ For host you can start a game with several players.
 
 <img src="https://user-images.githubusercontent.com/7216958/155290921-186fc3dd-80ca-4d0a-8d32-5ceb26690436.png" width="50%" height="50%">
 
-Or start an dedicated server with comande line
+Or start an dedicated server with comande line.
+That for hosting a server without having the full game running in the background.
 ```
 MacroMicroVRServiceServer.exe -log
 ```
