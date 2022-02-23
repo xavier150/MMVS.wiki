@@ -1,3 +1,5 @@
+_This page is under construction I will add more content later_
+
 ## IP Join/Host
 
 If you want play in multiplayer in MMVS the host should open his ports 7777 or do a redirect to the ports 7777. 
