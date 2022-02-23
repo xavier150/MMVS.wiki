@@ -12,3 +12,5 @@ _This page is under construction I will add more content later_
 You can see the current issues and open a new one here: https://github.com/xavier150/MMVS/issues
 - Please add info how reproduct the bug
 - If you add images or video compress it
+
+For compress video you can use [Veed.io](https://www.veed.io/video-compressor)
