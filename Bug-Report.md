@@ -10,7 +10,8 @@ _This page is under construction I will add more content later_
 ### The game start and you can play but you found bugs?
 
 You can see the current issues and open a new one here: [Game issues](https://github.com/xavier150/MMVS/issues)
-Please add info how reproduct the bug.
+
+Please add info how reproduct the it.
 
 You can add images direclty in the issues. If you add images or video please compress it.
 
