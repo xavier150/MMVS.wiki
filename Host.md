@@ -1,6 +1,6 @@
 _This page is under construction I will add more content later_
 
-## IP Join/Host
+## IP Join/Host (Recommend)
 
 If you want play in multiplayer in MMVS the host should open his ports 7777 or do a redirect to the ports 7777. 
 - Example (https://www.youtube.com/watch?v=jfSLxs40sIw)
@@ -18,6 +18,6 @@ MacroMicroVRServiceServer.exe -log
 ```
 
 
-## Vlan Join/Host
+## Vlan Join/Host (Not recommend)
 
 You can also use a Virtual Private Network (VPN) or VLAN like Hamachi, Tunngle or Evolve. Example (https://www.youtube.com/watch?v=nQfPh4GXMu8).
