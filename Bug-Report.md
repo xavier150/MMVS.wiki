@@ -1,4 +1,4 @@
-## Report a bug
+# Report a bug
 _This page is under construction I will add more content later_
 
 ## Bug Report
