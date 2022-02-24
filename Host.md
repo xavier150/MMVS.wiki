@@ -1,4 +1,4 @@
-## Host a game in multiplayer
+# Host a game in multiplayer
 _This page is under construction I will add more content later_
 
 ## IP Join/Host (Recommend)
