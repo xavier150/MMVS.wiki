@@ -14,6 +14,8 @@ For host you can start a game with several players.
 
 Or start an dedicated server with comande line.
 That for hosting a server without having the full game running in the background.
+
+_Note: This don't work for the moment, wait the next version._
 ```
 MacroMicroVRServiceServer.exe -log
 ```
