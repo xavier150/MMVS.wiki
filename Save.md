@@ -1,5 +1,6 @@
 # Games files and saves
-And if you want reset the remove the folder:
+
+If you want reset the remove the folder:
 `
 %LOCALAPPDATA%\MacroMicroVrService\
 `
