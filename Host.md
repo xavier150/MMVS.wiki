@@ -61,7 +61,8 @@ like here -> [IP]:[ExternalPort] == 89.00.000.202.7777
 ![Join](https://user-images.githubusercontent.com/7216958/159604399-161df4c5-0d2a-4624-bb3b-c15665f0e1fd.jpg)
 
 If that don't work you can try another external port in the router configuration but don't forget to restart the router for apply the change.  
-If that work have fun! :D
+If that work: have fun! :D  
+![BobAndLenon](https://user-images.githubusercontent.com/7216958/159607279-443ee34f-59bf-4166-b06f-acab6cc5b348.jpg)
 
 ## Vlan Join/Host (Not recommend)
 
