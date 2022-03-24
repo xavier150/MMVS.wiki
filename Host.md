@@ -59,6 +59,7 @@ For know your public adress ip check here: https://www.bleuraven.fr/ipv4/
 Now your friend can join you with your address ip and the external port. 
 like here -> [IP]:[ExternalPort] == 89.00.000.202.7777
 ![Join](https://user-images.githubusercontent.com/7216958/159604399-161df4c5-0d2a-4624-bb3b-c15665f0e1fd.jpg)
+Warning: the host and clients need use the same version!
 
 If that don't work you can try another external port in the router configuration but don't forget to restart the router for apply the change.  
 If that work: have fun! :D  
