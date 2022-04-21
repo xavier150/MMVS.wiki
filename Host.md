@@ -48,7 +48,7 @@ This is useful to let the server run without having the full game running in the
 For this you need open the file "MacroMicroVRServiceServer.exe" with comande line.
 
 ```
-MacroMicroVRServiceServer.exe -log
+MacroMicroVRServiceServer.exe -log -unattended
 ```
 
 ## Join an server
