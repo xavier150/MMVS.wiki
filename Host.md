@@ -40,10 +40,10 @@ Ok that done! Now you need restart your home router for apply the changes.
 Now that you open the ports 7777 you can host a server!
 
 ## Host a server
-For host a server you just nee start the game with several players.  
+For host a server you just neeD start the game with several players.  
 <img src="https://user-images.githubusercontent.com/7216958/155290921-186fc3dd-80ca-4d0a-8d32-5ceb26690436.png" width="50%" height="50%">
 
-You can also host an dedicated server. _Note: This don't work for the moment, wait the next version._
+But you can also host an dedicated server.
 This is useful to let the server run without having the full game running in the background. and it is possible to join your own server 
 For this you need open the file "MacroMicroVRServiceServer.exe" with comande line.
 
