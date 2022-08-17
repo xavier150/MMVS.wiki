@@ -1,24 +1,11 @@
-_This page is under construction I will add more content later_
-You have a problem with the game, Like crash or the game don't start?
+You have a issue with the game?
+- The game don't start,
+- Crash,
+- Stuck on blackj screen...
 
-### System Requirements.
-_I will move this on another page later_
-
-|VR Minimum| VR Recommend|
-|---|---|
-|Requires a 64-bit processor and operating system|Requires a 64-bit processor and operating system|
-|OS: Windows 10||
-|Processor: Core i5-7500 / Ryzen 5 1600||
-|Memory: 16 GB RAM||
-|Graphics: GTX 1080 / RX Vega-64||
-
-|Desktop Minimum| Desktop Recommend|
-|---|---|
-|Requires a 64-bit processor and operating system|Requires a 64-bit processor and operating system|
-|OS: Windows 10||
-|Processor: ...||
-|Memory: ...||
-|Graphics: ...||
+### Bases
+- Please first check the System requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
+- Install your drivers
 
 ### Corrupted file
 The MacroMicroVRService.exe must have a talon icon -> If not try to redownload the .zip file
