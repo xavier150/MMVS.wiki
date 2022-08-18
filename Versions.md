@@ -11,6 +11,6 @@ Exemple for v0.4.0.1 - Alpha.
 ***
 
 
-- **Pre-Alphas** are unstable versions meant to be tested privatly and to receive feedback, to look for bugs and glitches, etc. These versions aren’t to be released to the public. I am currently using v0.4.0 - Pre Alpha 15 to this purpose.
+- **Pre-Alphas** are unstable versions meant to be tested privatly and to receive feedback, to look for bugs and glitches, etc. These versions aren’t to be released to the public.
 - **Alphas** are more stable versions with elements that shall be added. May contain bugs, but is playable. The game also is not at its finished state and more features and content are planned.
 - **Betas** are near-finished game versions where no big update is planned. The game is on its final development phases.
