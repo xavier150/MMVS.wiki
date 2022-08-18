@@ -9,7 +9,9 @@ Game tester that not just start the game do a quick test and go away. If you wan
 
 Game tester may be fun but in the most case that but it gets repetitive and mind-numbing after a while. 
 You're not even playing the game you're just testing the same thing over and over again.
-The builds I will send you are not friendly user and may has lot of bugs, it won't be a fun game.
+
+There's a lot of different ways to test the game and report the bugs.
+You can take screenshot, record video, write a list of bug and show how reproduce it etc.
 
 ## I'm volunteer for become a game tester of MMVS!
 Ok but wait:
