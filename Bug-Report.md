@@ -1,14 +1,17 @@
-You have a issue with the game?
-- The game don't start,
-- Crash,
-- Stuck on blackj screen...
+Are you having an issue with the game such as...
 
-### Bases
-- Please first check the System requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
-- Install your drivers
+- The game doesn't start
+- Crash
+- Stuck on black screen
+- Other issues
+
+First try the following
+
+- Check your system requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
+- Update your drivers
 
 ### Corrupted file
-The MacroMicroVRService.exe must have a talon icon -> If not try to redownload the .zip file
+The MacroMicroVRService.exe must have a talon icon -> If not try to redownload the .zip file.
 
 ### No DLL
 Install the UE4PrereqSetup_x64.exe in folder MacroMicroVRService\Engine\Extras\Redist\en-us\UE4PrereqSetup_x64.exe
@@ -16,5 +19,6 @@ Install the UE4PrereqSetup_x64.exe in folder MacroMicroVRService\Engine\Extras\R
 ### Report a bug?
 You can see the current issues and open a new one here: [Game issues](https://github.com/xavier150/MMVS/issues)
 
-Please add info how reproduct the it.
-You can add images direclty in the issues. If you add images or video please compress it. For compress video you can use [Veed.io](https://www.veed.io/video-compressor)
+Please add info on how to reproduce it.   
+You can add images directly onto the issues. If you add images or video please compress it.   
+For compressing video you can use [Veed.io](https://www.veed.io/video-compressor)
