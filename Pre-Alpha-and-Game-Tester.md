@@ -11,8 +11,8 @@ If I do a build focus on the locomotion beta tester need do several jumps or swi
 Ok but wait:
 - Game tester for MMVS it's a time-consuming and unpaid job. 
 - You will have to work remotely from home or a compatible computer.
+- I need you to be available and take the time to test each build I send.
 - The build I will send you are not friendly user and may has lot of bugs, it won't be a fun game.
-- I need someone available who would be able to take the time to test each build I send.
 
 
 I hope you understand that. so be voluntary only if you can and really want to.  
