@@ -4,3 +4,5 @@ You can found more informations in the [accessibility page (Google doc)](https:/
 
 ### Volunteers
 The written translation of the game is done by volunteers. Said volunteers will be given several participatory spreadsheets, sorted by topics, with the original text (localizable texts) and the translation to be completed.
+I mainly work with the volunteers using PO Editor.
+![Translate](https://user-images.githubusercontent.com/7216958/185395077-b2ed1ad3-c961-49fd-aa6c-135b1d7854a9.jpg)
