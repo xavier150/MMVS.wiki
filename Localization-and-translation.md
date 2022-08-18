@@ -52,7 +52,7 @@ If you need some tech info you can ask me or see the Unreal engine Doc: [Unreal 
 
 
 ## I'm volunteer for the tranlsation of MMVS!
-Translation it's a time-consuming and unpaid job so be voluntary only if you can and really want to.  
+Translation for MMVS it's a time-consuming and unpaid job so be voluntary only if you can and really want to.  
 Of course, by being a translator, you give up the rights of the edited text so I can use your translation in Macro Micro VR Service game.  
 Translators will be credited in the game’s credits, if their translation was not sent anonymously.  
 Sometime I will send you Pre Alpha build for test the result of the translation.
