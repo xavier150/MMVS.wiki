@@ -1,9 +1,12 @@
-- [Report a bug](https://github.com/xavier150/MMVS/wiki/Bug-Report)
+
 - [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
 - [Host a game in multiplayer](https://github.com/xavier150/MMVS/wiki/Host)
 - [Note about v0.4.0 Alpha](https://github.com/xavier150/MMVS/wiki/v0.4.0-Alpha)
 - [Games files and saves](https://github.com/xavier150/MMVS/wiki/Save)
 - [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
+- Bugs and suggestions
+  - [Report a bug](https://github.com/xavier150/MMVS/wiki/Bug-Report)
+  - [Submit a suggestion](https://github.com/xavier150/MMVS/wiki/Suggestion)
 - Volunteer and job
   - [Translator](https://github.com/xavier150/MMVS/wiki/Translator)
   - [Game Tester](https://github.com/xavier150/MMVS/wiki/Game-Tester)
