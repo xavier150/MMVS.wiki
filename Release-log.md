@@ -1,4 +1,4 @@
-_This page is under construction I will add more content later_
+For more info about the Game version names check this page: [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
 
 ### Release log
 - [v0.4.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLog/v0.4.2_Alpha.md)
