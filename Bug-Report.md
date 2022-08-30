@@ -17,7 +17,7 @@ The MacroMicroVRService.exe must have a talon icon -> If not try to redownload t
 Install the UE4PrereqSetup_x64.exe in folder MacroMicroVRService\Engine\Extras\Redist\en-us\UE4PrereqSetup_x64.exe
 
 ### Report a bug?
-You can see the current issues and open a new one here: [Game issues](https://github.com/xavier150/MMVS/issues)
+You can see the current suggestions and issues and open a new one here: [Game issues](https://github.com/xavier150/MMVS/issues)
 
 Please add info on how to reproduce it.   
 You can add images directly onto the issues. If you add images or video please compress it.   
