@@ -2,7 +2,7 @@
 MMVS allow you to use generic non-debug Unreal Engine commands and custom commands from the game.  
 Press R for open debug menu and enter commands.
 
-If you know useful commands you can ask me to add new ones
+If you know useful commands you can ask me to add new ones or to complete those already present!
 
 ## MMVS commands
 
@@ -14,9 +14,10 @@ Command | Default | Use/effect
 
 Command | Default | Use/effect
 -- | -- | --
-??? | 1.0 | Set character scale
-??? | -- | Spawn Cobble character
-??? | -- | Spawn Talas character
+??? | ??? | Activate cheat mode
+??? | 1.0 | Set character scale (Need cheat mode activated)
+??? | -- | Spawn Cobble character (Need cheat mode activated)
+??? | -- | Spawn Talas character (Need cheat mode activated)
 
 ## Unreal Engine commands
 
