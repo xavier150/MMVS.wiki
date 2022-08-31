@@ -14,7 +14,7 @@ Command | Default | Use/effect
 
 Command | Default | Use/effect
 -- | -- | --
-??? | ??? | Activate cheat mode
+EnableCheats | 0 | Activate cheat mode
 ??? | 1.0 | Set character scale (Need cheat mode activated)
 ??? | -- | Spawn Cobble character (Need cheat mode activated)
 ??? | -- | Spawn Talas character (Need cheat mode activated)
@@ -45,5 +45,8 @@ Stat Levels |   | From the description: "Displays level streaming info".
 Stat Unit |   | Activating it shows a small readout of various statistics including Frame time (1000/Frame time = FPS), Game time (1000/Game time = UPS), Draw time (unknown), GPU time (unknown), RHIT time (unknown) and whether or not DynRes is supported (use unknown).
 t.MaxFPS [number] | 0 | Sets the maximum framerate to any value, other than the options in video settings. 0 makes the framerate unlimited.
 
-More détail here:
-[Satisfactory game console]https://satisfactory.fandom.com/wiki/Console
+More here:
+- [Satisfactory game console](https://satisfactory.fandom.com/wiki/Console)
+- [Stat Commands](https://docs.unrealengine.com/5.0/en-US/stat-commands-in-unreal-engine/)
+- [Audio Console Commands](https://docs.unrealengine.com/5.0/en-US/audio-console-commands-in-unreal-engine/)
+- [Console Commands For Network Debugging](https://docs.unrealengine.com/5.0/en-US/console-commands-for-network-debugging-in-unreal-engine/)
