@@ -1,6 +1,6 @@
 ### Console Variables and Command.
-
-MMVS allow you to use generic non-debug Unreal Engine Commands
+MMVS allow you to use generic non-debug Unreal Engine commands and custom commands from the game.
+Press R for open debug menu and enter commands.
 
 ## MMVS commands
 
