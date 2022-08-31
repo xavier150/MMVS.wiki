@@ -14,7 +14,7 @@ Command | Default | Use/effect
 
 Command | Default | Use/effect
 -- | -- | --
-EnableCheats [0/1] | 0 | Activate cheat mode
+EnableCheats [0/1] | 0 | Activate cheat mode or disable cheat mode
 ChangeSize [Number] | 1.0 | Changes your size. (Need cheat mode activated)
 ??? | -- | Spawn Cobble character (Need cheat mode activated)
 ??? | -- | Spawn Talas character (Need cheat mode activated)
