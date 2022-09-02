@@ -28,9 +28,11 @@ Extacted content is the game folder. You can extact it in your Desktop or Downlo
 
 - Then type `sh ./MacroMicroVRService.sh` to execute the file and run the game!
 
-
-# Mac OS
+# Quest 2
 Not yet supported.
 
-# Quest 2
+# Steam Deck
+Not yet supported.
+
+# Mac OS
 Not yet supported.
