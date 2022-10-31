@@ -16,8 +16,8 @@ Command | Default | Use/effect
 -- | -- | --
 EnableCheats [0/1] | 0 | Activate cheat mode or disable cheat mode
 ChangeSize [Number] | 1.0 | Changes your size. (Need cheat mode activated)
-??? | -- | Spawn Cobble character (Need cheat mode activated)
-??? | -- | Spawn Talas character (Need cheat mode activated)
+summon b_micro_character_c| -- | Spawn Cobble character (Need cheat mode activated)
+summon b_macro_character_c | -- | Spawn Talas character (Need cheat mode activated)
 
 ## Unreal Engine commands
 
