@@ -22,5 +22,10 @@ Or press Windows + R and type `%LOCALAPPDATA%\MacroMicroVrService\` for open the
 - Hard configs files are stored in `Saved\Config\Linux`
 
 ### Actions
-- If you want reset the full game saved file rename the folder `Saved` to `Saved_old`
-- If you want remove the full game saved file remove the folder `Saved`
+- If you want reset the full game saved files rename the folder `Saved` to `Saved_old`
+- If you want remove the full game saved files remove the folder `Saved`
+
+### Info
+V0.4.1.1 and older version no longer support the new save structure used in v0.4.2 and new version.
+So a save edited in v0.4.2 and new version will crash the game in v0.4.1.1 and older version.
+You will have to reset or remove the full game saved files.
