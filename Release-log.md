@@ -2,6 +2,9 @@ For more info about the Game version names check this page: [Versions](https://g
 
 ### Release log
 
+  - [v0.4.4 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.4_Alpha.md)
+  - [v0.4.3.4 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.3.4_Alpha.md)
+  - [v0.4.3.3 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.3.3_Alpha.md)
   - [v0.4.3.2 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.3.2_Alpha.md)
   - [v0.4.3.1 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.3.1_Alpha.md)
   - [v0.4.3 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLog/v0.4.3_Alpha.md)
