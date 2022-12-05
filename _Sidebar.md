@@ -1,5 +1,8 @@
 - [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
 - [Download and installation](https://github.com/xavier150/MMVS/wiki/Download-and-installation)
+  - [Windows](https://github.com/xavier150/MMVS/wiki/Download-and-installation-(Windows))  
+  - [Linux](https://github.com/xavier150/MMVS/wiki/Download-and-installation-(Linux))  
+  - [Steam Deck](https://github.com/xavier150/MMVS/wiki/Download-and-installation-(Steam-Deck))  
 - [Host a game in multiplayer](https://github.com/xavier150/MMVS/wiki/Host)
 - [Note about v0.4.0 Alpha](https://github.com/xavier150/MMVS/wiki/v0.4.0-Alpha)
 - [Games files and saves](https://github.com/xavier150/MMVS/wiki/Save)
