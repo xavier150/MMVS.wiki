@@ -2,8 +2,7 @@
 Warning Steam Deck is not fully supported!
 - First you need switch to desktop mode.  
 Steam button -> Power -> Switch to Desktop  
-![AddToSteam](https://user-images.githubusercontent.com/7216958/205541725-59875225-b692-42b3-a2fa-7d341451d30a.gif)(Gif)
-
+![SwitchToDesktopMode](https://user-images.githubusercontent.com/7216958/205541759-20e69ddf-9814-4c8c-aea0-dc49e5c1411f.gif)(Gif)
 
 - Download the game on Patreon post or previous versions on the [Game Site](https://www.bleuraven.fr/mmvs/)  
 Be careful to download the game build Linux and not the dedicated server.
@@ -17,7 +16,7 @@ Extacted content is the game folder. You can extact it in your Desktop or Downlo
 
 
 - Still in desktop mode add MMVS as "Non-Steam Game" in steam app.  
-![SwitchToDesktopMode](https://user-images.githubusercontent.com/7216958/205541759-20e69ddf-9814-4c8c-aea0-dc49e5c1411f.gif)(Gif)
+![AddToSteam](https://user-images.githubusercontent.com/7216958/205541725-59875225-b692-42b3-a2fa-7d341451d30a.gif)(Gif)
 
 
 - Now back to game mode using the icon "Return to gaming mode" or restart your Steam Deck.  
