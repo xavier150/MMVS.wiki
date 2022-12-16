@@ -4,13 +4,7 @@ Press R for open debug menu and enter commands.
 
 If you know useful commands you can ask me to add new ones or to complete those already present!
 
-## MMVS commands
-
-Command | Default | Use/effect
--- | -- | --
-??? | 0 | Show mirror priority debug
-
-## Useful commands
+## Cheat commands
 
 Command | Default | Use/effect
 -- | -- | --
