@@ -9,9 +9,15 @@ If you know useful commands you can ask me to add new ones or to complete those 
 Command | Default | Use/effect
 -- | -- | --
 EnableCheats [0/1] | 0 | Activate cheat mode or disable cheat mode
-ChangeSize [Number] | 1.0 | Changes your size. (Need cheat mode activated)
-summon b_micro_character_c| -- | Spawn Cobble character (Need cheat mode activated)
-summon b_macro_character_c | -- | Spawn Talas character (Need cheat mode activated)
+SetPlayerScale[Number] | 1.0 | Set the player's scale. (Need cheat mode activated)
+SpawnCobbleCharacter | -- | Spawn Cobble character (Need cheat mode activated)
+SpawnTalasCharacter | -- | Spawn Talas character (Need cheat mode activated)
+
+## Debug commands
+
+Command | Default | Use/effect
+-- | -- | --
+ShowBestPlanarReflection[0/1] | 0 | Show the chosen planar reflection.
 
 ## Unreal Engine commands
 
