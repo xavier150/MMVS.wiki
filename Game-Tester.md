@@ -22,5 +22,7 @@ Ok but wait:
 I hope you understand that. so be voluntary only if you can and really want to.  
 If you read all this doc and still want be part of the Game Tester team, contact me on discord or at [xavierloux.loux@gmail.com](mailto:xavierloux.loux@gmail.com) 
 
+For the moment I'm looking for VR game testers.
+
 ## I want be a pay game tester of MMVS
 Please read the [job page](https://www.bleuraven.fr/job).
