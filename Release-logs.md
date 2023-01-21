@@ -1,6 +1,6 @@
 For more info about the Game version names check this page: [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
 
-### Release log
+### Release logs
 
   - [v0.4.4 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.4_Alpha.md)
   - [v0.4.3.4 - Alpha](https://github.com/xavier150/MMVS/edit/main/ReleaseLog/v0.4.3.4_Alpha.md)
