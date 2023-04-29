@@ -4,4 +4,4 @@ In MMVS game I credit the Supporter users for their support. I capitalize the na
 * If you don't want to be credited, contact me!
 * If you see something wrong like you should be credited but you are not in the list, contact me!
 
-You can contact me on Patreon Site, Discord, Telegram or Email.
+You can contact me on Support Site, Discord, Telegram or Email.
