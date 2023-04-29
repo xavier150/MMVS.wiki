@@ -1,7 +1,19 @@
-In MMVS game I credit the Supporter users for their support. I capitalize the names and crop names bigger than 24 characters so if you need to update your name, do it on the the supporter website.
+In the game Macro Micro VR Service (MMVS), the supporters name are credited in the game in the credit page.
+Supporters are those who pay to support the project or have early access updates.
 
-* If you don't want to use the Patreon name and use another name, contact me!
-* If you don't want to be credited, contact me!
-* If you see something wrong like you should be credited but you are not in the list, contact me!
+If you are supporter keep in mind: 
+- The name will be capitalized 
+- The name will be cropped if it exceeds 24 characters. 
 
-You can contact me on Support Site, Discord, Telegram or Email.
+If needed, Please update your name on the support site:  
+- Change your Display name on [Patreon](https://www.patreon.com/settings/basics)
+- Change your Name on [Subscribestar](https://subscribestar.adult/profile/settings)
+- Change your Pseudonyme on [Tipeee](https://www.patreon.com/settings/basics)
+
+And more info:
+- If you don't want to be credited, contact me.
+- If you prefer to use a different name instead of the one on the support site, please contact me.
+- And if you notice any errors, such as not being credited even though you should be, please contact me as well.
+
+You can contact me in private message on Support Sites (Patreon, Subscribestar, or Tipeee)
+or on Discord and Telegram.
