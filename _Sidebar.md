@@ -8,6 +8,7 @@
 - [Games files and saves](https://github.com/xavier150/MMVS/wiki/Save)
 - [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
 - [Console](https://github.com/xavier150/MMVS/wiki/Console)
+- [Cheat Code](https://github.com/xavier150/MMVS/wiki/Cheat-Code)
 - Bugs and suggestions
   - [Report a bug](https://github.com/xavier150/MMVS/wiki/Bug-Report)
   - [Submit a suggestion](https://github.com/xavier150/MMVS/wiki/Suggestion)
