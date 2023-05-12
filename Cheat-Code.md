@@ -5,4 +5,4 @@ Cheat Code | Use/effect
 ←↓↓↓↓↓↓→ | Shrink Player Scale.
 ←↑↑↓←↓↓→ | Spawn A new Cobble character.
 ←↓↓↑←↑↑→ | Spawn A New Talas character.
-←↓↓↑←↑↑→ | Remove all non player character.
+←↓←→→→↑→ | Remove all non player character.
