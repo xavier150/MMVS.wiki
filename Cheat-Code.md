@@ -4,9 +4,9 @@ Press T for open chat open and type the commands for open chat menu and enter be
 
 Cheat Code | Use/effect
 -- | --
-/Pomme | Reset the player's scale.
-/Ciel | Grow the player's scale.
-/Sol| Shrink the player's scale.
-/+loup | Spawn A new Cobble character.
-/+oiseau | Spawn A New Talas character.
-/-tout | Remove all non player character.
+/cheat_pomme | Reset the player's scale.
+/cheat_ciel | Grow the player's scale.
+/cheat_sol | Shrink the player's scale.
+/cheat_loup | Spawn A new Cobble character.
+/cheat_oiseau | Spawn A New Talas character.
+/cheat_tesou? | Remove all non player character.
