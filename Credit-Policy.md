@@ -1,4 +1,4 @@
-In the game Macro Micro VR Service (MMVS), the supporters names are credited in the game in the credit page.
+In the game Macro Micro VR Service (MMVS), the supporters names are credited in the credit page.
 Supporters are those who pay to support the project or have early access updates.
 
 If you are supporter keep in mind: 
