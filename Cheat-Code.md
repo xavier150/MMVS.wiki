@@ -1,8 +1,7 @@
 ### Cheat Codes
-Since v0.4.2 MMVS allow you to use Cheat Code.  
-Press T for open chat open and type the commands for open chat menu and enter below.
+Open the chat menu and type the cheat commands below.
 
-Cheat Code | Use/effect
+Cheat Code v0.4.4 | Use/effect
 -- | --
 /cheat_pomme | Reset the player's scale.
 /cheat_ciel | Grow the player's scale.
