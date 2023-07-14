@@ -1,4 +1,4 @@
-Hello, It possible to play with a true PathTracing rendering in MMVS.
+Hello, It possible to play with a true PathTracing rendering in MMVS.  
 **Please note**: This render is not recommended and is here for technology and performance testing only.
 
 - The PathTracing consumes a lot of graphic resources, to optimize the rendering please set my game quality to a minimum.  
