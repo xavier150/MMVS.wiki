@@ -8,4 +8,10 @@ Hello, It possible to play with a true PathTracing rendering in MMVS.
 ![image](https://github.com/xavier150/MMVS/assets/7216958/e4795aab-f113-461f-b71a-12259d265f20)
 - Apply and save then restart the game.
 
+![path_tracing_AnimatedNoise](https://github.com/xavier150/MMVS/assets/7216958/2ffe66d1-8513-4d0b-9eda-c97cc3700537)
+![1](https://github.com/xavier150/MMVS/assets/7216958/daa422ed-5614-4b34-a2c7-da0a8840ca71)
+![4](https://github.com/xavier150/MMVS/assets/7216958/ce140525-096d-4f19-9390-b87a6c216f04)
 
+https://github.com/xavier150/MMVS/assets/7216958/9a0fdf28-7483-4f13-8da7-61dee4c78aee
+
+VR PathTracing in MMVS -> https://youtu.be/12eN_0QgGoE
