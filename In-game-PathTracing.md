@@ -11,6 +11,8 @@ Hello, It possible to play with a true PathTracing rendering in MMVS.
 ![path_tracing_AnimatedNoise](https://github.com/xavier150/MMVS/assets/7216958/2ffe66d1-8513-4d0b-9eda-c97cc3700537)
 ![1](https://github.com/xavier150/MMVS/assets/7216958/daa422ed-5614-4b34-a2c7-da0a8840ca71)
 ![4](https://github.com/xavier150/MMVS/assets/7216958/ce140525-096d-4f19-9390-b87a6c216f04)
+![5](https://github.com/xavier150/MMVS/assets/7216958/9dfc40fc-63e6-4aa3-a2b0-cf594376ee13)
+
 
 https://github.com/xavier150/MMVS/assets/7216958/9a0fdf28-7483-4f13-8da7-61dee4c78aee
 
