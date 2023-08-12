@@ -1,5 +1,6 @@
 # Quest2
-...
+Download and install Oculus Rift Desktop App www.oculus.com/Setup  
+Follow this video for Air Link Setup https://www.youtube.com/watch?v=aVLWYAu9aPQ  
 
 # Windows
 - Download the game on Patreon post or previous versions on the [Game Site](https://www.bleuraven.fr/mmvs/)  
