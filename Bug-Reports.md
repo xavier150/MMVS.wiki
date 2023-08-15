@@ -20,7 +20,7 @@ You can see the current suggestions and issues and open a new one here: [Game is
 
 - Add a title with the game version and a summary. (Brief description of the issue)
 - Explain the steps how to reproduce the issue.   
-- If you want report several issues do one post per issue.
+- If you want report several issues do one post per issue.  
 Tip: You can add images or video directly onto the issues.
 
 If you add images or video please compress it.   
