@@ -13,9 +13,10 @@ Welcome to the MMVS wiki!
 - [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
 - [Console](https://github.com/xavier150/MMVS/wiki/Console)
 - [Cheat Code](https://github.com/xavier150/MMVS/wiki/Cheat-Code)
+- [Set Render Hardware Interface](https://github.com/xavier150/MMVS/wiki/Set-Render-Hardware-Interface)
 - Bugs and suggestions
-  - [Report a bugs](https://github.com/xavier150/MMVS/wiki/Bug-Reports)
-  - [Submit a suggestions](https://github.com/xavier150/MMVS/wiki/Suggestions)
+  - [Report a bug](https://github.com/xavier150/MMVS/wiki/Bug-Reports)
+  - [Submit a suggestion](https://github.com/xavier150/MMVS/wiki/Suggestions)
 - Volunteer and job
   - [Translator](https://github.com/xavier150/MMVS/wiki/Translator)
   - [Game Tester](https://github.com/xavier150/MMVS/wiki/Game-Tester)
