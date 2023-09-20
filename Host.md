@@ -1,12 +1,12 @@
 # Host a game in multiplayer
 
-## Host and clients
+## Host and Clients
 If you want to play MMVS in multiplayer you need a host and clients.  
 The host will host a server, and the clients will join the server.  
 It's preferable that the host is the one with the best internet connection.  
 ![HostClient](https://user-images.githubusercontent.com/7216958/159592759-a965c658-3b02-4f49-a435-e5af02e53cc8.jpg)
 
-## Host port forwarding
+## Setup Port Forwarding
 To host a server, the host should open port 7777 or do a redirect to port 7777 in the configurations of their home router.  
 I'll show you how I do that on my side with a "BBox" router (Bouygues), but the operation is similar for you.
 
@@ -38,11 +38,17 @@ Now in port forward configuration I will add a new rule to redirect port 7777 to
 Ok that's done! Now you need restart your home router to apply the changes. 
 Now that you've opened port 7777 you can host a server!
 
-## Host a server
-To host a server you just need to start the game with several players.
+## Firewall Exception 
+To host a game in MMVS, you should ensure that your firewall doesn't block it.  
+In most cases, Windows does not block MMVS, but in some instances, you may need to add an exception in the firewall.  
+Follow the steps here -> [Add Game as Exception in Firewall](https://github.com/xavier150/MMVS/wiki/Add-Game-as-Exception-in-Firewall)
+
+## Host a game server
+To host a server you just need to start the game with several players.  
 <img src="https://user-images.githubusercontent.com/7216958/155290921-186fc3dd-80ca-4d0a-8d32-5ceb26690436.png" width="50%" height="50%">
 
-But you can also host an dedicated server.
+## Host a dedicated server
+You can also host an dedicated server.
 This is useful to let the server run without having the full game running in the background. and it is possible to join your own server 
 For this you need open the file "MacroMicroVRServiceServer.exe" with comande line.
 
