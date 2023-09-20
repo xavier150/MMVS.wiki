@@ -5,6 +5,7 @@
   - [Steam Deck](https://github.com/xavier150/MMVS/wiki/Download-and-installation-(Steam-Deck))  
   - [Quest 2 ‐ Air Link](https://github.com/xavier150/MMVS/wiki/Download-and-installation-(Quest-2-‐-Air-Link))  
 - [Host a game in multiplayer](https://github.com/xavier150/MMVS/wiki/Host)
+  - [Add game as exception in the firewall](https://github.com/xavier150/MMVS/wiki/Add-game-as-exception-in-the-firewall)
 - [In game PathTracing](https://github.com/xavier150/MMVS/wiki/In-game-PathTracing)
 - [Games files and saves](https://github.com/xavier150/MMVS/wiki/Save)
 - [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
