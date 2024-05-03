@@ -26,6 +26,13 @@ Cheat Code | Default | Use/effect
 *********** | -- | ***********
 /cheat_pasbebo | -- | Reset body physical collisions.
 
+### PhotoMode
+Cheat Code | Default | Use/effect
+-- | -- | --
+*********** | -- | ***********
+*********** | -- | ***********
+*********** | -- | ***********
+
 ### Character
 Cheat Code | Default | Use/effect
 -- | -- | --
