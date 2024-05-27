@@ -7,7 +7,9 @@ Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Code]
 
 Update v0.4.5
 
-## MMVS Debug commands
+# MMVS Debug commands
+### Digestive System
+
 Only for game tester builds.
 Command | Default | Use/effect
 -- | -- | --
@@ -26,7 +28,7 @@ tpe rec| -- |Teleport to Talas rectum.
 tpe anu| -- |Teleport to Talas anus.
 
 
-## UE Debug commands
+# UE Debug commands
 Command | Default | Use/effect
 -- | -- | --
 EnableCheats [0/1] | 0 | Activate cheat mode or disable cheat mode
@@ -35,7 +37,7 @@ SpawnCobbleCharacter | -- | Spawn Cobble character (Need cheat mode activated)
 SpawnTalasCharacter | -- | Spawn Talas character (Need cheat mode activated)
 ShowBestPlanarReflection[0/1] | 0 | Show the chosen planar reflection.
 
-## Mode UE commands
+# Mode UE commands
 Command | Default | Use/effect
 -- | -- | --
 Gamma [number]|2.2|Changes the gamma (brightness) level.
@@ -61,7 +63,7 @@ Stat Unit |   | Activating it shows a small readout of various statistics inclu
 t.MaxFPS [number] | 0 | Sets the maximum framerate to any value, other than the options in video settings. 0 makes the framerate unlimited.
 
 
-More here:
+## More here:
 - [Satisfactory game console](https://satisfactory.fandom.com/wiki/Console)
 - [Stat Commands](https://docs.unrealengine.com/5.0/en-US/stat-commands-in-unreal-engine/)
 - [Audio Console Commands](https://docs.unrealengine.com/5.0/en-US/audio-console-commands-in-unreal-engine/)
