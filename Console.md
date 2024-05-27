@@ -5,14 +5,26 @@ Press R for open debug menu and enter commands.
 If you know useful commands you can ask me to add new ones or to complete those already present!  
 Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Code](https://github.com/xavier150/MMVS/wiki/Cheat-Code)
 
-
+Update v0.4.5
 
 ## MMVS Debug commands
 Only for game tester builds.
 Command | Default | Use/effect
 -- | -- | --
 eds talas| -- |Enter digestive system (Talas).
-tpt eso| -- |Teleport to Talas Esophagus.
+tpe eso| -- |Teleport to Talas esophagus.
+tpe cro| -- |Teleport to Talas crop.
+tpe pov| -- |Teleport to Talas proventriculus.
+tpe giz| -- |Teleport to Talas gizzard.
+tpe duo| -- |Teleport to Talas duuodenum.
+tpe sina| -- |Teleport to Talas small intestine (A).
+tpe sinb| -- |Teleport to Talas small intestine (B).
+tpe sinc| -- |Teleport to Talas small intestine (C).
+tpe lina| -- |Teleport to Talas large intestine (A).
+tpe linb| -- |Teleport to Talas large intestine (B).
+tpe rec| -- |Teleport to Talas rectum.
+tpe anu| -- |Teleport to Talas anus.
+
 
 ## UE Debug commands
 Command | Default | Use/effect
