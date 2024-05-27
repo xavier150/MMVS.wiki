@@ -8,12 +8,17 @@ Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Code]
 Update v0.4.5
 
 # MMVS Debug commands
-### Digestive System
-
 Only for game tester builds.
+
+### Digestive System
 Command | Default | Use/effect
 -- | -- | --
 eds talas| -- |Enter digestive system (Talas).
+
+### Teleporters
+Command | Default | Use/effect
+-- | -- | --
+tpf| -- |Teleport Player Forward
 tpe eso| -- |Teleport to Talas esophagus.
 tpe cro| -- |Teleport to Talas crop.
 tpe pov| -- |Teleport to Talas proventriculus.
@@ -26,7 +31,6 @@ tpe lina| -- |Teleport to Talas large intestine (A).
 tpe linb| -- |Teleport to Talas large intestine (B).
 tpe rec| -- |Teleport to Talas rectum.
 tpe anu| -- |Teleport to Talas anus.
-
 
 # UE Debug commands
 Command | Default | Use/effect
