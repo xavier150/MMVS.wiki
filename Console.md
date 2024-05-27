@@ -6,8 +6,15 @@ If you know useful commands you can ask me to add new ones or to complete those 
 Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Code](https://github.com/xavier150/MMVS/wiki/Cheat-Code)
 
 
-## Debug commands
 
+## MMVS Debug commands
+Only for game tester builds.
+Command | Default | Use/effect
+-- | -- | --
+eds talas| -- |Enter digestive system (Talas).
+tp_tag eso| -- |Teleport to Talas Esophagus.
+
+## UE Debug commands
 Command | Default | Use/effect
 -- | -- | --
 EnableCheats [0/1] | 0 | Activate cheat mode or disable cheat mode
@@ -16,8 +23,7 @@ SpawnCobbleCharacter | -- | Spawn Cobble character (Need cheat mode activated)
 SpawnTalasCharacter | -- | Spawn Talas character (Need cheat mode activated)
 ShowBestPlanarReflection[0/1] | 0 | Show the chosen planar reflection.
 
-## Unreal Engine commands
-
+## Mode UE commands
 Command | Default | Use/effect
 -- | -- | --
 Gamma [number]|2.2|Changes the gamma (brightness) level.
@@ -41,6 +47,7 @@ Stat FPS |   | Activates Unreal Engine's built-in FPS counter, all command fiel
 Stat Levels |   | From the description: "Displays level streaming info".
 Stat Unit |   | Activating it shows a small readout of various statistics including Frame time (1000/Frame time = FPS), Game time (1000/Game time = UPS), Draw time (unknown), GPU time (unknown), RHIT time (unknown) and whether or not DynRes is supported (use unknown).
 t.MaxFPS [number] | 0 | Sets the maximum framerate to any value, other than the options in video settings. 0 makes the framerate unlimited.
+
 
 More here:
 - [Satisfactory game console](https://satisfactory.fandom.com/wiki/Console)
