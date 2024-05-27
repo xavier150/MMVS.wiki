@@ -12,7 +12,7 @@ Only for game tester builds.
 Command | Default | Use/effect
 -- | -- | --
 eds talas| -- |Enter digestive system (Talas).
-tp_tag eso| -- |Teleport to Talas Esophagus.
+tpt eso| -- |Teleport to Talas Esophagus.
 
 ## UE Debug commands
 Command | Default | Use/effect
