@@ -37,6 +37,7 @@ Command | Default | Use/effect
 -- | -- | --
 /tpf| -- |Teleport Player Forward
 /SetScale [Number] | 1.0 | Set the player's character scale.
+/ResetScale | -- | Reset the player's character scale.
 
 # UE Debug commands
 Command | Default | Use/effect
