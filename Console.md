@@ -13,30 +13,35 @@ Only for game tester builds.
 ### Digestive System
 Command | Default | Use/effect
 -- | -- | --
-eds talas| -- |Enter digestive system (Talas).
+/eds talas| -- |Enter digestive system (Talas).
 
 ### Teleporters
 Command | Default | Use/effect
 -- | -- | --
-tpf| -- |Teleport Player Forward
-tpe eso| -- |Teleport to Talas esophagus.
-tpe cro| -- |Teleport to Talas crop.
-tpe pov| -- |Teleport to Talas proventriculus.
-tpe giz| -- |Teleport to Talas gizzard.
-tpe duo| -- |Teleport to Talas duuodenum.
-tpe sina| -- |Teleport to Talas small intestine (A).
-tpe sinb| -- |Teleport to Talas small intestine (B).
-tpe sinc| -- |Teleport to Talas small intestine (C).
-tpe lina| -- |Teleport to Talas large intestine (A).
-tpe linb| -- |Teleport to Talas large intestine (B).
-tpe rec| -- |Teleport to Talas rectum.
-tpe anu| -- |Teleport to Talas anus.
+/tpf| -- |Teleport Player Forward
+/tpe eso| -- |Teleport to Talas esophagus.
+/tpe cro| -- |Teleport to Talas crop.
+/tpe pov| -- |Teleport to Talas proventriculus.
+/tpe giz| -- |Teleport to Talas gizzard.
+/tpe duo| -- |Teleport to Talas duuodenum.
+/tpe sina| -- |Teleport to Talas small intestine (A).
+/tpe sinb| -- |Teleport to Talas small intestine (B).
+/tpe sinc| -- |Teleport to Talas small intestine (C).
+/tpe lina| -- |Teleport to Talas large intestine (A).
+/tpe linb| -- |Teleport to Talas large intestine (B).
+/tpe rec| -- |Teleport to Talas rectum.
+/tpe anu| -- |Teleport to Talas anus.
+
+### Characters
+Command | Default | Use/effect
+-- | -- | --
+/tpf| -- |Teleport Player Forward
+/SetScale [Number] | 1.0 | Set the player's character scale.
 
 # UE Debug commands
 Command | Default | Use/effect
 -- | -- | --
 EnableCheats [0/1] | 0 | Activate cheat mode or disable cheat mode
-SetPlayerScale [Number] | 1.0 | Set the player's scale. (Need cheat mode activated)
 SpawnCobbleCharacter | -- | Spawn Cobble character (Need cheat mode activated)
 SpawnTalasCharacter | -- | Spawn Talas character (Need cheat mode activated)
 ShowBestPlanarReflection[0/1] | 0 | Show the chosen planar reflection.
