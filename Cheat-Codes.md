@@ -86,7 +86,7 @@ Some cheat code are hidden for the momment. I will reveal it later and you can f
 | Center Coffee : Spawn you a coffee (Both hands) | *** | None |
 | Remove Coffee : Remove all spawned coffee. | *** | None |
 | Right Flashlight : Spawn you a flashlight (Right hands) | *** | None |
-| Left Flashlight : Spawn you a flashlight (Right hands) | *** | None |
+| Left Flashlight : Spawn you a flashlight (Left hands) | *** | None |
 | Remove Flashlight : Remove all spawned flashlights. | *** | None |
 
 ### Character Fun
