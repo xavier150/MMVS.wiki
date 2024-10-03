@@ -3,7 +3,7 @@ MMVS allow you to use generic non-debug Unreal Engine commands and custom comman
 Press R for open debug menu and enter commands.
 
 If you know useful commands you can ask me to add new ones or to complete those already present!  
-Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Code](https://github.com/xavier150/MMVS/wiki/Cheat-Code)
+Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Codes](https://github.com/xavier150/MMVS/wiki/Cheat-Codes)
 
 Update v0.4.5
 
