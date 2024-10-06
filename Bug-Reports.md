@@ -42,11 +42,12 @@ Here are the tags you can post:
 
 | **Tag**               | **Description**                                |
 |-----------------------|------------------------------------------------|
-| 😨 **Crash**           | Issue related to a crash.                      |
+| 🎮 **Gameplay**     | Issue related to the gameplay.                 |
 | 👽 **Translation**     | Issue related to translations.                 |
 | 🤖 **AI**              | Issue related to artificial intelligence.      |
 | 🟥 **Animation**       | Issue related to animation.                    |
 | ➕ **Rendering**        | Issue related to rendering.                    |
+| 😨 **Crash**           | Issue related to a crash.                      |
 | 🤔 **Other**           | Other types of issues.                         |
 | 😭 **Need Reproduce Steps** | Requires steps to reproduce the issue.      |
 | ❌ **Duplicated Issue** | This issue was already reported.               |
