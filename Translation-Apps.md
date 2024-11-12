@@ -1,7 +1,7 @@
 Please first read the: [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
 
 # How we Work
-I mainly work with volunteers using the Crowdin service and the software POedit.
+I mainly work with volunteers using the Crowdin service.
 
 Volunteers will receive several collaborative spreadsheets with:
 - Localizable texts.
@@ -29,7 +29,7 @@ Editor view example:
 - You can find all submitted translations below and approve the correct one.  
   ![image](https://github.com/user-attachments/assets/08b4389b-6e58-4bb4-a289-dabda9695f53)
 
-# Translating on Poedit
+# Translating on Poedit (Not recomanded for the momment)
 You can also translate texts using Poedit on your computer.  
 - Download and install Poedit from [Poedit.net](https://poedit.net)
 - Open Poedit and click `File > Settings` to open the Settings popup.
