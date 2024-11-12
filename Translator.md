@@ -5,8 +5,8 @@ The written translation of the game is done by volunteers.
 
 ## I’m Volunteering for the Translation of MMVS!
 Translating for MMVS is a time-consuming and unpaid task, so please volunteer only if you have the time and truly want to contribute.  
-- First, you need to read about how we translate the game: [Translation Work](https://github.com/xavier150/MMVS/wiki/Translation-Work)
-- Then, learn how we work with the Crowdin service: [Crowdin ‐ Quick Start](https://github.com/xavier150/MMVS/wiki/Crowind-‐-Quick-Start)
+- First, you need to read about how we translate the game: [Translation Rules](https://github.com/xavier150/MMVS/wiki/Translation-Rules)
+- Then, learn how we work with the Crowdin service: [Translation Apps](https://github.com/xavier150/MMVS/wiki/Translation-Apps)
 
 By becoming a translator, you agree to give up rights to the edited texts.  
 You will have to sign an agreement document before starting.  
