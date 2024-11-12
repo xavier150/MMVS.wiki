@@ -24,7 +24,7 @@ View in editor:
 ![image](https://github.com/user-attachments/assets/02214356-2f52-4cdd-a66e-f67a77780c1d)
 
 - After earch changes you need click Save to submit at suggestion.
-- Then click Approve to it in the file.  
+- Then click Approve to add it in the file.  
   ![image](https://github.com/user-attachments/assets/14eae1a5-2490-43e4-822a-89f74564bd7d)
 - You can found all submit translation bellow and approve the correct one.  
   ![image](https://github.com/user-attachments/assets/b981fa26-804b-4953-a8f9-4583f39cb0b9)
