@@ -1,4 +1,4 @@
-Please first read the - [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
+Please first read the: [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
 
 # How we Work
 I mainly work with volunteers using the Crowdin service and the software POedit.
