@@ -15,4 +15,6 @@ This allows me to freely use your translation work in Macro Micro VR Service gam
 Translators will be credited in the game’s credits if their translation was not submitted anonymously.  
 Occasionally, I will send you Pre-Alpha builds to test the results of the translations.
 
-If you have read this document and still want to be part of the translation team, contact me on Discord or at [xavierloux.loux@gmail.com](mailto:xavierloux.loux@gmail.com).
+If you have read this document and still want to be part of the translation team, 
+- Contact me on Discord `BleuRaven`
+- Or at [xavierloux.loux@gmail.com](mailto:xavierloux.loux@gmail.com).
