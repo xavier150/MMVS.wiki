@@ -1,55 +1,53 @@
 Please first read the - [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
 
-# How we work
-I mainly work with the volunteers using Crowdin service and the software POedit.
+# How We Work
+I mainly work with volunteers using the Crowdin service and the software POedit.
 
-The volunteers you will get several participatory spreadsheets with:
-- The localizable texts.
-- The context (Allowing you to have details like where the text comes from, it's a Title, a description, a dialog etc.)
-- And the translation to be completed.
+Volunteers will receive several collaborative spreadsheets with:
+- Localizable texts.
+- Context (allowing you to see details like where the text is used, e.g., a title, description, dialog, etc.).
+- The translations to be completed.
 
 ### Crowdin Account 
-First you need to create a [Crowind.com](https://crowdin.com) Account so you can edit and set the texts.  
-On your side that of course free you don't have to pay! I already pay on my side for the site service with the game Patreon funds.
+First, you need to create a [Crowdin.com](https://crowdin.com) account to edit and manage the texts.  
+This is, of course, free on your side; I cover the cost for the service using funds from the game’s Patreon.
 
-When you have an account send me the username or email used in the site so I add you as translator in the project.  
+Once you have an account, please send me your username or email used on the site so I can add you as a translator in the project.
 
 # Translate on Crowdin
-You can translate texts directly on Crowdin site.  
-- Once connected, click on the language you translate and open the file `MacroMicroVRService.po` from the site.
-- By default Crowdin don't show the Context. Change the Editor View to Confortable Mode.  
+You can translate texts directly on the Crowdin site.  
+- After logging in, click on the language you want to translate and open the file `MacroMicroVRService.po`.
+- By default, Crowdin does not show the context. Change the Editor View to Comfortable Mode.  
   ![image](https://github.com/user-attachments/assets/a51f8a0c-b585-4660-b324-957c7baea823)
 
-View in editor:  
+Editor view example:  
 ![image](https://github.com/user-attachments/assets/02214356-2f52-4cdd-a66e-f67a77780c1d)
 
-- After earch changes you need click Save to submit a translation.
-- Then click Approve to add translation in the file.  
+- After each change, click Save to submit the translation.
+- Then click Approve to add the translation to the file.  
   ![image](https://github.com/user-attachments/assets/14eae1a5-2490-43e4-822a-89f74564bd7d)
-- You can found all submit translation bellow and approve the correct one.  
+- You can find all submitted translations below and approve the correct one.  
   ![image](https://github.com/user-attachments/assets/08b4389b-6e58-4bb4-a289-dabda9695f53)
 
-
-# Translate on Poedit
-
-You can translate texts using Poedit on your computer.  
-- Download and install Poedit on the site: [Poedit.net](https://poedit.net)
-- Open Poedit and clic `File > Settings` to Open the Settings popup.
-- Go to `Accounts` and add a new crowdin account if it is not already done.
-- Return to the welcome page and clic `Translate cloud project`
-- Select `MMVS` as project, the Language to Translate, and the file `MacroMicroVRService.po` then click Ok.  
+# Translating on Poedit
+You can also translate texts using Poedit on your computer.  
+- Download and install Poedit from [Poedit.net](https://poedit.net)
+- Open Poedit and click `File > Settings` to open the Settings popup.
+- Go to `Accounts` and add a new Crowdin account if it’s not already set up.
+- Return to the welcome page and click `Translate cloud project`.
+- Select `MMVS` as the project, choose the language you’re translating, and open the file `MacroMicroVRService.po`, then click OK.  
   ![image](https://github.com/user-attachments/assets/302c3826-ac78-4a20-a08f-9cb4beaac3cf)
 
-View in editor:  
+Editor view example:  
 ![image](https://github.com/user-attachments/assets/087c6195-34c8-46f6-9629-7a5e665b7fa1)
 
-- After earch changes you need click Save to submit a translation.
+- After each change, click Save to submit the translation.
 
-Sadly on Poedit it seam not possible to approve a translation, so you will continue to see the current approved text after Resync.  
-- To approve a suggestion connected to [Crowind.com](https://crowdin.com)
-- Click on the language you translate and open the file `MacroMicroVRService.po` from the site.
-- Change the Editor View to Confortable Mode.  
+Unfortunately, in Poedit, it’s not possible to approve a translation, so you will continue to see the current approved text after resyncing.  
+- To approve a suggestion, connect to [Crowdin.com](https://crowdin.com).
+- Click on the language you’re translating and open the file `MacroMicroVRService.po`.
+- Change the Editor View to Comfortable Mode.  
   ![image](https://github.com/user-attachments/assets/a51f8a0c-b585-4660-b324-957c7baea823)
-- Use search bar to find te string you saved.
-- You can found all submit translation bellow and approve the correct one.  
+- Use the search bar to find the string you saved.
+- You can find all submitted translations below and approve the correct one.  
   ![image](https://github.com/user-attachments/assets/08b4389b-6e58-4bb4-a289-dabda9695f53)
