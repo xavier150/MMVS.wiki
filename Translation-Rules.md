@@ -1,4 +1,4 @@
-Please first read the - [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
+Please first read the: [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
 
 ## Editing Rules
 There are several rules to follow when editing and translating localizable texts.
