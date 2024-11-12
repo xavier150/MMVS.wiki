@@ -29,8 +29,9 @@ Editor view example:
 - You can find all submitted translations below and approve the correct one.  
   ![image](https://github.com/user-attachments/assets/08b4389b-6e58-4bb4-a289-dabda9695f53)
 
-# Translating on Poedit (Not recomanded for the momment)
-You can also translate texts using Poedit on your computer.  
+# Translating on Poedit
+You can also translate texts using Poedit on your computer.  (Not recommended for the moment)
+
 - Download and install Poedit from [Poedit.net](https://poedit.net)
 - Open Poedit and click `File > Settings` to open the Settings popup.
 - Go to `Accounts` and add a new Crowdin account if it’s not already set up.
