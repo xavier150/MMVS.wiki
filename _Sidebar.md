@@ -15,8 +15,8 @@
 
 ### Volunteer and Job
 - [Translator](https://github.com/xavier150/MMVS/wiki/Translator)
-    - [Translation-Work](https://github.com/xavier150/MMVS/wiki/Translation-Work)
-    - [Crowind ‐ Quick Start](https://github.com/xavier150/MMVS/wiki/Crowind-‐-Quick-Start)
+    - [Translation Rules](https://github.com/xavier150/MMVS/wiki/Translation-Rules)
+    - [Translation Apps](https://github.com/xavier150/MMVS/wiki/Translation-Apps)
 - [Game Tester](https://github.com/xavier150/MMVS/wiki/Game-Tester)
 - [Check spelling](https://github.com/xavier150/MMVS/wiki/Check-spelling)
 - [Job](https://www.bleuraven.fr/job)
