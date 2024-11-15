@@ -1,9 +1,11 @@
-## Get sources from GitHub
-Open CMD from `M:\MMVS_EngineFiles` (Skip if it already exists)
+### Get sources from GitHub
+Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
 ```cmd
 git clone git@github.com:EpicGames/UnrealEngine.git
 ```
-Open CMD from the `M:\MMVS_EngineFiles\UnrealEngine` folder.
+
+### Prepare Files
+Open console from the `M:\MMVS_EngineFiles\UnrealEngine` folder.
 Update local references with the latest changes from the server:
 ```cmd
 git fetch
@@ -25,25 +27,27 @@ git checkout 5.4.4-release
 
 Run the setup and project files generation scripts for Unreal Engine:
 
-### WINDOWS
+**WINDOWS**
 ```cmd
 .\Setup.bat
 .\GenerateProjectFiles.bat
 ```
 
-### LINUX
+**LINUX**
 ```
 ./Setup.sh
 ./GenerateProjectFiles.sh ~vscode
 ./Engine/Build/BatchFiles/Linux/SetupToolchain.sh
 ```
 
-Open `BuildConfiguration.xml`
-### WINDOWS
+### Set Engine Config
+Open `BuildConfiguration.xml`  
+
+**WINDOWS**
 ```
 nano .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
 ```
-### LINUX
+**LINUX**
 
 ```
 nano ./Engine/Saved/UnrealBuildTool/BuildConfiguration.xml
@@ -65,7 +69,7 @@ And replace its content with:
 Set IDE on Linux
 Open `BaseEngine.ini`
 
-### LINUX
+**LINUX**
 
 ```
 nano ./Engine/Config/BaseEngine.ini
@@ -77,7 +81,7 @@ And include the following:
 PreferredAccessor=VisualStudioCode
 ```
 
-### WINDOWS
+**WINDOWS**  
 Build Engine
 ->Open "UE5.sln"
 ->Set Development Editor
@@ -86,7 +90,7 @@ Build Engine
 - Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
 https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
 
-### LINUX
+**LINUX**  
 Build Engine
 ->Open "UE5.code-workspace"
 ```
