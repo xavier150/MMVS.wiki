@@ -39,7 +39,7 @@ Run the setup and project files generation scripts for Unreal Engine:
 ```
 
 Open `BuildConfiguration.xml`
-# WINDOWS
+### WINDOWS
 ```
 nano .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
 ```
