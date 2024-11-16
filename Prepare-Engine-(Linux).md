@@ -78,3 +78,5 @@ Open Editor
 
 # More Infos
 https://github.com/EpicGames/UnrealEngine
+https://youtu.be/Pt8oudvCPUA?si=CVZyrb8ixdmLFTGG
+https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/
