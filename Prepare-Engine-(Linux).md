@@ -1,4 +1,5 @@
-About Windows: https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Windows)
+* Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
+* Windows: [Prepare Engine (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Windows))
 
 ### Get sources from GitHub
 Open console from `/media/[USER]/MMVS_EngineFiles` (Skip if it already exists)
