@@ -26,16 +26,15 @@ git checkout 5.4.4-release
 ```
 
 Run the setup and project files generation scripts for Unreal Engine:
-```
-./Setup.sh
-./GenerateProjectFiles.sh ~vscode
-./Engine/Build/BatchFiles/Linux/SetupToolchain.sh
+```cmd
+.\Setup.bat
+.\GenerateProjectFiles.bat
 ```
 
 ### Set Engine Config
-Open `BuildConfiguration.xml`
+Open `BuildConfiguration.xml`  
 ```
-notepad .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+nano ./Engine/Saved/UnrealBuildTool/BuildConfiguration.xml
 ```
 
 And replace its content with:
@@ -51,21 +50,30 @@ And replace its content with:
 </Configuration>
 ```
 
+Set IDE on Linux
+Open `BaseEngine.ini`
+```
+nano ./Engine/Config/BaseEngine.ini
+```
+
+And include the following:
+```ini
+[/Script/SourceCodeAccess.SourceCodeAccessSettings]
+PreferredAccessor=VisualStudioCode
+```
+
+
+
 Build Engine
 ```
-.\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
+make
 ```
 OR
-->Open "UE5.sln"
-->Set Development Editor
-->Right Click Solution -> Build Solution
-
-- Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
-https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
+->Open "UE5.code-workspace"
 
 Open Editor
 ```
-./Engine/Binaries/Win64/UnrealEditor.exe
+./Engine/Binaries/Linux/UnrealEditor
 ```
 
 # More Infos
