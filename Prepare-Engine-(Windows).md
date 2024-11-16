@@ -1,4 +1,4 @@
-About Linux: 
+About Linux: https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux)
 
 ### Get sources from GitHub
 Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
@@ -52,9 +52,6 @@ And replace its content with:
 
 Set IDE on Linux
 Open `BaseEngine.ini`
-
-**LINUX**
-
 ```
 nano ./Engine/Config/BaseEngine.ini
 ```
@@ -65,24 +62,19 @@ And include the following:
 PreferredAccessor=VisualStudioCode
 ```
 
-**WINDOWS**  
-Build Engine
-->Open "UE5.sln"
-->Set Development Editor
-->Right Click Solution -> Build Solution
 
-- Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
-https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
 
-**LINUX**  
 Build Engine
-->Open "UE5.code-workspace"
 ```
 make
+```
+OR
+->Open "UE5.code-workspace"
+
+Open Editor
+```
 ./Engine/Binaries/Linux/UnrealEditor
 ```
-
-.\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
 
 # More Infos
 https://github.com/EpicGames/UnrealEngine
