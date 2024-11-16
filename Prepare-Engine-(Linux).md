@@ -1,13 +1,13 @@
 About Windows: https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Windows)
 
 ### Get sources from GitHub
-Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
+Open console from `/media/[USER]/MMVS_EngineFiles` (Skip if it already exists)
 ```cmd
 git clone git@github.com:EpicGames/UnrealEngine.git
 ```
 
 ### Prepare Files
-Open console from the `M:\MMVS_EngineFiles\UnrealEngine` folder.
+Open console from the `/media/[USER]/MMVS_EngineFiles/UnrealEngine` folder.
 Update local references with the latest changes from the server:
 ```cmd
 git fetch
