@@ -35,5 +35,38 @@ Run the setup and project files generation scripts for Unreal Engine:
 ### Set Engine Config
 Open `BuildConfiguration.xml`
 ```
-nano .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+notepad .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
 ```
+
+And replace its content with:
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
+
+<SourceFileWorkingSet> 
+<Provider>None</Provider> 
+<RepositoryPath></RepositoryPath> 
+<GitPath></GitPath> 
+</SourceFileWorkingSet>
+</Configuration>
+```
+
+Build Engine
+```
+.\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
+```
+OR
+->Open "UE5.sln"
+->Set Development Editor
+->Right Click Solution -> Build Solution
+
+- Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
+https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
+
+Open Editor
+```
+./Engine/Binaries/Win64/UnrealEditor.exe
+```
+
+# More Infos
+https://github.com/EpicGames/UnrealEngine
