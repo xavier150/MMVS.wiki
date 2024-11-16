@@ -1,3 +1,6 @@
+* Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
+* Windows: [Prepare Project (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Windows))
+
 ### Generate Project Files
 
 Open console from the `/media/[USER]/MMVS_ProjectFiles/Engine` folder.
