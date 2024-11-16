@@ -56,9 +56,9 @@ Build Engine
 .\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
 ```
 OR
-->Open "UE5.sln"
-->Set Development Editor
-->Right Click Solution -> Build Solution
+* Open "UE5.sln"
+* Set Development Editor
+* Right Click Solution -> Build Solution
 
 - Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
 https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
