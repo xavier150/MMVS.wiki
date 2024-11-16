@@ -1,4 +1,5 @@
-About Linux: https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux)
+* Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
+* lINUX: [Prepare Engine (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux))
 
 ### Get sources from GitHub
 Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
