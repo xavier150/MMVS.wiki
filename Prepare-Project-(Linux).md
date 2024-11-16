@@ -3,7 +3,7 @@
 Open console from the `/media/[USER]/MMVS_ProjectFiles/Engine` folder.
 Update local references with the latest changes from the server:
 ```cmd
-"/media/[USER]/MMVS_EngineFiles/UnrealEngine/GenerateProjectFiles.bat" -project="/media/[USER]/MMVS_ProjectFiles/Engine/MacroMicroVRService.uproject" -game -engine -vscode
+"/media/[USER]/MMVS_EngineFiles/UnrealEngine/GenerateProjectFiles.sh" -project="/media/[USER]/MMVS_ProjectFiles/Engine/MacroMicroVRService.uproject" -game -engine -vscode
 ```
 
 ### Build Project
