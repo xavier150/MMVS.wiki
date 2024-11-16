@@ -7,9 +7,9 @@ Update local references with the latest changes from the server:
 ```
 
 ### Build Project
-->Open "UE5.code-workspace"
-->Set LaunchTagEditor (Development)
-->Run Build (Ctrl+F5)
+* Open "UE5.code-workspace"
+* Set LaunchTagEditor (Development)
+* Run Build (Ctrl+F5)
 
 
 # More Infos
