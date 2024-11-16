@@ -69,7 +69,9 @@ Build Engine
 make
 ```
 OR
-->Open "UE5.code-workspace"
+* Open "UE5.code-workspace"
+* Set Launch UnrealEditor (Development)
+* Run Build (Ctrl+F5)
 
 Open Editor
 ```
