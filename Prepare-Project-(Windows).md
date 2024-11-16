@@ -7,9 +7,9 @@ Update local references with the latest changes from the server:
 ```
 
 ### Build Project
-->Open "UE5.sln"
-->Set Development Editor
-->Right Click Solution -> Build Solution
+* Open "UE5.sln"
+* Set Development Editor
+* Right Click Solution -> Build Solution
 
 # More Infos
 https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/
