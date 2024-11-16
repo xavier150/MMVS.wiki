@@ -1,3 +1,5 @@
+About Linux: 
+
 ### Get sources from GitHub
 Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
 ```cmd
@@ -23,32 +25,14 @@ git tag
 git checkout 5.4.4-release
 ```
 
-
-
 Run the setup and project files generation scripts for Unreal Engine:
-
-**WINDOWS**
 ```cmd
 .\Setup.bat
 .\GenerateProjectFiles.bat
 ```
 
-**LINUX**
-```
-./Setup.sh
-./GenerateProjectFiles.sh ~vscode
-./Engine/Build/BatchFiles/Linux/SetupToolchain.sh
-```
-
 ### Set Engine Config
 Open `BuildConfiguration.xml`  
-
-**WINDOWS**
-```
-nano .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
-```
-**LINUX**
-
 ```
 nano ./Engine/Saved/UnrealBuildTool/BuildConfiguration.xml
 ```
@@ -97,6 +81,8 @@ Build Engine
 make
 ./Engine/Binaries/Linux/UnrealEditor
 ```
+
+.\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
 
 # More Infos
 https://github.com/EpicGames/UnrealEngine
