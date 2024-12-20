@@ -34,10 +34,9 @@ git checkout 5.4.4-release
 ```
 
 Run the setup and project files generation scripts for Unreal Engine:
-```
-./Setup.sh
-./GenerateProjectFiles.sh ~vscode
-./Engine/Build/BatchFiles/Linux/SetupToolchain.sh
+```cmd
+.\Setup.bat
+.\GenerateProjectFiles.bat
 ```
 
 ### Set Engine Config
