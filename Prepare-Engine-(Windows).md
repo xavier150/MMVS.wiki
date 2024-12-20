@@ -3,25 +3,32 @@
 
 ### Get sources from GitHub
 Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
-```cmd
+```git
 git clone git@github.com:EpicGames/UnrealEngine.git
 ```
 
 ### Prepare Files
 Open console from the `M:\MMVS_EngineFiles\UnrealEngine` folder.
 Update local references with the latest changes from the server:
-```cmd
+```git
 git fetch
 ```
 
 Reset all local changes and switch branches:
-```cmd
+```git
 git clean -fdx
-git reset --hard 
+git reset --hard HEAD
+git stash clear
 ```
+
+Check is clean with:
+```git
+git status
+```
+
 List available tags and update:
 Press the 'q' button to exit from interactive mode.
-```cmd
+```git
 git tag
 git checkout 5.4.4-release
 ```
