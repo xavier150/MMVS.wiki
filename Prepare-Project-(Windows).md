@@ -12,6 +12,8 @@ Update local references with the latest changes from the server:
 ### Build Project
 * Open "UE5.sln"
 * Set Development Editor
+
+![image](https://github.com/user-attachments/assets/bf89572f-812f-4218-9772-023c05a500f8)
 * Right Click Solution -> Build Solution
 
 # More Infos
