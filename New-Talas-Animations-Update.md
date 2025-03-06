@@ -35,5 +35,5 @@ I strongly encourage you to read or browse the development logs to see the work 
 * [September 2023](https://www.bleuraven.fr/mmvs/devblog/september-2023)
 
 ### Others
-see the road maps, other updates, goals and votes info!
+see the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
