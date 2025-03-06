@@ -2,6 +2,19 @@
 
 Page in Progresss...
 
+(Use Right click -> "Open in a new tab" to zoom on it)
+![Last Road Map](https://github.com/user-attachments/assets/8eccbd99-59a8-4bad-a378-44165f0da349)
+
+This roadmap outlines the different updates planned for the game **Macro Micro VR Service**.  
+You'll be able to vote on the various support platforms to determine which update will be developed first.
+
+**VOTES ARE CLOSED FOR THE MOMENT 🔒**
+(I will announce it when it ready.)
+
+Once voting is open, you'll only be able to vote for the blue tiles.  
+As you can see, some updates are not yet available for voting as they require specific conditions to be met.  
+I invite you to check out the dedicated pages for each update to see the detailed descriptions and planned content.
+
 1. [New Talas Animations Update](https://github.com/xavier150/MMVS/wiki/New-Talas-Animations-Update)
 2. [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
 3. [Talas House General Update](https://github.com/xavier150/MMVS/wiki/Talas-House-General-Update)
@@ -25,3 +38,5 @@ Page in Progresss...
 21. [Game Launcher](https://github.com/xavier150/MMVS/wiki/Game-Launcher)
 22. (In progresss)
 23. [X-Ray View Update](https://github.com/xavier150/MMVS/wiki/X‐Ray-View-Update)
+
+The roadmap is not final and may change over time.
