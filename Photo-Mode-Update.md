@@ -13,6 +13,6 @@ It will be possible to:
 Photo Mode will initially be available only for non-VR players, and some features may not be available in multiplayer.
 If this suggestion is accepted through voting, I will create another suggestion specifically for a VR-compatible Photo Mode!
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
