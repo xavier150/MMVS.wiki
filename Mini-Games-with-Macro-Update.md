@@ -8,6 +8,6 @@ In this update, I plan to add public domain board games such as chess, checkers,
 Talas will be able to fetch the game and play with you depending on his relationship level with you.  
 This will add new types of interactions with Talas while taking advantage of the size difference during gameplay.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
