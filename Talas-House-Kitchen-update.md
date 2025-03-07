@@ -7,6 +7,6 @@ This update will focus on adding new interactions and animations around Talas' k
 A microwave, a blender, and other elements will be added. Talas will be able to interact with the stove, fridge, and oven. He will also be able to prepare meals and eat.
 Of course, for shrunken people, all of these interactions will be extremely dangerous.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
