@@ -14,6 +14,6 @@ For example, it will be possible to:
 
 This update will also add preset management, allowing the Game Master to save and load configurations.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
