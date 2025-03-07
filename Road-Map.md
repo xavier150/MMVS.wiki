@@ -36,7 +36,7 @@ I invite you to check out the dedicated pages for each update to see the detaile
 19. [Game Controls Review update](https://github.com/xavier150/MMVS/wiki/Game-Controls-Review-update)
 20. [Online SubSystem update](https://github.com/xavier150/MMVS/wiki/Online-SubSystem-Update)
 21. [Game Launcher](https://github.com/xavier150/MMVS/wiki/Game-Launcher)
-22. (In progresss)
+22. [Characters & Environments](https://github.com/xavier150/MMVS/wiki/Characters-&-Environments)
 23. [X-Ray View Update](https://github.com/xavier150/MMVS/wiki/X‐Ray-View-Update)
 
 The roadmap is not final and may change over time.
