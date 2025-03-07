@@ -32,7 +32,7 @@ The roadmap is not final and may change over time.
 14. [Photo Mode Update](https://github.com/xavier150/MMVS/wiki/Photo-Mode-Update)
 15. [VR support for Photo Mode update](https://github.com/xavier150/MMVS/wiki/VR-support-for-Photo-Mode-update)
 16. [Game Master, Game Tools](https://github.com/xavier150/MMVS/wiki/Game-Master,-Game-Tools)
-17. [VR support for Game Master update](https://github.com/xavier150/MMVS/wiki/VR-support-for-Photo-Mode-update)
+17. [VR support for Game Master update](https://github.com/xavier150/MMVS/wiki/VR-support-for-Game-Master-update)
 18. [Talas Vore & Stomach Tour update](https://github.com/xavier150/MMVS/wiki/Talas-Vore-&-Stomach-Tour-update)
 19. [Game Controls Review update](https://github.com/xavier150/MMVS/wiki/Game-Controls-Review-update)
 20. [Online SubSystem update](https://github.com/xavier150/MMVS/wiki/Online-SubSystem-Update)
