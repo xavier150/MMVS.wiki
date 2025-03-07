@@ -18,6 +18,6 @@ This update will also include a full rework of the AI system, which needs to be 
 This will also improve the management of commands given by the Game Master.  
 I am also planning to add small player interactions, such as whistling to get Talas' attention.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
