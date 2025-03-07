@@ -1,7 +1,5 @@
 # Road Map, Updates, Goals
 
-Page in Progresss...
-
 (Use Right click -> "Open in a new tab" to zoom on it)
 ![Last Road Map](https://github.com/user-attachments/assets/8eccbd99-59a8-4bad-a378-44165f0da349)
 
