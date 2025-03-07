@@ -8,6 +8,6 @@ This update is entirely dedicated to Talas’ paws, bringing enhanced graphics t
 You can expect more detailed layers of dirt, sweat, and crumbs to remove, as well as new cleaning tools.  
 It will also be possible for Cobble to become covered in dirt.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
