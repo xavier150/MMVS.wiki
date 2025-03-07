@@ -15,6 +15,6 @@ This system will eliminate stiff transitions when Talas moves freely, making his
 
 For this update, I will need to rework the character’s movement system and learn how to implement this new technique.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
