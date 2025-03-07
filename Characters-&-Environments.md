@@ -16,9 +16,9 @@ Louve will be a recurring character in the game, as we'll often be traveling wit
 
 This update will introduce her moving train as a new environment. You’ll be able to walk through the entire train, car by car. The environment will actually move, and I plan to make everything fully dynamic with tons of interactions: controlling the train, doors, lights, engines, and more. I’ll make the train as believable as possible.
 Thanks to your small size, you’ll be able to crawl into the engines and machinery, around the axles, or onto the roof. Exploration will be a major part of this environment.
-Louve will have autopilot behaviors, allowing her to move through the train and take care of you as needed—or just for her own amusement.
+Louve will have autopilot behaviors, allowing her to move through the train and take care of you as needed, or just for her own amusement.
 
-## Louve and Muddy station
+## Louve and Muddy Station
 After the train, you’ll have the chance in a future update to vote on what comes next for Louve's adventure.  
 Louve makes a stop at an abandoned train station where nature has reclaimed its space. You’ll get to explore part of the station and help Louve with certain tasks using your tiny size.
 
@@ -43,7 +43,7 @@ He's very curious and will treat the player like a friend, but won't hesitate to
 
 He is a loner and enjoys taking care of himself by working out a lot. He is very muscular and athletic.
 
-He lives in an abandoned sports park, where he set up his home right in the middle, along with some sports equipments.  
+He lives in an abandoned sports park, where he set up his home right in the middle, along with some sports equipment.  
 This environment will be mostly outdoors, with a very natural feel and lots of vegetation.
 
 ## Proto Rat
@@ -57,7 +57,7 @@ Proto’s station isn't particularly large, but at your size, it will feel absol
 Expect 5-6 living areas, technical zones, corridors, and access hatches.  
 You'll also be able to leave the station entirely.
 
-The station will feature a low of interactions like lights, doors, and other access points.  
+The station will feature a lot of interactions like lights, doors, and other access points.  
 You’ll be able to activate artificial gravity or explore in zero G.
 
 ## Rat Lab
@@ -69,7 +69,7 @@ His lab also contains a huge testing area designed to simulate a miniature city 
 
 He’ll take great pleasure in entering the test zone, crushing buildings and destroying everything in sight.
 
-## Others Characters
+## Other Characters
 Other characters are planned, but I don't want to reveal them all here.
 
 You can expect a chicken, an antelope, a spider, a third rat, a lizard, a fox, and a rabbit.
