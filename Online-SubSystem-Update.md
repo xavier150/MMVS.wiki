@@ -15,6 +15,6 @@ This update will allow:
 
 This update requires at least €5000/month in funding, as it will involve purchasing new tools and covering server hosting costs.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
