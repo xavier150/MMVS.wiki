@@ -13,6 +13,9 @@ Once voting is open, you'll only be able to vote for the blue tiles.
 As you can see, some updates are not yet available for voting as they require specific conditions to be met.  
 I invite you to check out the dedicated pages for each update to see the detailed descriptions and planned content.
 
+The roadmap is not final and may change over time.
+
+## Update details:
 1. [New Talas Animations Update](https://github.com/xavier150/MMVS/wiki/New-Talas-Animations-Update)
 2. [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
 3. [Talas House General Update](https://github.com/xavier150/MMVS/wiki/Talas-House-General-Update)
@@ -36,5 +39,3 @@ I invite you to check out the dedicated pages for each update to see the detaile
 21. [Game Launcher](https://github.com/xavier150/MMVS/wiki/Game-Launcher)
 22. [Characters & Environments](https://github.com/xavier150/MMVS/wiki/Characters-&-Environments)
 23. [X-Ray View Update](https://github.com/xavier150/MMVS/wiki/X‐Ray-View-Update)
-
-The roadmap is not final and may change over time.
