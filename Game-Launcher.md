@@ -11,6 +11,6 @@ The Game Launcher will add a small standalone application to:
 * Provide quick access to various game folders (such as screenshots and saves).
 * Include simple tools and shortcuts to common actions.
 
-### Others
+# Others
 see the road maps, other updates, goals and votes info!  
--> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map,-Updates,-Goals) <-
+-> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-
