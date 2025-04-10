@@ -31,7 +31,7 @@ You can combine these options to configure the server to your needs.
 @echo off
 Pushd "%~dp0"
 
-Rem Start MMVS_Server.sh (MMVS dedicated server) with the desired options
+Rem Start MMVS_Server.bat (MMVS dedicated server) with the desired options
 MMVS_Server.exe TalasCozyHouse -server -log -unattended -nosteam -port=7777
 ```
 
