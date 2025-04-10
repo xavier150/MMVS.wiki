@@ -50,11 +50,7 @@ To host a server you just need to start the game with several players.
 ## Host a dedicated server
 You can also host an dedicated server.
 This is useful to let the server run without having the full game running in the background. and it is possible to join your own server 
-For this you need open the file "MacroMicroVRServiceServer.exe" with comande line.
-
-```
-MacroMicroVRServiceServer.exe -log -unattended
-```
+More detail here: [Dedicated Server](https://github.com/xavier150/MMVS/wiki/Dedicated-Server)
 
 ## Join an server
 Is port 7777 open and your server launched? Now you can let your friends join your server!  
