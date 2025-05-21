@@ -1,3 +1,5 @@
+# Reports Form
+
 ### Title  
 Add a title with the game version and a brief summary of the issue.  
 **Example:** `[v0.4.5.1] Starting new game settings does not work.` 
@@ -38,3 +40,24 @@ For VR issues, include details like the **headset model** and the **API used** (
 
 ### Medias / Attachment
 If you have any pictures or videos that showcase your issue.
+
+# Reports Form (copy/paste)
+
+```md
+# Steps to Reproduce
+1. ...
+2. ...
+3. ...
+
+# Results 
+...
+
+# Expected 
+...
+
+# Description
+...
+
+# Platforms
+...
+```
