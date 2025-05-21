@@ -1,4 +1,4 @@
-## Before reporting a bug
+# Before reporting a bug
 Are you having an issue with the game such as...
 - The game doesn't start
 - Crash
@@ -9,7 +9,7 @@ Try the following first:
 - Check your system requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
 - Update your drivers
 
-# Corrupted file
+### Corrupted file
 The MacroMicroVRService.exe must have a talon icon. If not, it is possible that the .zip file got corrupted during the download.
 
 The zip file that contains the game is around 10 GB. 
@@ -17,15 +17,15 @@ Depending on your location and download speed, it is possible that the download 
 To avoid this, you can try using the Dropbox Desktop App or MEGA Desktop App to download the game.
 
 
-# No DLL
+### No DLL
 If you encounter missing DLL issues, try running the Unreal Engine Pre-required Setup.  
 After installing the game, run the file `UEPrereqSetup_x64.exe` inside `MacroMicroVRService\Engine\Extras\Redist\en-us\`.
 
-## Reporting a bug
+# Reporting a bug
 You can report new bugs and see the already reported bugs on my [Discord server](https://discord.com/invite/svctk57) in the forum channel `#bug-reports`.
 Please report on my Discord server, not on GitHub.
 
-# How to report
+### How to report
 - Add a title with the **game version** and a summary (brief description of the issue).
 ![image](https://github.com/user-attachments/assets/09e4a660-65d9-40b4-b007-f3fcbeed5343)  
 (If you not sure about your game version you can found it in the game menu)
