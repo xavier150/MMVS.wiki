@@ -30,3 +30,8 @@ You can include information such as:
 ### Platforms
 Specify the platform: **Windows**, **Linux**, **Steam Deck**, etc.  
 For VR issues, include details like the **headset model** and the **API used** (SteamVR, OpenXR, etc.).
+
+---
+
+### Medias / Attachment
+If you have any pictures or videos that showcase your issue.
