@@ -1,6 +1,6 @@
 ### Title  
 Add a title with the game version and a brief summary of the issue.  
-**Example:** `[v0.4.5.1 - PA 7] Starting new game settings does not work.` PA for Pre Alpha
+**Example:** `[v0.4.5.1 - PA 7] Starting new game settings does not work.` ("PA" for "Pre Alpha")
 
 ---
 
