@@ -7,11 +7,13 @@ Game tester that not just start the game do a quick test and go away. If you wan
 - If I send a build to beta tester focus on the UI. I need check the all UI pages and try to break it. Found the bug and how reproduce it so I can found on my side and fix it.  
 - If I do a build focus on the locomotion. I need you do several jumps or switch crouch/stand up several time, all this to try to break the game locomotion, and found how reproduce the bug.
 
-Game tester may be fun but in the most case that but it gets repetitive and mind-numbing after a while. 
+Game tester may be fun but in the most case that but it gets repetitive and mind-numbing after a while.  
 You're not even playing the game you're just testing the same thing over and over again.
 
-There's a lot of different ways to test the game and report the bugs.
+There's a lot of different ways to test the game and report the bugs.  
 You can take screenshot, record video, write a list of bug and show how reproduce it etc.
+
+Here the report form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
 
 ## I'm volunteer for become a game tester of MMVS!
 Ok but wait:
