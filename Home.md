@@ -11,7 +11,8 @@
 
 ### Bugs and suggestions
 - [Report a bug](https://github.com/xavier150/MMVS/wiki/Bug-Reports)
-- [Found and send crash report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
+    - [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
+    - [Found and send crash report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
 - [Submit a suggestion](https://github.com/xavier150/MMVS/wiki/Suggestions)
 
 ### Volunteer and Job
