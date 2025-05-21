@@ -1,0 +1,32 @@
+### Title  
+Add a title with the game version and a brief summary of the issue.  
+**Example:** `[v0.4.5.1 - Pre Alpha 7] Starting new game settings does not work.`
+
+---
+
+### Steps to Reproduce
+Provide a numbered list of steps that we can follow to reproduce this.
+
+---
+
+### Results 
+Please provide the actual result of the steps listed above
+
+---
+
+### Expected 
+Please provide what you think the expected behavior would be when following the steps listed above
+
+---
+
+### Description
+Provide a detailed explanation of the issue.  
+You can include information such as:
+- Does the bug always occur, or is it random?
+- For multiplayer bugs, does it happen when you are **close to or far from** the affected object?
+
+---
+
+### Platforms
+Specify the platform: **Windows**, **Linux**, **Steam Deck**, etc.  
+For VR issues, include details like the **headset model** and the **API used** (SteamVR, OpenXR, etc.).
