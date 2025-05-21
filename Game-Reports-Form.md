@@ -39,10 +39,19 @@ For VR issues, include details like the **headset model** and the **API used** (
 ---
 
 ### Medias / Attachment
-If you have any pictures or videos that showcase your issue.
+If you have any pictures or videos that showcase your issue.  
+Or crash reports. [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
+
+---
 
 # Reports Form (copy/paste)
 
+### Title
+```md
+[v0.x.x.x] ...
+```
+
+### Post content
 ```md
 # Steps to Reproduce
 1. ...
