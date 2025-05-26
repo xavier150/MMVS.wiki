@@ -35,6 +35,7 @@ You can include information such as:
 ### Platforms
 Specify the platform: **Windows**, **Linux**, **Steam Deck**, etc.  
 For VR issues, include details like the **headset model** and the **API used** (SteamVR, OpenXR, etc.).
+For multiplayer bugs if you add if happend on client side, server side, both?
 
 ---
 
