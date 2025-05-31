@@ -8,7 +8,7 @@ git clone git@github.com:EpicGames/UnrealEngine.git
 ```
 
 ### Prepare Files
-Open console from the `/media/[USER]/MMVS_EngineFiles/UnrealEngine` folder.
+Open console from the `/media/[USER]/MMVS_EngineFiles/UnrealEngine` folder or move to folder `cd UnrealEngine`
 Update local references with the latest changes from the server:
 ```git
 git fetch
@@ -27,7 +27,8 @@ git status
 ```
 
 List available tags and update:
-Press the 'q' button to exit from interactive mode.
+- Press 'Space' to move at the down of the page.
+- Press the 'q' button to exit from interactive mode.
 ```git
 git tag
 git checkout 5.4.4-release
