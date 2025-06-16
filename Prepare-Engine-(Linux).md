@@ -16,9 +16,9 @@ git fetch
 
 Reset all local changes and switch branches:
 ```git
-git clean -fdx
-git reset --hard HEAD
-git stash clear
+git clean -fdx;
+git reset --hard HEAD;
+git stash clear;
 ```
 
 Check is clean with:
