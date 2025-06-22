@@ -34,6 +34,12 @@ git tag
 git checkout 5.4.4-release
 ```
 
+Prepare Linux
+```
+sudo apt update
+sudo apt install mono-complete
+```
+
 Run the setup and project files generation scripts for Unreal Engine:
 ```
 ./Setup.sh;
