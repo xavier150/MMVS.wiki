@@ -57,12 +57,14 @@ And replace its content with:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
-
-<SourceFileWorkingSet> 
-<Provider>None</Provider> 
-<RepositoryPath></RepositoryPath> 
-<GitPath></GitPath> 
-</SourceFileWorkingSet>
+	<ProjectFileGenerator>
+		<Format>VisualStudioCode</Format>
+	</ProjectFileGenerator>
+	<SourceFileWorkingSet> 
+		<Provider>None</Provider> 
+		<RepositoryPath></RepositoryPath> 
+		<GitPath></GitPath> 
+	</SourceFileWorkingSet>
 </Configuration>
 ```
 
