@@ -40,7 +40,7 @@
 - [Character Modding](https://github.com/xavier150/MMVS/wiki/Character-Modding)
 
 ### Additional Detail
-- [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
+- [Versioning](https://github.com/xavier150/MMVS/wiki/Versioning)
 - [Release logs](https://github.com/xavier150/MMVS/wiki/Release-logs)
 - [Credit Policy](https://github.com/xavier150/MMVS/wiki/Credit-Policy)
 - [Console](https://github.com/xavier150/MMVS/wiki/Console)
