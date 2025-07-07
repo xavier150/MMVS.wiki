@@ -27,7 +27,8 @@ Please report on my Discord server, not on GitHub.
 
 ### How to report
 - Add a title with the **game version** and a summary (brief description of the issue).
-![image](https://github.com/user-attachments/assets/09e4a660-65d9-40b4-b007-f3fcbeed5343)  
+![image](https://github.com/user-attachments/assets/83431f67-01cb-4879-ae8a-b17f0bd1d14f)
+
 (If you not sure about your game version you can found it in the game menu)
 
 - Explain the steps to reproduce the issue.   
