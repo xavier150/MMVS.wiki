@@ -3,8 +3,8 @@ For more info about the Game version names check this page: [Versions](https://g
 ### Release logs
 
 ### Talas Vore & Stomach Tour
-  - [v0.4.5.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5.2_Alpha.md) (In progress...)
-  - [v0.4.5.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5.1_Alpha.md) (In progress...)
+  - [v0.4.7 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7_Alpha.md) (In progress...)
+  - [v0.4.6 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6_Alpha.md) (In progress...)
   - [v0.4.5 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5_Alpha.md)
 ### New Talas Animations
   - [v0.4.4.3 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.4.3_Alpha.md)
