@@ -2,10 +2,11 @@
 
 ### Title  
 Add a title with the game version and a brief summary of the issue.  
-**Example:** `[v0.4.5.1] Starting new game settings does not work.` 
+**Example:** 
+`[v0.4.5 - Alpha] Fatal error in Talas digestive system (Deset map)` 
 
-And for game testers pre alphas:  
-**Example:** `[v0.4.5.1 - PA 7] Starting new game settings does not work.` 
+And for game testers the versions include the preview increment so add it the the Title.  
+**Example:** For v0.4.6 - Alpha Preview 19 -> `[v0.4.6 - Alpha 19] Starting new game settings does not applies.` 
 
 ---
 
