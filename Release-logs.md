@@ -1,6 +1,4 @@
-For more info about the Game version names check this page: [Versions](https://github.com/xavier150/MMVS/wiki/Versions)
-
-### Release logs
+# Release logs
 
 ### Talas Vore & Stomach Tour
   - [v0.4.7 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7_Alpha.md) (Focus Sound Design) (In progress...)
@@ -27,3 +25,6 @@ For more info about the Game version names check this page: [Versions](https://g
   - [v0.3.0 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.3.0_Alpha.md)
   - [v0.2.0 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.2.0_Alpha.md)
   - [v0.1.0 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.1.0_Alpha.md)
+
+## Versioning
+For more info about the Game version names check this page: [Versioning](https://github.com/xavier150/MMVS/wiki/Versioning)
