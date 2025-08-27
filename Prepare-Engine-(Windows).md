@@ -65,9 +65,12 @@ Build Engine
 ```
 OR
 * Open "UE5.sln"
-* Set Development Editor
+* Set Development Editor, Win64, UE5  
+    <img width="559" height="32" alt="image" src="https://github.com/user-attachments/assets/98660ef2-c4b9-4e10-a264-5f9b39336776" />  
 * Right Click Solution -> Build Solution
 
+
+Then
 
 - Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
 https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
