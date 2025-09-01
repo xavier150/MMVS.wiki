@@ -48,7 +48,7 @@ Run the setup and project files generation scripts for Unreal Engine:
 ```
 
 ### Set Engine Config
-Open `BuildConfiguration.xml`  
+For disable git check open `BuildConfiguration.xml`
 ```
 nano ./Engine/Saved/UnrealBuildTool/BuildConfiguration.xml
 ```
@@ -68,8 +68,7 @@ And replace its content with:
 </Configuration>
 ```
 
-Set IDE on Linux
-Open `BaseEngine.ini`
+For set IDE on Linux open `BaseEngine.ini`
 ```
 nano ./Engine/Config/BaseEngine.ini
 ```
@@ -80,9 +79,14 @@ And include the following:
 PreferredAccessor=VisualStudioCode
 ```
 
+For speed up Engine Compiling open `BaseEngine.ini`
+```
+nano ./Engine/Config/BaseEngine.ini
+```
+Search and `WorkerProcessPriority` and change it from `-1` to `1`
 
-
-Build Engine
+### Build Engine
+Use command
 ```
 make
 ```
