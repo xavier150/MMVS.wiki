@@ -41,12 +41,13 @@ Run the setup and project files generation scripts for Unreal Engine:
 ```
 
 ### Set Engine Config
-Open `BuildConfiguration.xml`
+
+For disable git check open `BuildConfiguration.xml`
 ```
 notepad .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
 ```
 
-And replace its content with:
+Replace its content with:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
@@ -59,7 +60,14 @@ And replace its content with:
 </Configuration>
 ```
 
-Build Engine
+For speed up Engine Compiling open `BaseEngine.ini`
+```
+notepad .\Engine\Config\BaseEngine.ini
+```
+Search and `WorkerProcessPriority` and change it from `-1` to `1`
+
+### Build Engine
+Use command
 ```
 .\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
 ```
