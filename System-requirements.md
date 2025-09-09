@@ -1,7 +1,7 @@
 # Recommended system requirements
 Warning: The statistics and recommended system requirements are subject to change with the next versions of the game.
 
-Info 64-bit editions of Windows 10 or 11. (32-bit operating systems are no longer supported.)
+Info: 64-bit editions of Windows 10 or 11. (32-bit operating systems are no longer supported.)
 Or Linux
 
 ## Windows

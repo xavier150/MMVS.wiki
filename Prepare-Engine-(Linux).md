@@ -27,8 +27,8 @@ git status
 ```
 
 List available tags and update:
-- Press 'Space' to move at the down of the page.
-- Press the 'q' button to exit from interactive mode.
+- Press 'Space' to move to the bottom of the page.
+- Press the 'q' button to exit interactive mode.
 ```git
 git tag
 git checkout 5.4.4-release
@@ -48,7 +48,7 @@ Run the setup and project files generation scripts for Unreal Engine:
 ```
 
 ### Set Engine Config
-For disable git check open `BuildConfiguration.xml`
+For disabling git check open `BuildConfiguration.xml`
 ```
 nano ./Engine/Saved/UnrealBuildTool/BuildConfiguration.xml
 ```
@@ -68,7 +68,7 @@ And replace its content with:
 </Configuration>
 ```
 
-For set IDE on Linux open `BaseEngine.ini`
+For setting IDE on Linux open `BaseEngine.ini`
 ```
 nano ./Engine/Config/BaseEngine.ini
 ```
@@ -79,11 +79,11 @@ And include the following:
 PreferredAccessor=VisualStudioCode
 ```
 
-For speed up Engine Compiling open `BaseEngine.ini`
+For speeding up Engine Compiling open `BaseEngine.ini`
 ```
 nano ./Engine/Config/BaseEngine.ini
 ```
-Search and `WorkerProcessPriority` and change it from `-1` to `1`
+Search for `WorkerProcessPriority` and change it from `-1` to `1`
 
 ### Build Engine
 Use command

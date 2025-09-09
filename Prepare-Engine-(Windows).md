@@ -1,5 +1,5 @@
 * Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
-* lINUX: [Prepare Engine (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux))
+* Linux: [Prepare Engine (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux))
 
 ### Get sources from GitHub
 Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
@@ -27,8 +27,8 @@ git status
 ```
 
 List available tags and update:
-- Press 'Space' to move at the down of the page.
-- Press the 'q' button to exit from interactive mode.
+- Press 'Space' to move to the bottom of the page.
+- Press the 'q' button to exit interactive mode.
 ```git
 git tag
 git checkout 5.4.4-release
@@ -42,7 +42,7 @@ Run the setup and project files generation scripts for Unreal Engine:
 
 ### Set Engine Config
 
-For disable git check open `BuildConfiguration.xml`
+For disabling git check open `BuildConfiguration.xml`
 ```
 notepad .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
 ```
@@ -60,11 +60,11 @@ Replace its content with:
 </Configuration>
 ```
 
-For speed up Engine Compiling open `BaseEngine.ini`
+For speeding up Engine Compiling open `BaseEngine.ini`
 ```
 notepad .\Engine\Config\BaseEngine.ini
 ```
-Search and `WorkerProcessPriority` and change it from `-1` to `1`
+Search for `WorkerProcessPriority` and change it from `-1` to `1`
 
 ### Build Engine
 Use command
@@ -80,7 +80,7 @@ OR
 
 Then
 
-- Download the last Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
+- Download the latest Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
 https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
 
 Open Editor

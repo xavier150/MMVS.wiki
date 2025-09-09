@@ -1,5 +1,5 @@
 * Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
-* Windows: [Prepare Project (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Linux))
+* Linux: [Prepare Project (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Linux))
 
 ### Generate Project Files
 
