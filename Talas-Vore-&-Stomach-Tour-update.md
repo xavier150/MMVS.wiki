@@ -3,13 +3,11 @@
 The Talas Vore & Stomach Tour was a community-voted suggestion for a Macro Micro VR Service update.
 Originally planned to take two months, this update has ultimately required over a year of development due to the creation of new technologies and large-scale code refactoring.
 
-This update has ultimately required over a year 
-
 This update has been divided into three parts:
 
 * **Digestive system:**  
 Allows players to explore the entire digestive system of Talas.  
-Development took 11 months, requiring the creation of new systems for digestive environment code, animations, slime systems (for saliva and gastricstrands), and optimization of rendering and collisions.
+Development took 11 months, requiring the creation of new systems for digestive environment code, animations, slime systems (for saliva and gastric strands), and optimization of rendering and collisions.
 
 * **Talas vore teasing animations:**  
 Adds new animations focused on vore teasing and playful interactions.  
@@ -27,7 +25,7 @@ I strongly encourage you to check out the development blogs to see the depth of 
 * [v0.4.5.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5.1_Alpha.md) (In progress...)
 * [v0.4.5.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5.2_Alpha.md) (In progress...)
 
-Related dev blogs
+### Related dev blogs
 * [October 2023](https://www.bleuraven.fr/mmvs/devblog/october-2023)
 * [November 2023](https://www.bleuraven.fr/mmvs/devblog/november-2023)
 * [December 2023](https://www.bleuraven.fr/mmvs/devblog/december-2023)

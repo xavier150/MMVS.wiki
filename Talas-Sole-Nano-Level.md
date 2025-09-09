@@ -10,7 +10,7 @@ The player's scale will be around 1/5000 (about 0.35 millimeters).
 This update will completely rework the level, adding many new details and areas to explore, as well as new gameplay elements related to the player's size.
 It will be possible to get crushed between Talas’ skin wrinkles or drown in drops of sweat, among other dangers.  
 
-In bonus it will also be possible to explore the environment around Talas paws and explore his Winter shoes.
+As a bonus, it will also be possible to explore the environment around Talas' paws and explore his winter shoes.
 
 # Other Information
 See the road maps, other updates, goals and votes info!  

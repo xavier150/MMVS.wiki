@@ -4,7 +4,7 @@ The Talas House General Update is a voting suggestion for a future update of Mac
 This voting option has been available since the New Talas Animations update and is expected to require two months of development.
 
 This update will focus on a complete rework of Talas' house.
-The main goal is to improve the environment system, optimize CPU performance (especially Draw Calls) remove certain technical limitations, and implement Nanite technology.
+The main goal is to improve the environment system, optimize CPU performance (especially Draw Calls), remove certain technical limitations, and implement Nanite technology.
 
 This will allow me to significantly enhance the visual quality of the game's environments and increase the level of detail at very small scales.
 I also plan to review the lighting and dynamic object management related to Talas’ house. Maybe Day and Night mode.

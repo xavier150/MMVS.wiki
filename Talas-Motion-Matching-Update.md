@@ -1,6 +1,6 @@
 ![talas_motion_matching](https://github.com/user-attachments/assets/7abd9df7-444e-4291-8da9-5de44f695415)
 
-Exemple video -> https://youtu.be/uEsjSYCoTBc
+Example video -> https://youtu.be/uEsjSYCoTBc
 
 The Talas Motion Matching is a voting suggestion for a future update of Macro Micro VR Service.
 This update will overhaul character movement handling and improve movement animations.

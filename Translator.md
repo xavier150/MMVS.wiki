@@ -2,7 +2,7 @@
 Translating text into different languages is part of making a game accessible to everyone.  
 You can find more information on the [Accessibility Page (Google Doc)](https://docs.google.com/document/u/0/d/1dXvb3g6KLZFZVD5oY_juBVgNqEPrl8HamRR26kTGTRk).  
 The written translation of the game is done by volunteers.  
-You can see the progress on the public project here: [MMVS translation Pproject](https://crowdin.com/project/MMVS)
+You can see the progress on the public project here: [MMVS translation Project](https://crowdin.com/project/MMVS)
 
 ## I’m Volunteering for the Translation of MMVS!
 Translating for MMVS is a time-consuming and unpaid task, so please volunteer only if you have the time and truly want to contribute.  
