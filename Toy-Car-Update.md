@@ -9,6 +9,6 @@ A brand-new Toy Car model for Cobble will be added, featuring multiple interacti
 
 Talas will also be able to interact with the Toy Car by grabbing, throwing, or crushing it.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

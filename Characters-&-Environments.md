@@ -76,6 +76,6 @@ You can expect a chicken, an antelope, a spider, a third rat, a lizard, a fox, a
 
 Some of them are not ready yet, either because they would add too much work for the v0.5 update or because they still need more development to truly bring something unique to the game.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

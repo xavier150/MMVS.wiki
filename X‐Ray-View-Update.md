@@ -6,6 +6,6 @@ This update will be available after the Talas Paws update and is expected to req
 This update will allow players to see through certain elements and will improve body deformation animations.
 It will be possible to clearly see Cobble flattened between Talas’ paw and the ground, see through Talas’ shoes when trapped inside, and let the Game Master view through walls.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

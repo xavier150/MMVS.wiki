@@ -9,6 +9,6 @@ It will also open part of the game's API, enabling the ability to send and recei
 For example, a local Python script could send commands to the game or listen for specific in-game events, such as when the player gets stomped.
 This system could also be used to connect external devices (such as haptic feedback or interactive toys) for a fully synchronized experience.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

@@ -1,4 +1,4 @@
-Note for dev and modding.
+Notes for dev and modding.
 
 ### Prepare Engine
 - Linux [Prepare Engine (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux))

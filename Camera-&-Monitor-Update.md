@@ -14,6 +14,6 @@ Talas will also be able to interact with the cameras.
 
 As a bonus, I may add the ability to play videos on the screens, either locally or via a network stream like YouTube, but this is still undecided.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

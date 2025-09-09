@@ -9,6 +9,6 @@ The main goal is to improve the environment system, optimize CPU performance (es
 This will allow me to significantly enhance the visual quality of the game's environments and increase the level of detail at very small scales.
 I also plan to review the lighting and dynamic object management related to Talas’ house. Maybe Day and Night mode.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

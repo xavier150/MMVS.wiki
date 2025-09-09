@@ -2,7 +2,7 @@
 ```
 git config --global core.autocrlf false
 git rm --cached -r .
-et git config core.fileMode false
+git config core.fileMode false
 ```
 
 ```

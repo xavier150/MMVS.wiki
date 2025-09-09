@@ -8,6 +8,6 @@ Talas will be able to shower or take baths. He might also take the opportunity t
 
 This update will also introduce new gameplay elements, allowing Cobble to swim in the water, wash Talas' paws with soap, or even drown.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

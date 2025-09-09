@@ -47,6 +47,6 @@ Related dev blogs
 * [February 2025](https://www.bleuraven.fr/mmvs/devblog/february-2025)
 * [March 2025](https://www.bleuraven.fr/mmvs/devblog/march-2025) (In progress...)
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

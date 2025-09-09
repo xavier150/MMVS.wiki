@@ -3,10 +3,10 @@
 ### Title  
 Add a title with the game version and a brief summary of the issue.  
 **Example:** 
-`[v0.4.5 - Alpha] Fatal error in Talas digestive system (Deset map)` 
+`[v0.4.5 - Alpha] Fatal error in Talas digestive system (Desert map)` 
 
-And for game testers the versions include the preview increment so add it the the Title.  
-**Example:** For v0.4.6 - Alpha Preview 19 -> `[v0.4.6 - Alpha 19] Starting new game settings does not applies.` 
+And for game testers the versions include the preview increment so add it to the Title.  
+**Example:** For v0.4.6 - Alpha Preview 19 -> `[v0.4.6 - Alpha 19] Starting new game settings do not apply.` 
 
 ---
 
@@ -36,7 +36,7 @@ You can include information such as:
 ### Platforms
 Specify the platform: **Windows**, **Linux**, **Steam Deck**, etc.  
 For VR issues, include details like the **headset model** and the **API used** (SteamVR, OpenXR, etc.).
-For multiplayer bugs if you add if happend on client side, server side, both?
+For multiplayer bugs, if you add whether it happened on client side, server side, or both?
 
 ---
 

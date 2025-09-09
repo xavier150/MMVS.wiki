@@ -1,6 +1,6 @@
-### Console Variables and Command.
-MMVS allow you to use generic non-debug Unreal Engine commands and custom commands from the game.  
-Press R for open debug menu and enter commands.
+### Console Variables and Commands.
+MMVS allows you to use generic non-debug Unreal Engine commands and custom commands from the game.  
+Press **R** to open the debug menu and enter commands.
 
 If you know useful commands you can ask me to add new ones or to complete those already present!  
 Edit: Since v0.4.2 cheat commands are disabled. See the cheat page: [Cheat Codes](https://github.com/xavier150/MMVS/wiki/Cheat-Codes)
@@ -23,7 +23,7 @@ Command | Default | Use/effect
 /tpe cro| -- |Teleport to Talas crop.
 /tpe pov| -- |Teleport to Talas proventriculus.
 /tpe giz| -- |Teleport to Talas gizzard.
-/tpe duo| -- |Teleport to Talas duuodenum.
+/tpe duo| -- |Teleport to Talas duodenum.
 /tpe sina| -- |Teleport to Talas small intestine (A).
 /tpe sinb| -- |Teleport to Talas small intestine (B).
 /tpe sinc| -- |Teleport to Talas small intestine (C).

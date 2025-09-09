@@ -12,6 +12,6 @@ It will be possible to get crushed between Talas’ skin wrinkles or drown in dr
 
 In bonus it will also be possible to explore the environment around Talas paws and explore his Winter shoes.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

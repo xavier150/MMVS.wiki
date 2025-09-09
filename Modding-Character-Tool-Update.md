@@ -11,6 +11,6 @@ With the modding tools, it will be possible to modify certain elements of the ga
 This update will not include support for custom animations yet, the characters will still use Talas and Cobble’s existing animations.
 It is important to note that these changes will only work locally. This means that players will need to use the same mods to play together.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

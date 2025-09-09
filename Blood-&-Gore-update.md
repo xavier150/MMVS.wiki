@@ -9,6 +9,6 @@ With blood and gore enabled, it will be possible to experience more detailed cru
 
 This will also unlock new context-based situations, for example, if Cobble falls into the blender, gets microwaved, or similar scenarios.
 
-# Others
-see the road maps, other updates, goals and votes info!  
+# Other Information
+See the road maps, other updates, goals and votes info!  
 -> [Road Map, Updates, Goals](https://github.com/xavier150/MMVS/wiki/Road-Map) <-

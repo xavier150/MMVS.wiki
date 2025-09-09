@@ -1,9 +1,9 @@
 # Cheat Code Library
 
-Open the chat menu and type the cheat commands below to active the cheat code.  
-I highly encourage you to explore the game and enjoy it before use cheat codes!
+Open the chat menu and type the cheat commands below to activate the cheat code.  
+I highly encourage you to explore the game and enjoy it before using cheat codes!
 
-Some cheat code are hidden for the momment. I will reveal it later and you can find some in the game.
+Some cheat codes are hidden for the moment. I will reveal them later and you can find some in the game.
 
 Please note that these are the current cheat codes for version 0.4.5.
 
@@ -38,7 +38,7 @@ Please note that these are the current cheat codes for version 0.4.5.
 | Crumb: Spawn a crumb. | *** | None |
 | Remove All Crumbs: Remove all spawned crumbs. | *** | None |
 | Talas Shoes: Spawn new Talas shoes. | *** | None |
-| Remove All Talas Shoes: Remove all spawned Talas shoes.. | *** | None |
+| Remove All Talas Shoes: Remove all spawned Talas shoes. | *** | None |
 
 ### Character State
 
