@@ -83,7 +83,13 @@ Then
 - Download the latest Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
 https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
 
-Open Editor
+### Build UnrealLightmass
+MMVS use CPU Lightmass.
+```
+./Engine/Build/BatchFiles/Build.bat UnrealLightmass Win64 Development -verbose
+```
+
+### Open Editor
 ```
 ./Engine/Binaries/Win64/UnrealEditor.exe
 ```

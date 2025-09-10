@@ -95,7 +95,13 @@ OR
 * Set Launch UnrealEditor (Development)
 * Run Build (Ctrl+F5)
 
-Open Editor
+### Build UnrealLightmass
+MMVS use CPU Lightmass.
+```
+./Engine/Build/BatchFiles/Linux/Build.sh UnrealLightmass Linux Development -verbose
+```
+
+### Open Editor
 ```
 ./Engine/Binaries/Linux/UnrealEditor
 ```
