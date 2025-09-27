@@ -31,6 +31,7 @@ If you want see the cheat codes in previous versions, you can check the older re
 | Spot Light: Spawn a spot light. | *** | None |
 | Remove Last PM Object: Remove last spawned photo mode object. | *** | None |
 | Remove PM Objects: Remove all photo mode objects. | *** | None |
+| Spawn Blood Decal: Spawn a new blood decal as a PhotoMode | *** | Scale (default: 1) |
 
 ### Actors Spawn
 
@@ -53,6 +54,7 @@ If you want see the cheat codes in previous versions, you can check the older re
 | Set Max Health: Set player max health. | `/cheat_setmaxhealth` | New Max Health (default: 100) |
 | Set Max Health Regen: Set player max health regeneration. | `/cheat_setmaxhealthregen` | New Max Health Regen (default: 90) |
 | Allow Negative Health: Set whether negative health is allowed or not. | `/cheat_allownegativehealth` | None |
+| Out of Bound Camera Distance: Allows you to zoom out 10 times more. | `/cheat_farcam` | None |
 
 ### Character Scale
 
