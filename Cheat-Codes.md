@@ -114,11 +114,11 @@ If you want see the cheat codes in previous versions, you can check the older re
 
 | Effect | Code | Arguments |
 |------------|------------|------------|
-| Ragdoll: Activate the ragdoll (a bit broken). | *** | None |
-| Upper Ragdoll: Activate upper body ragdoll. | *** | None |
-| Physical Fullbody: Activate fullbody physical control. | *** | None |
-| Reset Physical Body: Reset the physical collisions on the body. | *** | None |
-| Disable Physical: Disable body physical collisions. | *** | None |
+| Ragdoll: Activate the ragdoll (a bit broken). | `/cheat_jetombe` | None |
+| Upper Ragdoll: Activate upper body ragdoll. | `/cheat_bebo` | None |
+| Physical Fullbody: Activate fullbody physical control. | `/cheat_coolbebo` | None |
+| Reset Physical Body: Reset the physical collisions on the body. | `/cheat_restbo` | None |
+| Disable Physical: Disable body physical collisions. | `/cheat_pasbebo` | None |
 
 ### Mini Game Tools
 
