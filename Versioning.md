@@ -17,3 +17,6 @@ MMVS now follows this versioning format:
 Example:  
 - `0.4.0.1-ap19` means `v0.4.0.1 - Alpha Preview 19` (internal test build)  
 - `0.4.0.1-a` means `v0.4.0.1 - Alpha` (public release)
+
+For zip files I remove the the patch when it is zero and I don't separate the phase with a dash.
+- `MMVS - v0.4.4.1 Alpha - Win64.zip`
