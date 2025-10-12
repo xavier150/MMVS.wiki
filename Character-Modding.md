@@ -57,6 +57,12 @@ I don't know how to do code injection, but you can add details if you want.
 # Character Skeleton
 
 ### Twist bones and multi bones limb
+The IK retargeting in Unreal Engine 5.4 produces weird results when a straight limb segment change the number of bones between the source and target skeletons.  
+This is because the FK phases that will try to curve all bone to match the source animation.
+
+We want the limb to stay straight, so it better to use a single bone per limb segment.  
+If you use twist bones that not an issue you just have to reparent the bone chain the not include them in the IK Rig chain.
+
 Before:  
 <img width="418" height="679" alt="image" src="https://github.com/user-attachments/assets/44e40a33-0f35-4c40-bb27-aa9e34a7303f" />
 <img width="480" height="240" alt="image" src="https://github.com/user-attachments/assets/dc8815c7-1407-488c-91e1-789633d5078f" />
