@@ -9,4 +9,7 @@ Notes for dev and modding.
 - Windows [Prepare Project (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Windows))
 
 ### Build Project
-- Linux [Cross‐Compilation](https://github.com/xavier150/MMVS/wiki/Cross%E2%80%90Compilation)
+- [Cross‐Compilation](https://github.com/xavier150/MMVS/wiki/Cross‐Compilation)
+
+### Debug Crashes
+- [Debug Crashes (Windows)](https://github.com/xavier150/MMVS/wiki/Debug-Crashes-(Windows))

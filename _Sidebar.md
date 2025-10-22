@@ -37,6 +37,8 @@
     - [Prepare Engine (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Windows))
     - [Prepare Project (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Linux))
     - [Prepare Project (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Windows))
+    - [Cross‐Compilation](https://github.com/xavier150/MMVS/wiki/Cross‐Compilation)
+    - [Debug Crashes (Windows)](https://github.com/xavier150/MMVS/wiki/Debug-Crashes-(Windows))
 - [Character Modding](https://github.com/xavier150/MMVS/wiki/Character-Modding)
 
 ### Additional Detail
