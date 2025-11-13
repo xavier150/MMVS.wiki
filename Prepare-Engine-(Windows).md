@@ -96,13 +96,13 @@ The following plugin need to be installed in the engine, not in the project.
 **Visual Studio Integration Tool Status**
 (v2.5 for Unreal Engine 5.4) <- Can be installed from Visual Studio in the "Unreal Engine Integration Configuration" page.
 
+**CesiumForUnreal**
+- Install it from GitHub in Unreal Engine 5.4 [GitHub link](https://github.com/CesiumGS/cesium-unreal/releases) Install the version v2.21.0 for Unreal Engine 5.4
+- then extract and copy the folder "CesiumForUnreal" to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
+
 **Assets Cleaner - Project Cleaning Tool**
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
-- then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the build from source folder in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace`
-
-**CesiumForUnreal**
-- Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/76c295fe-0dc6-4fd6-8319-e9833be427cd)
-- then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace`
+- then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace`
 
 ### Open Editor
 ```
