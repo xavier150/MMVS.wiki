@@ -1,11 +1,11 @@
 # Release logs
 
 ### Talas Vore & Stomach Tour
-  - [v0.4.7 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7_Alpha.md) (Talas Vore & Sound Design) (In progress...)
-  - [v0.4.6.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6.2_Alpha.md) (Talas Vore & Animations - Patch 2) (In progress...)
-  - [v0.4.6.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6.1_Alpha.md) (Talas Vore & Animations - Patch 1)
-  - [v0.4.6 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6_Alpha.md) (Talas Vore & Animations)
-  - [v0.4.5 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5_Alpha.md) (Talas Vore & Stomach Tour)
+  - [v0.4.7 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7_Alpha.md) (Sound Design) (In progress...)
+  - [v0.4.6.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6.2_Alpha.md) (Animations - Patch 2) (In progress...)
+  - [v0.4.6.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6.1_Alpha.md) (Animations - Patch 1)
+  - [v0.4.6 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6_Alpha.md) (Animations)
+  - [v0.4.5 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.5_Alpha.md) (Stomach Tour)
 ### New Talas Animations
   - [v0.4.4.3 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.4.3_Alpha.md)
   - [v0.4.4.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.4.2_Alpha.md)
