@@ -1,32 +1,30 @@
 ## About Preview Builds
-Preview builds are unstable versions meant to be tested privately and to receive feedback, to look for bugs and glitches, etc. These versions aren't to be released to the public. About Pre Alpha
-Pre-Alphas are unstable versions meant to be tested privately and to receive feedback, to look for bugs and glitches, etc. These versions aren’t to be released to the public.
+Preview builds are development versions meant to be tested privately and to receive feedback, to look for bugs and glitches, etc.  
+These versions aren't to be released to the public.
 More info about game version: https://github.com/xavier150/MMVS/wiki/Versions
 
 ## Game tester work
-Game testers that do not just start the game, do a quick test and go away. If you want to be a Game Tester I need your time to do a lot of tests in specific contexts. Example: 
-- If I send a build to beta testers focusing on the UI. I need to check all UI pages and try to break them. Find the bugs and how to reproduce them so I can find them on my side and fix them.  
-- If I do a build focusing on locomotion. I need you to do several jumps or switch crouch/stand up several times, all this to try to break the game locomotion, and find how to reproduce the bug.
+Game testers who do not just start the game, do a quick test and go away.  
+If you want to be a Game Tester, I need your time to do a lot of tests in specific contexts. Example: 
+- If I send a build to beta testers focusing on the UI, you need to check all UI pages and try to break them.  
+- If I do a build focusing on locomotion, you need to do several jumps or switch crouch/stand up several times, all this to try to break the game locomotion.
 
-Game testing may be fun but in most cases it gets repetitive and mind-numbing after a while.  
-You're not even playing the game you're just testing the same thing over and over again.
+Once you find a bug, you need to report it properly in a valid form.  
+The most important thing is explaining how to reproduce the bug with step-by-step instructions.  
+Here is the report form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)  
+Taking screenshots and recording videos help a lot.
 
-There's a lot of different ways to test the game and report the bugs.  
-You can take screenshots, record videos, write a list of bugs and show how to reproduce them etc.
+Game testing may be fun, but in most cases it gets repetitive and mind-numbing after a while.  
+You're not even playing the game, you're just testing the same thing over and over again.
+During testing sessions I release around 1 to 2 builds per week.
 
-Here is the report form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
+## I want to volunteer as a game tester for MMVS!
+You should know that being a game tester for MMVS is a voluntary position, so you won't be paid for your work.  
+You will have to work remotely from home or any compatible computer.  
+I need you to be available and take the time to test the builds I send you.
 
-## I'm volunteering to become a game tester of MMVS!
-Ok but wait:
-- Game testing for MMVS is a time-consuming and unpaid job. 
-- You will have to work remotely from home or a compatible computer.
-- I need you to be available and take the time to test each build I send.
-
-I hope you understand that, so be voluntary only if you can and really want to.  
-If you read all this documentation and still want to be part of the Game Tester team, contact me on Discord or at [xavierloux.loux@gmail.com](mailto:xavierloux.loux@gmail.com) 
-
-- I'm looking for VR game testers.
-- I'm looking for Steam Deck game testers.
+I hope you understand this, so only volunteer if you can and really want to.  
+If you've read all this documentation and still want to be part of the Game Tester team, contact me on Discord or at [xavierloux.loux@gmail.com](mailto:xavierloux.loux@gmail.com) 
 
 ## I want to be a paid game tester of MMVS
 Please read the [job page](https://www.bleuraven.fr/job).
