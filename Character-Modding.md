@@ -126,7 +126,7 @@ Or you can fix that manually by exporting the textures from Blender and recreate
 If a material use procedural it may better to bake the texture than fully recreate it in Unreal Engine.
 Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
 
-<img width="1815" height="444" alt="image" src="https://github.com/user-attachments/assets/aa76c42d-854e-4727-ab15-386525569e96"/>
+![image](https://github.com/user-attachments/assets/aa76c42d-854e-4727-ab15-386525569e96)
 
 Useful tuto: [How to bake textures in Blender](https://youtu.be/ikeC0MXZBKE?si=TSn57nVs8jm9mS7f)
 
