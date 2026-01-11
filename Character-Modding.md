@@ -1,4 +1,4 @@
-## Character Modding Tools
+## In-Game Character Import Tool
 
 The in-game character import tool is not yet ready.  
 Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
@@ -54,7 +54,74 @@ ConfigComponent->AddCharacterModConfig(CharacterModConfig);
 
 I don't know how to do code injection, but you can add details if you want.
 
-# Character Skeleton
+
+# Character Modding (Editor and SDK)
+
+The sdk is currently not ready. 
+Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
+
+## Blender to Unreal Engine
+Before all try to have a clean working file, with correct names and hierarchy. 
+No xxx.001 names, in objects, bones, materials, etc.
+This will avoid you many problems later.
+
+
+Download and install the add-on [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation).
+
+1. Select the Armature you want to export.
+2. Open the Tool panel in 3D View (N), enlarge it.
+3. Open Unreal Engine Panel > Object > General.
+4. Set the export Type property to "Export Recursive"
+5. Set the Export Procedure property to "Blender Standard (glTF 2.0)
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/6355b08b-d362-4f15-894c-3c5322fa6644)  
+
+More details: [Skeletal Meshs ‐ Quick Start](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Skeletal-Meshs-%E2%80%90-Quick-Start)
+
+Now in Object -> Misc -> Material
+Check Import Materials, Import Textures.
+(I strongly recomand to do that at the first import then uncheck material and textures.)
+
+Note: In most of case you alos need to check Invert Normal Maps.
+Blender use OpenGL normal maps while Unreal Engine use DirectX normal maps.
+Invert the green channel fix the issue.
+(I strongly recomand to always use OpenGL normal maps for all tools)
+
+If your character use different parts (Body, Clothes, Accessories, etc.) you have to use modular skeletal mesh. -> [Modular skeletal mesh](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Modular-skeletal-mesh)
+
+The most simple is to use several collections for each part of the character.
+- Body
+- Shoes
+- Hat
+
+Or use several collections for each character mix 
+- Body + Clothes + Accessories
+- Body + Accessories
+- etc.
+
+<img width="1042" height="893" alt="image" src="https://github.com/user-attachments/assets/b686e73c-e982-475b-8b7d-f819406b15a4" />
+
+Now in the export panel -> Nomenclature
+Set the value Unreal Import Module to "MMVS_ModsRoot"
+Set the value Unreal Import Location to "Characters/[CharacterName]_Character/Meshes"
+(This avoids conflicts with other mods and characters)
+
+When it done please check to potential problems with the Check Potential Issues button.
+This will check all common problems and how to fix them.
+Then if all is clean you can export the character.
+
+1. In the export panel click on "Export For Unreal Engine" 
+2. Copy import script with "Copy import script (Assets)"  
+![image](https://user-images.githubusercontent.com/7216958/235933414-a6de54c3-df9a-4528-9020-cee5ccaa0258.png)  
+
+3. In Unreal Engine paste with Ctrl+V in console and press enter.  
+![image](https://user-images.githubusercontent.com/7216958/235933825-f562351f-b5a2-49a1-a0c6-0f68b3db8985.png)
+
+
+## Materials and Textures
+Depending how you setup the materials and textures in Blender it possible the gltf didn't export and import them correctly.
+You can fix that manually by exporting the textures from Blender and recreate the materials in Unreal Engine.
+
+## Character Skeleton
 
 ### Twist bones and multi bones limb
 The IK retargeting in Unreal Engine 5.4 produces weird results when a straight limb segment change the number of bones between the source and target skeletons.  
