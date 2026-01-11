@@ -97,7 +97,7 @@ Or use several collections for each character mix
 - Body + Accessories
 - etc.
 
-<img width="1042" height="893" alt="image" src="https://github.com/user-attachments/assets/b686e73c-e982-475b-8b7d-f819406b15a4"/>
+![image](https://github.com/user-attachments/assets/b686e73c-e982-475b-8b7d-f819406b15a4)
 
 Now in the export panel -> Nomenclature
 Set the value Unreal Import Module to "MMVS_ModsRoot"
