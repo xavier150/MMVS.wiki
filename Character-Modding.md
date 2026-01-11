@@ -57,14 +57,13 @@ I don't know how to do code injection, but you can add details if you want.
 
 # Character Modding (Editor and SDK)
 
-The sdk is currently not ready. 
+The sdk is currently not ready. The following notes are set for later when the SDK is available.
 Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
 
 ## Blender to Unreal Engine
 Before all try to have a clean working file, with correct names and hierarchy. 
 No xxx.001 names, in objects, bones, materials, etc.
 This will avoid you many problems later.
-
 
 Download and install the add-on [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation).
 
@@ -98,7 +97,7 @@ Or use several collections for each character mix
 - Body + Accessories
 - etc.
 
-<img width="1042" height="893" alt="image" src="https://github.com/user-attachments/assets/b686e73c-e982-475b-8b7d-f819406b15a4" />
+<img width="1042" height="893" alt="image" src="(https://github.com/user-attachments/assets/b686e73c-e982-475b-8b7d-f819406b15a4)
 
 Now in the export panel -> Nomenclature
 Set the value Unreal Import Module to "MMVS_ModsRoot"
@@ -118,8 +117,29 @@ Then if all is clean you can export the character.
 
 
 ## Materials and Textures
-Depending how you setup the materials and textures in Blender it possible the gltf didn't export and import them correctly.
-You can fix that manually by exporting the textures from Blender and recreate the materials in Unreal Engine.
+Now in MMVS_ModsRoot/Characters/[CharacterName]_Character/Meshes
+You can find all the imported assets.
+
+Depending how you setup the materials and textures in Blender it possible the gltf didn't export and import them correctly. You can remove all try to fix in Blender and re-export/import.
+Or you can fix that manually by exporting the textures from Blender and recreate the materials in Unreal Engine.
+
+If a material use procedural it may better to bake the texture than fully recreate it in Unreal Engine.
+Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
+
+<img width="1815" height="444" alt="image" src="https://github.com/user-attachments/assets/aa76c42d-854e-4727-ab15-386525569e96" />
+
+Useful tuto: [How to bake textures in Blender](https://youtu.be/ikeC0MXZBKE?si=TSn57nVs8jm9mS7f)
+
+When it done move all the materials to MMVS_ModsRoot/Characters/[CharacterName]_Character/Materials
+All the textures to MMVS_ModsRoot/Characters/[CharacterName]_Character/Textures
+
+## Character Actor
+Create a new "BP" folder for the character blueprint and game logic in MMVS_ModsRoot/Characters/[CharacterName]_Character/BP
+
+## Character Size
+Please use a common human size for the character.
+If you chracter should be giant or tiny you can scale it in game directly.
+
 
 ## Character Skeleton
 
