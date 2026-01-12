@@ -133,8 +133,71 @@ Useful tuto: [How to bake textures in Blender](https://youtu.be/ikeC0MXZBKE?si=T
 When it done move all the materials to MMVS_ModsRoot/Characters/[CharacterName]_Character/Materials
 All the textures to MMVS_ModsRoot/Characters/[CharacterName]_Character/Textures
 
-## Character Actor
+## Character Animation Blueprint
+Create a new "Animations" folder for the character animations in MMVS_ModsRoot/Characters/[CharacterName]_Character/Animations
+- Create a new Animation Blueprint based on "TagModAnimInstance" and name it "ABP_[CharacterName]_CopyPose"
+- Open it and in the AnimGraph add a "Copy Pose from Mesh" node.
+	In the settings check "Use Attached Parent", "Copy Curves" and "Copy Custom Attributes".
+
+- Add a "MMVS Varitation" Check "Apply Head rescale in FPV" and select the head bone name.
+	This is used to rescale the head at zero when the player switch to FPV mode. 
+	(Don't use it if you use a different model for FPV already set without head)
+
+- Connect "Copy Pose from Mesh" to "MMVS Varitation" and then to "Output Pose".
+- Save and close it.
+
+## IK Retargeting Asset
+This step is complicated for the moment. I will add more details later.
+- Go in MMVS_ModsRoot/Characters/[CharacterName]_Character/Animations
+- Create a new "IKRig" asset and name it "[CharacterName]_IKRig"
+- Open it and setup Full body IK Solver.
+- Create a new "IKRetargeter" asset and name it "RTG_CobbleTo[CharacterName]"
+- Create a new "IKRetargeter" asset and name it "RTG_TalasTo[CharacterName]"
+
+## Character Actor Blueprint
 Create a new "BP" folder for the character blueprint and game logic in MMVS_ModsRoot/Characters/[CharacterName]_Character/BP
+- Create a new Blueprint Class based on "Actor" and name it "B_[CharacterName]"
+- Create a new Blueprint Class based this time on "B_[CharacterName]" and name it "B_[CharacterName]_FPV"
+
+- Open "B_[CharacterName]" and add your character main Skeletal Mesh Component.
+- In the Details panel set the Anim Class to "ABP_[CharacterName]_CopyPose"
+
+## Character Mod Init
+- Go in MMVS_ModsRoot/Characters/[CharacterName]_Character
+- Right click -> Miscellaneous -> Data Asset select "TagModInit" as the class.
+- Name it "ModInit_[CharacterName]"
+Here you created the mod init that will be used to detect and load game mods.
+
+- Create a new Data Asset, this time select "TagGameModDataAsset" as the class. 
+- Name it "Mod_[CharacterName]"
+Here you created your mod, you can add Title, Description, Author, Version, etc.
+
+- Create a new Data Asset, and select "TagCharacterModConfig" as the class.
+- Name it "CMC_[CharacterName]ForCobble"
+- Redo it and name it "CMC_[CharacterName]ForTalas"
+Here you created the two character configuration for your mod, one to replace Cobble and one for Talas.
+Here you can set the character name, description, picture, etc.
+
+- Open "ModInit_[CharacterName]" in Game Mods add a new entry and set: "Mod_[CharacterName]"
+- Close and save
+Open "Mod_[CharacterName]" in Character Mod Configs add two new entries and set:
+- "CMC_[CharacterName]ForCobble"
+- "CMC_[CharacterName]ForTalas"
+- Close and save
+
+- Open "CMC_[CharacterName]ForCobble" and set:
+	- Config Tags: Add "Character.Cobble"
+	- Character Fullbody Cosmetic Actor: "B_[CharacterName]"
+	- Character Fullbody Cosmetic Actor FPV: "B_[CharacterName]_FPV"
+	- Cosmetic Set Method: "Retarget Cosmetic Set"
+	- IK Retargeting Asset: "RTG_CobbleTo[CharacterName]"
+	- Addditional Modifications Tags: Add "Modding.Character.DisableDigestiveThreads", "Modding.Character.DisableFootThreads" and "Modding.Character.DisableSweatDrop".
+- Close and save
+- Do the same for "CMC_[CharacterName]ForTalas" but use "Character.Talas" and "RTG_TalasTo[CharacterName]"
+
+## Build mod package
+Now you have to build the mod package to be able to use it in game.
+This step it not ready yet possible for the moment.
 
 ## Character Size
 Please use a common human size for the character.
