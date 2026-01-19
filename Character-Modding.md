@@ -253,7 +253,7 @@ Note: This step may complicated I will to automate in future.
 			- RightRingToes
 			- RightPinkyToes
 		
-		<img width="1918" height="987" alt="image" src="https://github.com/user-attachments/assets/27f94ffb-3a6c-4aca-920c-4a62b59c3dc9" />
+	<img width="1918" height="987" alt="image" src="https://github.com/user-attachments/assets/27f94ffb-3a6c-4aca-920c-4a62b59c3dc9" />
 
 
 
