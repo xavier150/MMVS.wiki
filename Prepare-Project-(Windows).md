@@ -22,11 +22,13 @@ The Wwise plugin is not included and ignored in the main SVN repo.
 And the installation on Engine contain issues to I install it on the project side.
 
 - Install Audiokinetic Launcher and run it. https://www.audiokinetic.com/en/download/
-- Wwise -> Install A new Version -> All -> 2022.1 -> 2022.1.19 -> Install (I don't use the latest because I need use a compatible version with Unreal Engine 5.4)
+- Wwise -> Install A new Version -> All -> 2024.1 -> 2024.1.8.8979 -> Install (I don't use the latest because I need use a compatible version with Unreal Engine 5.4)
+- Include SDK(C++) files
+- Deployment Platforms: Check Linux, Windows
 Still in the launcher: 
 - Unreal Engine -> Open Other -> Navigate to MMVS UProject `M:\MMVS_ProjectFiles\engine\MacroMicroVRService.uproject` -> Select it.
-- Unreal Engine -> MAcro Micro VR Service -> Integrate Wwise in Project...
-    Integration Version: All -> 2022.1 -> 2022.1.19.8585
+- Unreal Engine -> Macro Micro VR Service -> Integrate Wwise in Project...
+    Integration Version: All -> 2024.1 -> 2024.1.8.8979.3839
     Unreal Engine Version: 5.4
     Wwise Project: Keep: `M:\MMVS_ProjectFiles\engine\engine_WwiseProject\engine_WwiseProject.wproj`
     Click Integrate.
