@@ -60,6 +60,33 @@ I don't know how to do code injection, but you can add details if you want.
 The sdk is currently not ready. The following notes are set for later when the SDK is available.
 Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
 
+## Character Skeleton
+Some tips to keep in mind (Any softwares)
+
+### Root bone
+Using a root bone help with the retargeting and animation.
+In Blender you can create a simple bone and name it "root". at the origin of the armature. (Not the pelvis or hips bone)
+
+### Character Size
+Please use a common human size for the character.
+If you chracter should be giant or tiny you can scale it in game directly.
+
+### Twist bones and multi bones limb
+The IK retargeting in Unreal Engine 5.4 produces weird results when a straight limb segment change the number of bones between the source and target skeletons.  
+This is because the FK phases that will try to curve all bone to match the source animation.
+
+We want the limb to stay straight, so it better to use a single bone per limb segment.  
+If you use twist bones that not an issue you just have to reparent the bone chain the not include them in the IK Rig chain.
+
+Before:  
+<img width="418" height="679" alt="image" src="https://github.com/user-attachments/assets/44e40a33-0f35-4c40-bb27-aa9e34a7303f" />
+<img width="480" height="240" alt="image" src="https://github.com/user-attachments/assets/dc8815c7-1407-488c-91e1-789633d5078f" />
+
+After:  
+<img width="352" height="603" alt="image" src="https://github.com/user-attachments/assets/efc5864b-f7e8-4b51-98a9-8dd702d34102" />
+<img width="436" height="236" alt="image" src="https://github.com/user-attachments/assets/a3be37b0-8586-4b65-b680-e6d4b72b2e1e" />
+
+
 ## Blender to Unreal Engine
 Before all try to have a clean working file, with correct names and hierarchy. 
 No xxx.001 names, in objects, bones, materials, etc.
@@ -146,11 +173,93 @@ Create a new "Animations" folder for the character animations in MMVS_ModsRoot/C
 - Connect "Copy Pose from Mesh" to "MMVS Varitation" and then to "Output Pose".
 - Save and close it.
 
-## IK Retargeting Asset
-This step is complicated for the moment. I will add more details later.
+## IK Rig Asset
+Note: This step may complicated I will to automate in future.
+
+### IK Rig Setup
 - Go in MMVS_ModsRoot/Characters/[CharacterName]_Character/Animations
 - Create a new "IKRig" asset and name it "[CharacterName]_IKRig"
-- Open it and setup Full body IK Solver.
+- Open it and setup "Full body IK" Solver.
+	- Right click on the Hips or Pelvis bone -> "Set Root Bone on selected solver". 
+		Root Behavior: "Free"
+		Pull Chain Alpha: 0.0
+	- Add IK Goals for hands and feet and name it: "LeftHandIK", "RightHandIK", "LeftFootIK", "RightFootIK"
+	- Set following settings for each goal:
+		- LeftHandIK -> Chain Depth: 2 (Forearm, Upperarm)
+		- RightHandIK -> Chain Depth: 2 (Forearm, Upperarm)
+		If plantigrade:
+		- LeftFootIK -> Chain Depth: 2 (LowerLeg, UpperLeg)
+		- RightFootIK -> Chain Depth: 2 (LowerLeg, UpperLeg)
+		If digitigrade:
+		- LeftFootIK -> Chain Depth: 3 (Calf, LowerLeg, UpperLeg)
+		- RightFootIK -> Chain Depth: 3 (Calf, LowerLeg, UpperLeg)
+
+	- Add settings for each bone with right click -> "Add settings to selected bone":
+	- Pelvis bone: -> Rotation Stiffness: 0.95
+	- Shoulder or Clavicle -> Rotation Stiffness: 0.95
+	- Forearm -> Set limit on "Free" for the axis that should rotate and set "Locked" for the others.
+		(Most of the time X is the free one)
+	- Foot -> Rotation Stiffness: 0.85
+	- Calf (If plantigrade) -> Set limit on "Limited" for the axis that should rotate and set "Locked" for the others.
+		(Most of the time X is the free one)
+		- Set Min -180, Max 105
+	- Ankle (If digitigrade) -> Set limit on "Limited" for the axis that should rotate and set "Locked" for the others.
+		(Most of the time X is the free one)
+		- Set Min -110, Max 180
+		- Rotation Stiffness: 0.5
+	- Lowerleg (If digitigrade) -> Set limit on "Limited" for the axis that should rotate and set "Locked" for the others.
+		(Most of the time X is the free one)
+		- Set Min -180, Max 105
+
+	You can adjust the settings to have better results depending on the character skeleton.
+	Don't forget to save.
+
+### Ik Retarget Chain Setup
+	- When all is done Click "Auto Create Retarget Chains"
+	Add the missing chains if some are not created.
+	- Set the following chains settings:
+		- Spine
+		- Neck
+		- Head
+		- Tail (If exist)
+		- Jaw (If exist)
+		- LeftArm -> IK Goal: LeftHandIK
+		- RightArm -> IK Goal: RightHandIK
+		- LeftLeg -> IK Goal: LeftFootIK
+		- RightLeg -> IK Goal: RightFootIK
+		- LeftClavicle
+		- RightClavicle
+
+		All fingers:
+			- LeftThumb
+			- LeftIndex
+			- LeftMiddle
+			- LeftRing
+			- LeftPinky
+			- RightThumb
+			- RightIndex
+			- RightMiddle
+			- RightRing
+			- RightPinky
+		All toes:
+			- LeftThumbToes
+			- LeftIndexToes
+			- LeftMiddleToes
+			- LeftRingToes
+			- LeftPinkyToes
+			- RightThumbToes
+			- RightIndexToes
+			- RightMiddleToes
+			- RightRingToes
+			- RightPinkyToes
+		
+		<img width="1918" height="987" alt="image" src="https://github.com/user-attachments/assets/27f94ffb-3a6c-4aca-920c-4a62b59c3dc9" />
+
+
+
+## IK Retargeting Asset
+Note: This step may complicated I will to automate in future.
+
 - Create a new "IKRetargeter" asset and name it "RTG_CobbleTo[CharacterName]"
 - Create a new "IKRetargeter" asset and name it "RTG_TalasTo[CharacterName]"
 
@@ -199,25 +308,5 @@ Open "Mod_[CharacterName]" in Character Mod Configs add two new entries and set:
 Now you have to build the mod package to be able to use it in game.
 This step it not ready yet possible for the moment.
 
-## Character Size
-Please use a common human size for the character.
-If you chracter should be giant or tiny you can scale it in game directly.
 
-
-## Character Skeleton
-
-### Twist bones and multi bones limb
-The IK retargeting in Unreal Engine 5.4 produces weird results when a straight limb segment change the number of bones between the source and target skeletons.  
-This is because the FK phases that will try to curve all bone to match the source animation.
-
-We want the limb to stay straight, so it better to use a single bone per limb segment.  
-If you use twist bones that not an issue you just have to reparent the bone chain the not include them in the IK Rig chain.
-
-Before:  
-<img width="418" height="679" alt="image" src="https://github.com/user-attachments/assets/44e40a33-0f35-4c40-bb27-aa9e34a7303f" />
-<img width="480" height="240" alt="image" src="https://github.com/user-attachments/assets/dc8815c7-1407-488c-91e1-789633d5078f" />
-
-After:  
-<img width="352" height="603" alt="image" src="https://github.com/user-attachments/assets/efc5864b-f7e8-4b51-98a9-8dd702d34102" />
-<img width="436" height="236" alt="image" src="https://github.com/user-attachments/assets/a3be37b0-8586-4b65-b680-e6d4b72b2e1e" />
 
