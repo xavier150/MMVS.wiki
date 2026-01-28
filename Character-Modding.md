@@ -174,13 +174,14 @@ Create a new "Animations" folder for the character animations in MMVS_ModsRoot/C
 - Save and close it.
 
 ## IK Rig Asset
-Note: This step may complicated I will to automate in future.
+Note: This step may complicated I will try to automate in future.
 
 ### IK Rig Setup
 - Go in MMVS_ModsRoot/Characters/[CharacterName]_Character/Animations
 - Create a new "IKRig" asset and name it "[CharacterName]_IKRig"
 - Open it and setup "Full body IK" Solver.
-	- Right click on the Hips or Pelvis bone -> "Set Root Bone on selected solver". 
+	- Right click on the Hips or Pelvis bone -> "Set Retarget Root".
+	- Right click again on the Hips or Pelvis bone -> "Set Root Bone on selected solver". 
 		Root Behavior: "Free"
 		Pull Chain Alpha: 0.0
 	- Add IK Goals for hands and feet and name it: "LeftHandIK", "RightHandIK", "LeftFootIK", "RightFootIK"
@@ -218,6 +219,7 @@ Note: This step may complicated I will to automate in future.
 	- When all is done Click "Auto Create Retarget Chains"
 	Add the missing chains if some are not created.
 	- Set the following chains settings:
+		- Root (If exist)
 		- Spine
 		- Neck
 		- Head
@@ -252,15 +254,27 @@ Note: This step may complicated I will to automate in future.
 			- RightMiddleToes
 			- RightRingToes
 			- RightPinkyToes
-		
+
 <img width="480" height="246.75" alt="image" src="https://github.com/user-attachments/assets/27f94ffb-3a6c-4aca-920c-4a62b59c3dc9" />
+
+You can now save and close the IK Rig asset.
 
 
 ## IK Retargeting Asset
-Note: This step may complicated I will to automate in future.
+Note: I will try to automate this step in future too.
 
 - Create a new "IKRetargeter" asset and name it "RTG_CobbleTo[CharacterName]"
+- Open it and set Source IK Rig to "Cobble_IKRig"
 - Create a new "IKRetargeter" asset and name it "RTG_TalasTo[CharacterName]"
+- Open it and set Source IK Rig to "Talas_IKRig"
+
+For the both assets do the following:
+	- Set Target IK Rig to "[CharacterName]_IKRig"
+	- In CHain Mapping -> Auto-Map Chains -> Map All (Fuzzy)
+	- In Click LeftLeg chain
+		- Set Blend to Source: 1.0
+		- Set Static Offset to fit with the character leg position.
+
 
 ## Character Actor Blueprint
 Create a new "BP" folder for the character blueprint and game logic in MMVS_ModsRoot/Characters/[CharacterName]_Character/BP
