@@ -45,6 +45,16 @@ More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-star
 ## Get Steam Audio Plugin
 1. Download the Steam Audio plugin for Unreal Engine from https://valvesoftware.github.io/steam-audio
 2. Extract "SteamAudio" and "SteamAudioWwise" folders into `M:\MMVS_ProjectFiles\engine\Plugins\`
+3. Open `M:\MMVS_ProjectFiles\engine\Plugins\SteamAudio\SteamAudio.uplugin` and add SteamAudioWwise Dependenciesfor SteamAudio module.
+```json
+    {
+      "Name": "SteamAudio",
+      "Type": "Runtime",
+      "LoadingPhase": "Default",
+      "WhitelistPlatforms": [ "Win64", "Linux", "Mac", "Android", "IOS" ],
+      "AdditionalDependencies": [ "SteamAudioWwise" ]
+    }
+```
 
 ### Update Unreal Engine Source Code
 Macro Micro VR Service use a custom source build of Unreal Engine 5.4  
