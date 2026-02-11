@@ -38,9 +38,9 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue.
 
 ### 🐛 Bug reports (forums)
 Here you can report any bug. One post per bug, you need to respect a strict form.  
-Both major and minor bugs.
-Here is the form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
-To found crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
+Both major and minor bugs.  
+- Here is the form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
+- To found crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
 
 In the bug report forum I will use specific tags to check the status of the bug:
 
