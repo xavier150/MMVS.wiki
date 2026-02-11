@@ -103,3 +103,4 @@ It is why I use the slowmode in this channel.
 
 ## Tips
 To help with the reports I have a page that contains tips to report better.
+[Tips to reports](Report-Tips)
