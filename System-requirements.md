@@ -1,32 +1,116 @@
 # Recommended system requirements
 Warning: The statistics and recommended system requirements are subject to change with the next versions of the game.
+All configurations where not tested, these are just estimates based on the current performance of the game and the feedback from players.
 
-Info: 64-bit editions of Windows 10 or 11. (32-bit operating systems are no longer supported.)
-Or Linux
+Supported OS: Windows 10/11 64-bit, Linux, Linux Arm64.
 
-## Windows
-||VR Minimum| VR Recommended|Desktop Minimum| Desktop Recommended|
-|---|---|---|---|---|
-|OS:|Windows 10/11 64-bit|Windows 10/11 64-bit|Windows 10/11 64-bit|Windows 10/11 64-bit|
-|Processor:| ...|Core i5-7500 / Ryzen 5 1600|...|...|
-|Memory:| ...|16 GB RAM|...|...|
-|Graphics:| ...|NVIDIA GTX 1080 / RX Vega-64|...|...|
+# Windows
 
+## Windows (Desktop)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |Windows 10 64-bit version 21H1 (10.0.19043)        |Windows 11 64-bit (with updates)                   |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |8 GB RAM                                           |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580  / NVIDIA GTX 1060               |AMD Radeon RX 5700 XT /NVIDIA RTX 2070 Super       |
+|DirectX:                                           |Version 11                                         |Version 12                                         |
+|Storage:                                           |15 GB available space                              |15 GB available space                              |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
+## Windows (VR)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |Windows 10 64-bit version 21H1 (10.0.19043)        |Windows 11 64-bit (with updates)                   |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |8 GB RAM                                           |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580 / NVIDIA GTX 1070 Ti             |AMD Radeon RX 6800 XT / NVIDIA RTX 2080            |
+|DirectX:                                           |Version 11                                         |Version 12                                         |
+|Storage:                                           |15 GB available space                              |15 GB available space                              |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
+
+## Windows (Wireless VR)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |Windows 10 64-bit version 21H1 (10.0.19043)        |Windows 11 64-bit (with updates)                   |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |10 GB RAM                                          |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580 / NVIDIA GTX 1070 Ti             |AMD Radeon RX 6800 XT / NVIDIA RTX 2080            |
+|DirectX:                                           |Version 11                                         |Version 12                                         |
+|Storage:                                           |15 GB available space                              |15 GB available space                              |
+|Network:                                           |Local Network (Wi-Fi 5)                            |Local Network (Wi-Fi 6)                            |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
+Note: Wireless VR requires extra GPU/CPU load.
+
+# Linux
 
 ## Linux
-||VR Minimum| VR Recommended|Desktop Minimum| Desktop Recommended|
-|---|---|---|---|---|
-|OS:|Linux Ubuntu 18.04|Linux Ubuntu 18.04|Linux Ubuntu 18.04|Linux Ubuntu 18.04|
-|Processor:| ...|Core i5-7500 / Ryzen 5 1600|...|...|
-|Memory:| ...|16 GB RAM|...|...|
-|Graphics:| ...|NVIDIA GTX 1080 / RX Vega-64|...|...|
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |64-bit Linux (kernel ≥ 4.15, glibc ≥ 2.27)         |Linux, (with updates)                              |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |8 GB RAM                                           |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580  / NVIDIA GTX 1060               |AMD Radeon RX 5700 XT /NVIDIA RTX 2070 Super       |
+|Vulkan:                                            |1.2                                                |Last version                                       |
+|Storage:                                           |15 GB available space                              |15 GB available space                              |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-# Steam Deck
-Not yet supported.
+## Linux (VR)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |64-bit Linux (kernel ≥ 4.15, glibc ≥ 2.27)         |Linux, (with updates)                              |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |8 GB RAM                                           |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580 / NVIDIA GTX 1070 Ti             |AMD Radeon RX 6800 XT / NVIDIA RTX 2080            |
+|Vulkan:                                            |1.2                                                |Last version                                       |
+|Storage:                                           |15 GB available space                              |15 GB available space                              | 
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-## Mac OS
-Not yet supported.
+## Linux (Wireless VR)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |64-bit Linux (kernel ≥ 4.15, glibc ≥ 2.27)         |Linux, (with updates)                              |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |10 GB RAM                                          |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580 / NVIDIA GTX 1070 Ti             |AMD Radeon RX 6800 XT / NVIDIA RTX 2080            |
+|Vulkan:                                            |1.2                                                |Last version                                       |
+|Storage:                                           |15 GB available space                              |15 GB available space                              | 
+|Network:                                           |Local Network (Wi-Fi 5)                            |Local Network (Wi-Fi 6)                            |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
+Note: Wireless VR requires extra GPU/CPU load.
 
-## Quest 2
-Not yet supported.
+# Linux Arm64
+
+## Linux Arm64
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |64-bit Linux (kernel ≥ 4.15, glibc ≥ 2.27)         |Linux Arm64, (with updates)                        |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |8 GB RAM                                           |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580  / NVIDIA GTX 1060               |AMD Radeon RX 5700 XT /NVIDIA RTX 2070 Super       |
+|Vulkan:                                            |1.2                                                |Last version                                       |
+|Storage:                                           |15 GB available space                              |15 GB available space                              |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
+
+## Linux Arm64 (VR)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |64-bit Linux (kernel ≥ 4.15, glibc ≥ 2.27)         |Linux Arm64, (with updates)                        |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |8 GB RAM                                           |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580 / NVIDIA GTX 1070 Ti             |AMD Radeon RX 6800 XT / NVIDIA RTX 2080            |
+|Vulkan:                                            |1.2                                                |Last version                                       |
+|Storage:                                           |15 GB available space                              |15 GB available space                              | 
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
+
+## Linux Arm64 (Wireless VR)
+|                                                   |Minimum                                            |Recommended                                        |
+|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+|OS:                                                |64-bit Linux (kernel ≥ 4.15, glibc ≥ 2.27)         |Linux Arm64, (with updates)                        |
+|Processor:                                         |Core i5-7500                                       |Core i7-8700K                                      |
+|Memory:                                            |10 GB RAM                                          |16 GB RAM                                          |
+|Graphics:                                          |AMD Radeon RX 580 / NVIDIA GTX 1070 Ti             |AMD Radeon RX 6800 XT / NVIDIA RTX 2080            |
+|Vulkan:                                            |1.2                                                |Last version                                       |
+|Storage:                                           |15 GB available space                              |15 GB available space                              | 
+|Network:                                           |Local Network (Wi-Fi 5)                            |Local Network (Wi-Fi 6)                            |
+|Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
+Note: Wireless VR requires extra GPU/CPU load.
