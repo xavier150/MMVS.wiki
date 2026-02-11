@@ -13,28 +13,58 @@ I will also post important announcements related to the team, like new volunteer
 - **Blabla (chat)**  
 Here you can talk about anything, share memes, etc.
 
-- **Issue report (forums)**  
+- **Issue reports (forums)**  
 Here you can report every issue that is not a bug. And discuss inside.  
 Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
 
-- **Bug reports (forums)**  
-Here you can report any bug. One post per bug, you need to respect a strict form.  
-Both major and minor bugs.
-
-In the bug report forum I will use specific tags to check the status of the bug:
+In the issue report forum I will use specific tags to check the status of the bug:
 
 | **Tag**               | **Description**                                |
 |-----------------------|------------------------------------------------|
 | 🟩 **Fixed**           | Issue fixed.          |
 | ⚠️ **In Progress**     | Issue currently being addressed. |
 | 🧍‍♂️ **Stand By**     | Issue on hold.         |
-| 🔗 **Help (Reproduce Steps)** | This issue need help to found the steps to reproduce it. |
-| 🔄 **Help (Validate)** | This issue need a check in the next build if it still exit. |
 | ❌ **Duplicated Issue** | This issue was already reported.               |
+
+If you found a issue that is already reported in a previous build you can nottify that it still exist in the current build.  
+'Still here in v0.4.7 - Preview 5' for example.  
+You can also click on the Plus emoji "➕" to add a reaction to the issue.
+
+- **Bug reports (forums)**  
+Here you can report any bug. One post per bug, you need to respect a strict form.  
+Both major and minor bugs.
+Here is the form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
+To found crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
+
+In the bug report forum I will use specific tags to check the status of the bug:
+
+| **Tag**               | **Description**                                |
+|-----------------------|------------------------------------------------|
+| 🟩 **Fixed**           | Bug fixed.          |
+| ⚠️ **In Progress**     | Bug currently being addressed. |
+| 🧍‍♂️ **Stand By**     | Bug on hold.         |
+| 🔗 **Help (Reproduce Steps)** | This Bug need help to found the steps to reproduce it. |
+| 🔄 **Help (Validate)** | This Bug need a check in the next build if it still exit. |
+| ❌ **Duplicated Bug** | This Bug was already reported.               |
+
+If you found a bug that is already reported in a previous build you can nottify that it still exist in the current build.  
+'Still here in v0.4.7 - Preview 5' for example.  
+You can also click on the Plus emoji "➕" to add a reaction to the Bug.
 
 - **Suggestions (forums)**  
 Here you can make suggestions related to game dev.  
 If you need tools to do more efficient game testing? Software for translations? In-game tools for teleport or noclip, etc.
+
+In the suggestion forum I will use specific tags to check the status of the suggestion:
+
+| **Tag**               | **Description**                                |
+|-----------------------|------------------------------------------------|
+| 🟩 **Implemented**     | Suggestion implemented in the game.        |     
+| ⚠️ **In Progress**     | Suggestion currently being worked on. |
+| 🧍‍♂️ **Stand By**     | Suggestion on hold.         |
+| ❌ **Duplicated Suggestion** | This suggestion was already reported.               |
+
+You can also click on the Plus emoji "➕" to add a reaction to the suggestion
 
 - **Game-testing (chat)**  
 Here you can share stuff about your game testing,  
@@ -50,8 +80,12 @@ For minor bugs you can report in the game-testing chat if you think it is a bug 
 It because many minor bugs can't be fixed without doing big changes in the code.
 
 - **Translations (chat)**  
-Here you can have common discussions about the game translation, issues related to the localisation, help about translation sense 
+Here you can have common discussions about the game translation, issues related to the localisation, help about translation sense, etc.
 
 - **English and grammar reports (chat)**  
 Here you can report small issues related to grammar or English and have small discussions.  
 For grammar issue with longer discussions, it's better to post in Issue report (forums).
+It is why I use the slowmode in this channel.
+
+### Tips
+To help with the reports I have a page that contains tips to report better.
