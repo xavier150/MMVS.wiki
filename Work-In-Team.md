@@ -1,0 +1,55 @@
+## MMVS (Dev Server)
+Once you join the MMVS Team as a volunteer or for a job, you will be added to the MMVS Dev Server on Discord.
+Why discord? Because it's a great way to communicate and share stuff with the team.
+But Discord is blocked in some countries and limits the file size you can upload. 
+
+So we may move to **Rocket.Chat** and **Redmine** in the future.
+
+### Channels
+- **Announcements (chat)**
+Here I will post all announcements related to the game development, like new preview builds, translation updates, etc. 
+I will also post important announcements related to the team, like new volunteers, new job openings, etc.
+
+- **Blabla (chat)**
+Here you can talk about anything, share memes, etc.
+
+- **Issue report (forums)**
+Here you can report every issue that is not a bug. And discuss inside.
+Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
+
+- **Bug reports (forums)**
+Here you can report any bug. One post per bug, you need to respect a strict form.
+Both major and minor bugs.
+
+In the bug report forum I will use specific tags to check the status of the bug:
+
+| **Tag**               | **Description**                                |
+|-----------------------|------------------------------------------------|
+| 🟩 **Fixed**           | Issue fixed.          |
+| ⚠️ **In Progress**     | Issue currently being addressed. |
+| 🧍‍♂️ **Stand By**     | Issue on hold.         |
+| 🔗 **Help (Reproduce Steps)** | This issue need help to found the steps to reproduce it. |
+| 🔄 **Help (Validate)** | This issue need a check in the next build if it still exit. |
+| ❌ **Duplicated Issue** | This issue was already reported.               |
+
+- **Suggestions (forums)**
+Here you can make suggestions related to game dev. If you need tools to do more efficient game testing? Software for translations? In-game tools for teleport or noclip, etc.
+
+- **Game-testing (chat)**
+Here you can share stuff about your game testing,
+have common discussions about it, search for bugs and ask for help about it. You can also report small bugs and issues. (I read all the messages)
+
+I will also use specific emotes to check: 
+- What need to be fixed ⚠️, 
+- What I have not yet check what fixed  ✅ 
+- And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+
+For minor bugs you can report in the game-testing chat if you think it is a bug that can be fixed easily, otherwise or if I ask you can report in Issue report (forums) or Bug reports (forums).
+It because many minor bugs can't be fixed without doing big changes in the code.
+
+- **Translations (chat)**
+Here you can have common discussions about the game translation, issues related to the localisation, help about translation sense 
+
+- **English and grammar reports (chat)**
+Here you can report small issues related to grammar or English and have small discussions. 
+For grammar issue with longer discussions, it's better to post in Issue report (forums).
