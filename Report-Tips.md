@@ -9,9 +9,9 @@ If you want to take a screenshot of the game and text, arrow or other informatio
 If you need record gif or short videos you can use ScreenToGif. It also contain a useful editor. 
 Download it here: [ScreenToGif](https://www.screentogif.com)
 
-![ScreenToGif](Content/Report-Tips/ScreenToGif.ScreenToGif_Preview.png)
+![ScreenToGif](Content/Report-Tips/ScreenToGif_Preview.png)
 
-See the exempla video here: [Example Video](Content/Report-Tips/ScreenToGif.mp4)
+See the exempla video here: ![Example Video](Content/Report-Tips/ScreenToGif.mp4)
 
 # Longer Videos or Gameplay 
 For record longer video or gameplay you can use OBS
