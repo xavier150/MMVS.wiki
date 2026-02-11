@@ -11,7 +11,7 @@ Download it here: [ScreenToGif](https://www.screentogif.com)
 
 ![ScreenToGif](Content/Report-Tips/ScreenToGif_Preview.png)
 
-See the exempla video here: ![Example Video](Content/Report-Tips/ScreenToGif.mp4)
+See the exempla video here: [Example Video](Content/Report-Tips/ScreenToGif.mp4)
 
 # Longer Videos or Gameplay 
 For record longer video or gameplay you can use OBS
