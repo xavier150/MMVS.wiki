@@ -5,15 +5,15 @@ But Discord is blocked in some countries and limits the file size you can upload
 
 So we may move to **Rocket.Chat** and **Redmine** in the future.
 
-### Channels
-- **Announcements (chat)**  
+## Channels
+### 📢 Announcements (chat)
 Here I will post all announcements related to the game development, like new preview builds, translation updates, etc.  
 I will also post important announcements related to the team, like new volunteers, new job openings, etc.
 
-- **Blabla (chat)**  
+### 💬 Blabla (chat) 
 Here you can talk about anything, share memes, etc.
 
-- **Issue reports (forums)**  
+### 📝 Issue reports (forums)
 Here you can report every issue that is not a bug. And discuss inside.  
 Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
 
@@ -30,7 +30,7 @@ If you found a issue that is already reported in a previous build you can nottif
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the issue.
 
-- **Bug reports (forums)**  
+### 🐛 Bug reports (forums)
 Here you can report any bug. One post per bug, you need to respect a strict form.  
 Both major and minor bugs.
 Here is the form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
@@ -51,7 +51,7 @@ If you found a bug that is already reported in a previous build you can nottify 
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the Bug.
 
-- **Suggestions (forums)**  
+### 💡 Suggestions (forums)
 Here you can make suggestions related to game dev.  
 If you need tools to do more efficient game testing? Software for translations? In-game tools for teleport or noclip, etc.
 
@@ -66,7 +66,7 @@ In the suggestion forum I will use specific tags to check the status of the sugg
 
 You can also click on the Plus emoji "➕" to add a reaction to the suggestion
 
-- **Game-testing (chat)**  
+### 🎮 Game-testing (chat)
 Here you can share stuff about your game testing,  
 have common discussions about it, search for bugs and ask for help about it. 
 You can also report small bugs and issues. (I read all the messages)  
@@ -79,13 +79,13 @@ I will also use specific emotes to check:
 For minor bugs you can report in the game-testing chat if you think it is a bug that can be fixed easily, otherwise or if I ask you can report in Issue report (forums) or Bug reports (forums).  
 It because many minor bugs can't be fixed without doing big changes in the code.
 
-- **Translations (chat)**  
-Here you can have common discussions about the game translation, issues related to the localisation, help about translation sense, etc.
+### 🌐 Translations (chat)
+Here you can have common discussions about the game translation, issues related to the localization, help about translation sense, etc.
 
-- **English and grammar reports (chat)**  
+### ✍🏻 English and grammar reports (chat)
 Here you can report small issues related to grammar or English and have small discussions.  
 For grammar issue with longer discussions, it's better to post in Issue report (forums).
 It is why I use the slowmode in this channel.
 
-### Tips
+## Tips
 To help with the reports I have a page that contains tips to report better.
