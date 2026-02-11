@@ -1,4 +1,4 @@
-Please first read the: [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
+Please first read: [Translator Page](https://github.com/xavier150/MMVS/wiki/Translator)
 
 # How we Work
 I mainly work with volunteers using the Crowdin service.
@@ -10,7 +10,7 @@ Volunteers will receive several collaborative spreadsheets with:
 
 ### Crowdin Account 
 First, you need to create a [Crowdin.com](https://crowdin.com) account to edit and manage the texts.  
-This is, of course, free on your side; I cover the cost for the service using funds from the game’s Patreon.
+This is, of course, free for you; I cover the cost for the service using funds from the game's Patreon.
 
 Once you have an account, please send me your username or email used on the site so I can add you as a translator in the project.
 

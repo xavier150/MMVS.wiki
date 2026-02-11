@@ -1,5 +1,5 @@
 ### Found Crash Report
-If the game crashes you can find the crash report here:  
+If the game crashes, you can find the crash report here:  
 `C:\Users\[YourUserName]\AppData\Local\MacroMicroVrService\Saved\Crashes`  
 Or press Windows + R and type `%LOCALAPPDATA%\MacroMicroVrService\Saved\Crashes` to open the folder.
 

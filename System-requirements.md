@@ -5,7 +5,7 @@ Info: 64-bit editions of Windows 10 or 11. (32-bit operating systems are no long
 Or Linux
 
 ## Windows
-||VR Minimum| VR Recommend|Desktop Minimum| Desktop Recommend|
+||VR Minimum| VR Recommended|Desktop Minimum| Desktop Recommended|
 |---|---|---|---|---|
 |OS:|Windows 10/11 64-bit|Windows 10/11 64-bit|Windows 10/11 64-bit|Windows 10/11 64-bit|
 |Processor:| ...|Core i5-7500 / Ryzen 5 1600|...|...|
@@ -15,7 +15,7 @@ Or Linux
 
 
 ## Linux
-||VR Minimum| VR Recommend|Desktop Minimum| Desktop Recommend|
+||VR Minimum| VR Recommended|Desktop Minimum| Desktop Recommended|
 |---|---|---|---|---|
 |OS:|Linux Ubuntu 18.04|Linux Ubuntu 18.04|Linux Ubuntu 18.04|Linux Ubuntu 18.04|
 |Processor:| ...|Core i5-7500 / Ryzen 5 1600|...|...|
