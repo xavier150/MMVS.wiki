@@ -23,5 +23,5 @@ Download it here: [OBS](https://obsproject.com/fr)
 Because Discord accepts only files under 8MB, you need to compress your videos before sending them.  
 
 About big video files you can compress it using **Freeconvert** for free or **Veed**
-Freeconvert -> https://www.freeconvert.com
-Veed -> https://www.veed.io/tools/video-compressor
+- Freeconvert -> https://www.freeconvert.com
+- Veed -> https://www.veed.io/tools/video-compressor
