@@ -5,7 +5,15 @@ Are you having an issue with the game such as...
 - Stuck on a black screen
 - Other issues
 
-Try the following first:
+To report a bug you can report on: 
+- Discord [Discord server](https://discord.com/invite/svctk57) in the forum channel `#bug-reports`. 
+- Or on GitHub: [Issues](https://github.com/xavier150/MMVS/issues)
+
+Please report on my Discord server in priority,  
+if you can't because privacy or censorship issues, you can report on GitHub.
+
+
+Before reporting a bug, try the following first:
 - Check your system requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
 - Update your drivers
 
@@ -16,37 +24,31 @@ The zip file that contains the game is around 10 GB.
 Depending on your location and download speed, it is possible that the download will stop before completion.
 To avoid this, you can try using the Dropbox Desktop App or MEGA Desktop App to download the game.
 
-
 ### No DLL
-If you encounter missing DLL issues, try running the Unreal Engine Pre-required Setup.  
+If you encounter missing DLL issues, try running the Unreal Engine Prerequisite Setup.  
 After installing the game, run the file `UEPrereqSetup_x64.exe` inside `MacroMicroVRService\Engine\Extras\Redist\en-us\`.
 
+### Avoid duplicated reports
+Please check if the bug hasn't already been reported by other users.  
+If your bug already exists, you can add +1 emoji to support it. or add details about it in the comments.
+
 # Reporting a bug
-You can report new bugs and see the already reported bugs on my [Discord server](https://discord.com/invite/svctk57) in the forum channel `#bug-reports`.
-Please report on my Discord server, not on GitHub.
+You can report new bugs and see the already reported bugs on my [Discord server](https://discord.com/invite/svctk57) in the forum channel `#bug-reports`.  
+Please report on my Discord server in priority, if you can't because privacy or censorship issues, you can report on GitHub.
 
 ### How to report
-- Add a title with the **game version** and a summary (brief description of the issue).
-![image](https://github.com/user-attachments/assets/83431f67-01cb-4879-ae8a-b17f0bd1d14f)
+Before all you need to prepare your report, you can use this form to do it: [Game Reports Form](Game-Reports-Form)  
 
-(If you are not sure about your game version, you can find it in the game menu)
-
-- Explain the steps to reproduce the issue.   
-- If you want to report several issues, create one post per issue.  
-Tip: You can add images or video directly onto the issues.
-
-If you add images or videos, please compress them.   
-To compress videos, you can use:
-- [FreeConvert.com](https://www.freeconvert.com)
-- or [Veed.io](https://www.veed.io/video-compressor)
-
-### Report Tags
+- For medias you can found usefull tips here: [Tips to reports](Report-Tips)
+- If you want to report several issues, create one post per issue.
+- For crash reports, you can find them here: [Found Crash Report](Found-Crash-Report)
+- In Discord and GitHub, some tags are provided to help identify the bug type and its status.
 
 Here are the tags you can post:
 
 | **Tag**               | **Description**                                |
 |-----------------------|------------------------------------------------|
-| 🎮 **Gameplay**     | Issue related to the gameplay.                 |
+| 🎮 **Gameplay**      | Issue related to the gameplay.                 |
 | 👽 **Translation**     | Issue related to translations.                 |
 | 🤖 **AI**              | Issue related to artificial intelligence.      |
 | 🟥 **Animation**       | Issue related to animation.                    |
@@ -57,7 +59,7 @@ Here are the tags you can post:
 | 😭 **Need Reproduce Steps** | Requires steps to reproduce the issue.      |
 | ❌ **Duplicated Issue** | This issue was already reported.               |
 
-Here are the other tags that can be posted only by game developers:
+Here are the other tags that can be posted only by MMVS Team:
 
 | **Tag**               | **Description**                                |
 |-----------------------|------------------------------------------------|

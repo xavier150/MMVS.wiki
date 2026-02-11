@@ -5,8 +5,10 @@ Add a title with the game version and a brief summary of the issue.
 **Example:** 
 `[v0.4.5 - Alpha] Fatal error in Talas digestive system (Desert map)` 
 
-And for game testers the versions include the preview increment so add it to the Title.  
+And for game testers, the versions include the preview increment so add it to the Title.  
 **Example:** For v0.4.6 - Alpha Preview 19 -> `[v0.4.6 - Alpha 19] Starting new game settings do not apply.` 
+
+(If you are not sure about your game version, you can find it in the game menu)
 
 ---
 
@@ -36,7 +38,7 @@ You can include information such as:
 ### Platforms
 Specify the platform: **Windows**, **Linux**, **Steam Deck**, etc.  
 For VR issues, include details like the **headset model** and the **API used** (SteamVR, OpenXR, etc.).
-For multiplayer bugs, if you add whether it happened on client side, server side, or both?
+For multiplayer bugs, please add whether it happened on client side, server side, or both?
 
 ---
 
@@ -72,3 +74,6 @@ Or crash reports. [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Fo
 # Platforms
 ...
 ```
+
+
+![image](https://github.com/user-attachments/assets/83431f67-01cb-4879-ae8a-b17f0bd1d14f)
