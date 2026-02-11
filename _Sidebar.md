@@ -14,6 +14,7 @@
     - [Game Reports Form](Game-Reports-Form)
     - [Finding and sending crash reports](Found-Crash-Report)
 - [Submit a suggestion](Suggestions)
+- [Tips to reports](Report-Tips)
 
 ### Volunteer and Job
 - [Translator](Translator)
