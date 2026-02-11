@@ -40,8 +40,8 @@ Supported OS: Windows 10/11 64-bit, Linux, Linux Arm64.
 |Network:                                           |Local Network (Wi-Fi 5)                            |Local Network (Wi-Fi 6)                            |
 |Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-Note: Wireless VR requires extra GPU/CPU load.
-Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
+- Note: Wireless VR requires extra GPU/CPU load.
+- Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
 
 # Linux
 
@@ -56,7 +56,7 @@ Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
 |Storage:                                           |15 GB available space                              |15 GB available space                              |
 |Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-Example use: Steam Deck, Steam Machine
+- Example use: Steam Deck, Steam Machine
 
 ## Linux x86 (VR)
 |                                                   |Minimum                                            |Recommended                                        |
@@ -81,8 +81,8 @@ Example use: Steam Deck, Steam Machine
 |Network:                                           |Local Network (Wi-Fi 5)                            |Local Network (Wi-Fi 6)                            |
 |Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-Note: Wireless VR requires extra GPU/CPU load.
-Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
+- Note: Wireless VR requires extra GPU/CPU load.
+- Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
 
 # Linux Arm64
 
@@ -108,7 +108,7 @@ Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
 |Storage:                                           |15 GB available space                              |15 GB available space                              | 
 |Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-Example use: Steam Frame (Native)
+- Example use: Steam Frame (Native)
 
 ## Linux Arm64 (Wireless VR)
 |                                                   |Minimum                                            |Recommended                                        |
@@ -122,5 +122,5 @@ Example use: Steam Frame (Native)
 |Network:                                           |Local Network (Wi-Fi 5)                            |Local Network (Wi-Fi 6)                            |
 |Additional Notes:                                  |HDD or SSD                                         |SSD                                                |
 
-Note: Wireless VR requires extra GPU/CPU load.
-Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
+- Note: Wireless VR requires extra GPU/CPU load.
+- Example use: Meta Quest 2 or 3 with Air Link, Steam Frame (Wireless)
