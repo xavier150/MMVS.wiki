@@ -42,6 +42,17 @@ More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-star
     Wwise Project: Keep: `M:\MMVS_ProjectFiles\engine\engine_WwiseProject\engine_WwiseProject.wproj`
     Click Integrate.
 
+## Patch Wwise for MMVS
+We use a custom version of the Wwise Unreal Engine integration for MMVS, so you need to patch the Wwise plugin after integrate it in the project.
+
+``` bash
+cd M:/MMVS_ProjectFiles/engine/plugins/Wwise
+git init
+git add .
+git commit -m "Vanilla"
+git am M:/MMVS_ProjectFiles/Other/WwisePatchs/MMVS_CustomWwiseIntegration.patch
+```
+
 ## Get Steam Audio Plugin
 1. Download the Steam Audio plugin for Unreal Engine from https://valvesoftware.github.io/steam-audio
 2. Extract "SteamAudio" and "SteamAudioWwise" folders into `M:\MMVS_ProjectFiles\engine\Plugins\`
