@@ -73,11 +73,36 @@ Open console from the `M:\MMVS_ProjectFiles` folder.
 ```
 
 ### Build Project
-* Open "UE5.sln"
+* Open "MacroMicroVRService.sln"
 * Set Development Editor
 
 ![image](https://github.com/user-attachments/assets/bf89572f-812f-4218-9772-023c05a500f8)
 * Right Click Solution -> Build Solution
 
+### Note about Visual Studio
+Microsoft force to user to move on the latest version of visual studio.
+For Unreal Engine 5.4 you need to use Visual Studio 17.8
+Download from here: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#release-dates-and-build-numbers
+
+If you used Community version Microsoft force you use 17.14 so the build fail. but you can fix that with the following steps
+1) Install Visual Studio 17.14 
+2) Click Modify on the 2022 version
+3) In Workloads check:
+    - .NET Multi-platform App UI development
+    - NET desktop development
+    - Desktop development with C++
+4) In nstaller’s Installation Details panel - Game development with C++ enable the following options:
+    - C++ profiling tools
+    - C++ AddressSanitizer
+    - Windows 10 and 11 SDK
+    - Unreal Engine installer
+5) In the Individual components tab, search for "MSVC" 
+6) Check "MSVC v143 - VS 2022 C++ x64/86 build tools (v14.38-17.8)"     <---- This fix the build fail from using 17.14 instead of 17.8
+7) Then click modify in right bot corner
+    You will get a notification about unsported version, ignore it and click continue.
+
 # More Infos
 https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/
+https://forums.unrealengine.com/t/help-visual-studio-preferred-version-in-5-4/2001249
+https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine
+
