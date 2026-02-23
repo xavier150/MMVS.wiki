@@ -86,6 +86,12 @@ After:
 <img width="352" height="603" alt="image" src="https://github.com/user-attachments/assets/efc5864b-f7e8-4b51-98a9-8dd702d34102" />
 <img width="436" height="236" alt="image" src="https://github.com/user-attachments/assets/a3be37b0-8586-4b65-b680-e6d4b72b2e1e" />
 
+### Animations overwrite
+Depending your character you may want to force specific poses or override, you can do that directly in the animation blueprint.
+
+Here for Talas I disable the Tail animation and open the eye lips.
+<img width="857" height="372" alt="image" src="https://github.com/user-attachments/assets/afb9ba29-901c-481c-8026-11c886e2ef6d" />
+
 
 ## Blender to Unreal Engine
 Before all try to have a clean working file, with correct names and hierarchy. 
