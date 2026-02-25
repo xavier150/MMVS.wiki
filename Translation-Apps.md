@@ -8,6 +8,20 @@ Volunteers will receive several collaborative spreadsheets with:
 - Context (allowing you to see details like where the text is used, e.g., a title, description, dialog, etc.).
 - The translations to be completed.
 
+### The importance of context strings
+Every string have a context key that help to determine the best translation.
+`CommonActions.StandUp` -> "Stand Up"
+
+You need to check this in context key in priority before the use in the game. 
+Some string translation need to be common because have several uses in game.
+Then in game you can check if everything is correct, if a translation don't fit with the context in game you can report it so we can add a new string specific to this context.
+
+Exemple here Stand Up have don't have the same translation in some languages if we talk about the action of standing up or the VR mode "Stand Up".
+So we add new string to have a specific translation.
+`VRUserSettings,Title_VR_PlayingModeOption_StandUp` -> "Stand Up"
+`CommonSituationActions,Body_StandUp_Title` -> "Stand Up"
+
+
 ### Crowdin Account 
 First, you need to create a [Crowdin.com](https://crowdin.com) account to edit and manage the texts.  
 This is, of course, free for you; I cover the cost for the service using funds from the game's Patreon.
