@@ -9,17 +9,17 @@ Volunteers will receive several collaborative spreadsheets with:
 - The translations to be completed.
 
 ### The importance of context strings
-Every string have a context key that help to determine the best translation.
+Every string have a context key that help to determine the best translation.  
 `CommonActions.StandUp` -> "Stand Up"
 
-You need to check this in context key in priority before the use in the game. 
-Some string translation need to be common because have several uses in game.
+You need to check this in context key in priority before the use in the game.  
+Some string translation need to be common because have several uses in game.  
 Then in game you can check if everything is correct, if a translation don't fit with the context in game you can report it so we can add a new string specific to this context.
 
-Exemple here Stand Up have don't have the same translation in some languages if we talk about the action of standing up or the VR mode "Stand Up".
-So we add new string to have a specific translation.
-`VRUserSettings,Title_VR_PlayingModeOption_StandUp` -> "Stand Up"
-`CommonSituationActions,Body_StandUp_Title` -> "Stand Up"
+Exemple here Stand Up have don't have the same translation in some languages if we talk about the action of standing up or the VR mode "Stand Up".  
+So we add new string to have a specific translation.  
+- `VRUserSettings,Title_VR_PlayingModeOption_StandUp` -> "Stand Up"
+- `CommonSituationActions,Body_StandUp_Title` -> "Stand Up"
 
 
 ### Crowdin Account 
