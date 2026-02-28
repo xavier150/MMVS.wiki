@@ -29,6 +29,7 @@ In the issue report forum I will use specific tags to check the status of the bu
 | ⚠️ **In Progress**     | Issue currently being addressed. |
 | 🧍‍♂️ **Stand By**     | Issue on hold.         |
 | ❌ **Duplicated Issue** | This issue was already reported.               |
+| ❌ **Invalid Issue** | This issue is not valid.               |
 
 If you found a issue that is already reported in a previous build you can nottify that it still exist in the current build.  
 'Still here in v0.4.7 - Preview 5' for example.  
@@ -52,6 +53,7 @@ In the bug report forum I will use specific tags to check the status of the bug:
 | 🔗 **Help (Reproduce Steps)** | This Bug need help to found the steps to reproduce it. |
 | 🔄 **Help (Validate)** | This Bug need a check in the next build if it still exit. |
 | ❌ **Duplicated Bug** | This Bug was already reported.               |
+| ❌ **Invalid Bug** | This Bug is not valid.               |
 
 If you found a bug that is already reported in a previous build you can nottify that it still exist in the current build.  
 'Still here in v0.4.7 - Preview 5' for example.  
@@ -71,6 +73,7 @@ In the suggestion forum I will use specific tags to check the status of the sugg
 | ⚠️ **In Progress**     | Suggestion currently being worked on. |
 | 🧍‍♂️ **Stand By**     | Suggestion on hold.         |
 | ❌ **Duplicated Suggestion** | This suggestion was already reported.               |
+| ❌ **Invalid Suggestion** | This suggestion is not valid.               |
 
 You can also click on the Plus emoji "➕" to add a reaction to the suggestion
 

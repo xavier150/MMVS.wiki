@@ -58,6 +58,7 @@ Here are the tags you can post:
 | 🤔 **Other**           | Other types of issues.                         |
 | 😭 **Need Reproduce Steps** | Requires steps to reproduce the issue.      |
 | ❌ **Duplicated Issue** | This issue was already reported.               |
+| ❌ **Invalid Issue** | This issue is not valid.               |
 
 Here are the other tags that can be posted only by MMVS Team:
 
