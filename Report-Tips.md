@@ -26,7 +26,7 @@ About big video files you can compress it using **Freeconvert** for free or **Ve
 - Freeconvert -> https://www.freeconvert.com
 - Veed -> https://www.veed.io/tools/video-compressor
 
-# Take notes and screenshot during game testing
+# Take notes and screenshots during game testing
 When you are testing the game, it can be useful to take notes and screenshot quickly to continue your testing without losing time to manage files and notes.
 
 For that, you can use **PureRef** by Idyllic Pixel for the medias.  
