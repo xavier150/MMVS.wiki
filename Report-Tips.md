@@ -25,3 +25,18 @@ Because Discord accepts only files under 8MB, you need to compress your videos b
 About big video files you can compress it using **Freeconvert** for free or **Veed**
 - Freeconvert -> https://www.freeconvert.com
 - Veed -> https://www.veed.io/tools/video-compressor
+
+# Take notes and screenshot during game testing
+When you are testing the game, it can be useful to take notes and screenshot quickly to continue your testing without losing time to manage files and notes.
+
+For that, you can use **PureRef** by Idyllic Pixel for the medias.  
+And **Visual Studio Code** for the notes.
+
+Example: You notice a bug, you press Imprint Screen to take a screenshot with **ImageDeCap**, In PureRef you press Ctrl+V to paste the screenshot, you write a short bug description note in Visual Studio Code in a Markdown file, and you continue your testing.
+
+Then when you can convert your notes in a true bug reports with the bug report from and the medias you took in PureRef.
+
+- PureRef: https://www.pureref.com/
+- Visual Studio Code: https://code.visualstudio.com
+
+![PureRef and Visual Studio Code](Content/Report-Tips/PureRef_VSCode.png)
