@@ -6,7 +6,7 @@ Add a title with the game version and a brief summary of the issue.
 `[v0.4.5 - Alpha] Fatal error in Talas digestive system (Desert map)` 
 
 And for game testers, the versions include the preview increment so add it to the Title.  
-**Example:** For v0.4.6 - Alpha Preview 19 -> `[v0.4.6 - Alpha 19] Starting new game settings do not apply.` 
+**Example:** For v0.4.6 - Alpha Preview 19 -> `[v0.4.6 - Ap19] Starting new game settings do not apply.` 
 
 (If you are not sure about your game version, you can find it in the game menu)
 
