@@ -21,19 +21,52 @@ Here you can talk about anything, share memes, etc.
 Here you can report every issue that is not a bug. And discuss inside.  
 Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
 
-In the issue report forum I will use specific tags to check the status of the bug:
+In the issue report forum I will use specific tags to check the status of the issue:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🟩 **Fixed**           | Issue fixed.          |
-| ⚠️ **In Progress**     | Issue currently being addressed. |
-| 🧍‍♂️ **Stand By**     | Issue on hold.         |
-| ❌ **Duplicated Issue** | This issue was already reported.               |
-| ❌ **Invalid Issue** | This issue is not valid.               |
+| **Tag**                 | **Description**                  |
+|-------------------------|----------------------------------|
+| ✅ **Fixed**             | Issue fixed.                     |
+| ⚠️ **In Progress**      | Issue currently being addressed. |
+| ⏸️ **Stand By**         | Issue on hold.                   |
+| 🔀 **Duplicated Issue** | This issue was already reported. |
+| ❌ **Invalid Issue**     | This issue is not valid.         |
+<!-- Emotes :white_check_mark:, :warning:, :pause_button:, :twisted_rightwards_arrows:, :cross_mark: -->
 
-If you found a issue that is already reported in a previous build you can nottify that it still exist in the current build.  
+For issues depending the importance we will add specific tags to prioritize them:
+| **Tag**         | **Description**                                           |
+|-----------------|-----------------------------------------------------------|
+| 🔴 **Critical** | Critical issue that need to be fixed as soon as possible. |
+| 🟠 **Major**    | Major issue that need to be fixed before the release.     |
+| 🟡 **Minor**    | Minor issue that can be fixed after the release.          |
+<!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
+
+If you found a issue that is already reported in a previous build you can notify that it still exist in the current build.  
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the issue.
+
+<!-- Discord Post Guidelines:
+Here you can report every issue that is not a bug. And discuss inside.
+Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
+
+In the issue report forum I will use specific tags to check the status of the issue:
+✅ **Fixed**: Issue fixed.
+⚠️ **In Progress**: Issue currently being addressed.
+⏸️ **Stand By**: Issue on hold.
+🔀 **Duplicated Issue**: This issue was already reported.
+❌ **Invalid Issue**: This issue is not valid.
+
+For issues depending the importance we will add specific tags to prioritize them:
+🔴 **Critical**: Critical issue that need to be fixed as soon as possible.
+🟠 **Major**: Major issue that need to be fixed before the release.
+🟡 **Minor**: Minor issue that can be fixed after the release.
+
+If you found a issue that is already reported in a previous build you can notify that it still exist in the current build.
+'Still here in v0.4.7 - Preview 5' for example.
+You can also click on the Plus emoji "➕" to add a reaction to the issue
+
+- **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+-->
 
 ---------------
 
@@ -41,41 +74,118 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue.
 Here you can report any bug. One post per bug, you need to respect a strict form.  
 Both major and minor bugs.  
 - Here is the form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
-- To found crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
+- To find crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
 
 In the bug report forum I will use specific tags to check the status of the bug:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🟩 **Fixed**           | Bug fixed.          |
-| ⚠️ **In Progress**     | Bug currently being addressed. |
-| 🧍‍♂️ **Stand By**     | Bug on hold.         |
-| 🔗 **Help (Reproduce Steps)** | This Bug need help to found the steps to reproduce it. |
-| 🔄 **Help (Validate)** | This Bug need a check in the next build if it still exit. |
-| ❌ **Duplicated Bug** | This Bug was already reported.               |
-| ❌ **Invalid Bug** | This Bug is not valid.               |
+| **Tag**                       | **Description**                                           |
+|-------------------------------|-----------------------------------------------------------|
+| ✅ **Fixed**                   | Bug fixed.                                                |
+| ⚠️ **In Progress**            | Bug currently being addressed.                            |
+| ⏸️ **Stand By**               | Bug on hold.                                              |
+| 🔗 **Help (Reproduce Steps)** | This Bug need help to found the steps to reproduce it.    |
+| 🔄 **Help (Validate)**        | This Bug need a check in the next build if it still exist. |
+| 🔀 **Duplicated Bug**         | This Bug was already reported.                            |
+| ❌ **Invalid Bug**             | This Bug is not valid.                                    |
+<!-- Emotes :white_check_mark:, :warning:, :pause_button:, :link:, :arrows_counterclockwise:, :twisted_rightwards_arrows:, :cross_mark: -->
 
-If you found a bug that is already reported in a previous build you can nottify that it still exist in the current build.  
+For bugs depending the importance we will add specific tags to prioritize them:
+| **Tag**         | **Description**                                         |
+|-----------------|---------------------------------------------------------|
+| 🔴 **Critical** | Critical bug that need to be fixed as soon as possible. |
+| 🟠 **Major**    | Major bug that need to be fixed before the release.     |
+| 🟡 **Minor**    | Minor bug that can be fixed after the release.          |
+<!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
+
+If you found a bug that is already reported in a previous build you can notify that it still exist in the current build.  
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the Bug.
+
+<!-- Discord Post Guidelines:
+Here you can report any bug. One post per bug, you need to respect a strict form.
+- Here is the form: Game Reports Form
+- To find crash reports: Found Crash Report
+
+In the bug report forum I will use specific tags to check the status of the bug:
+✅ **Fixed**: Bug fixed.
+⚠️ **In Progress**: Bug currently being addressed.
+⏸️ **Stand By**: Bug on hold.
+🔗 **Help (Reproduce Steps)**: This Bug need help to found the steps to reproduce it.
+🔄 **Help (Validate)**: This Bug need a check in the next build if it still exist.
+🔀 **Duplicated Bug**: This Bug was already reported.
+❌ **Invalid Bug**: This Bug is not valid.
+
+For bugs depending the importance we will add specific tags to prioritize them:
+🔴 **Critical**: Critical bug that need to be fixed as soon as possible.
+🟠 **Major**: Major bug that need to be fixed before the release.
+🟡 **Minor**: Minor bug that can be fixed after the release.
+
+If you found a bug that is already reported in a previous build you can notify that it still exist in the current build.
+'Still here in v0.4.7 - Preview 5' for example.
+You can also click on the Plus emoji "➕" to add a reaction to the Bug
+
+- **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Game-Reports-Form
+- **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Tips-to-Reports
+-->
+
 
 ---------------
 
 ### 💡 Suggestions (forums)
 Here you can make suggestions related to game dev.  
 If you need tools to do more efficient game testing? Software for translations? In-game tools for teleport or noclip, etc.
+For common suggestions related to the game, it is better to post in the main server in the suggestion forum.
 
 In the suggestion forum I will use specific tags to check the status of the suggestion:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🟩 **Implemented**     | Suggestion implemented in the game.        |     
-| ⚠️ **In Progress**     | Suggestion currently being worked on. |
-| 🧍‍♂️ **Stand By**     | Suggestion on hold.         |
-| ❌ **Duplicated Suggestion** | This suggestion was already reported.               |
-| ❌ **Invalid Suggestion** | This suggestion is not valid.               |
+| **Tag**                      | **Description**                                    |
+|------------------------------|----------------------------------------------------|
+| ✅ **Implemented**            | Suggestion implemented in the game.                |
+| ⚠️ **Accepted & Progress**   | Suggestion accepted and currently being worked on. |
+| 🚫 **Refused**               | Suggestion refused and will not be implemented.    |
+| ⚔️ **Already In the game**   | This suggestion is already in the game.            |
+| ⏸️ **Stand By**              | Suggestion on hold.                                |
+| 🔀 **Duplicated Suggestion** | This suggestion was already reported.              |
+| ❌ **Invalid Suggestion**     | This suggestion is not valid.                      |
+<!-- Emotes :white_check_mark:, :warning:, :no_entry:, :crossed_swords:, :pause_button:, :twisted_rightwards_arrows:, :cross_mark: -->
 
-You can also click on the Plus emoji "➕" to add a reaction to the suggestion
+For accepted suggestions depending on the importance we will add specific tags to prioritize them:
+| **Tag**                | **Description**                                             |
+|------------------------|-------------------------------------------------------------|
+| 🟢 **High Priority**   | Suggestion that need to be implemented as soon as possible. |
+| 🟡 **Medium Priority** | Suggestion that need to be implemented before the release.  |
+| 🔵 **Low Priority**    | Suggestion that can be implemented after the release.       |
+<!-- Emotes :green_circle:, :yellow_circle:, :blue_circle: -->
+
+If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
+
+<!-- Discord Post Guidelines:
+Here you can make suggestions related to game dev.
+If you need tools to do more efficient game testing? Software for translations? In-game tools for teleport or noclip, etc.
+For common suggestions related to the game, it is better to post in the main server in the suggestion forum.
+
+In the suggestion forum I will use specific tags to check the status of the suggestion:
+✅ **Implemented**: Suggestion implemented in the game.
+⚠️ **Accepted & Progress**: Suggestion accepted and currently being worked on.
+🚫 **Refused**: Suggestion refused and will not be implemented.
+⚔️ **Already In the game**: This suggestion is already in the game.
+⏸️ **Stand By**: Suggestion on hold.
+🔀 **Duplicated Suggestion**: This suggestion was already reported.
+❌ **Invalid Suggestion**: This suggestion is not valid.
+
+For accepted suggestions depending on the importance we will add specific tags to prioritize them:
+🟢 **High Priority**: Suggestion that need to be implemented as soon as possible.
+🟡 **Medium Priority**: Suggestion that need to be implemented before the release.
+🔵 **Low Priority**: Suggestion that can be implemented after the release.
+
+If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
+
+- **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Tips-to-reports
+-->
+
 
 ---------------
 

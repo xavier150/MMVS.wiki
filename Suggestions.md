@@ -22,7 +22,48 @@ If your suggestion already exists, you can add +1 emoji to support it.
 - Add a title and a detailed description of your suggestion.  
 - You can also add pictures or drawings to better explain your suggestion.
 
-
 On Github:
 On github bug and suggestion are reported in "Issues" so please add the label "Suggestion / Enhancement" to your suggestion.
 ![image](https://user-images.githubusercontent.com/7216958/187490896-86c17511-13cd-4391-aa0f-396c4a3ed217.png)
+
+On Discord here are the tags you can post:
+
+| **Tag**               | **Description**                                |
+|-----------------------|------------------------------------------------|
+| 🎮 **Gameplay**      | Suggestion related to the gameplay.                 |
+| 👽 **Translation**     | Suggestion related to translations.               |
+| 🤖 **AI**              | Suggestion related to artificial intelligence.     |
+| 💫 **Animation**       | Suggestion related to animation.                   |
+| 💎 **Rendering**        | Suggestion related to rendering.                  |
+| 🖥️ **User Interface**  | Suggestion related to the user interface.          |
+<!-- Emotes :video_game:, :alien:, :robot:, :dizzy:, :gem_stone:, :desktop_computer: -->
+
+
+Here are the other tags that can be posted only by MMVS Team:
+
+| **Tag**               | **Description**                                |
+|-----------------------|------------------------------------------------|
+| ✅ **Implemented**    | Suggestion implemented in the game.        |
+| ⚠️ **Accepted & Progress**     | Suggestion accepted and currently being worked on. |
+| 🚫 **Refused**       | Suggestion refused and will not be implemented.        |
+| ⚔️ **Already In the game** | This suggestion is already in the game.               |
+| ⏸️ **Stand By**     | Suggestion on hold. (Need more time or details)       |
+| 🔀 **Duplicated Suggestion** | This suggestion was already reported.               |
+| ❌ **Invalid Suggestion** | This suggestion is not valid.               |
+<!-- Emotes :white_check_mark:, :warning:, :no_entry:, :crossed_swords:, :pause_button:, :twisted_rightwards_arrows:, :x: -->
+
+For accepted suggestions depending on the importance we will add specific tags to prioritize them:
+| **Tag**               | **Description**                                |
+|-----------------------|------------------------------------------------|
+| 🟢 **High Priority**           | Suggestion that need to be implemented as soon as possible.          |
+| 🟡 **Medium Priority**           | Suggestion that need to be implemented before the release.          |
+| 🔵 **Low Priority**           | Suggestion that can be implemented after the release.        |
+<!-- Emotes :green_circle:, :yellow_circle:, :blue_circle: -->
+
+If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
+
+<!-- Discord Post Guidelines:
+Please read the Suggestions Info page before post.
+- **Suggestions Info** -> https://github.com/xavier150/MMVS/wiki/Suggestions
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+-->

@@ -39,31 +39,54 @@ Please report on my Discord server in priority, if you can't because privacy or 
 ### How to report
 Before all you need to prepare your report, you can use this form to do it: [Game Reports Form](Game-Reports-Form)  
 
-- For medias you can found usefull tips here: [Tips to reports](Report-Tips)
+- For medias you can find useful tips here: [Tips to reports](Report-Tips)
 - If you want to report several issues, create one post per issue.
 - For crash reports, you can find them here: [Found Crash Report](Found-Crash-Report)
 - In Discord and GitHub, some tags are provided to help identify the bug type and its status.
 
 Here are the tags you can post:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🎮 **Gameplay**      | Issue related to the gameplay.                 |
-| 👽 **Translation**     | Issue related to translations.                 |
-| 🤖 **AI**              | Issue related to artificial intelligence.      |
-| 🟥 **Animation**       | Issue related to animation.                    |
-| ➕ **Rendering**        | Issue related to rendering.                    |
-| 👻 **Performances**           | Issue related to game performances. (Low FPS or Lags)                      |
-| 😨 **Crash**           | Issue related to a crash.                      |
-| 🤔 **Other**           | Other types of issues.                         |
-| 😭 **Need Reproduce Steps** | Requires steps to reproduce the issue.      |
-| ❌ **Duplicated Issue** | This issue was already reported.               |
-| ❌ **Invalid Issue** | This issue is not valid.               |
+| **Tag**                     | **Description**                                       |
+|-----------------------------|-------------------------------------------------------|
+| 🎮 **Gameplay**             | Issue related to the gameplay.                        |
+| 👽 **Translation**          | Issue related to translations.                        |
+| 🤖 **AI**                   | Issue related to artificial intelligence.             |
+| 💫 **Animation**            | Issue related to animation.                           |
+| 💎 **Rendering**            | Issue related to rendering.                           |
+| 🖥️ **User Interface**       | Issue related to the user interface.                 |
+| 👻 **Performances**         | Issue related to game performances. (Low FPS or Lags) |
+| 😨 **Crash**                | Issue related to a crash.                             |
+| 🤔 **Other**                | Other types of issues.                                |
+| 🔗 **Need Reproduce Steps** | Requires steps to reproduce the issue.                |
+<!-- Emotes :video_game:, :alien:, :robot:, :dizzy:, :gem_stone:, :desktop_computer:, :ghost:, :fearful:, :thinking:, :link: -->
 
 Here are the other tags that can be posted only by MMVS Team:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🟩 **Fixed**           | Issue fixed.          |
-| ⚠️ **In Progress**     | Issue currently being addressed. |
-| 🧍‍♂️ **Stand By**     | Issue on hold.         |
+| **Tag**                 | **Description**                  |
+|-------------------------|----------------------------------|
+| ✅ **Fixed**             | Issue fixed.                     |
+| ⚠️ **In Progress**      | Issue currently being addressed. |
+| ⏸️ **Stand By**         | Issue on hold.                   |
+| 🔀 **Duplicated Issue** | This issue was already reported. |
+| ❌ **Invalid Issue**     | This issue is not valid.         |
+<!-- Emotes :white_check_mark:, :warning:, :pause_button:, :twisted_rightwards_arrows:, :cross_mark: -->
+
+For issues depending the importance we will add specific tags to prioritize them:
+| **Tag**         | **Description**                                           |
+|-----------------|-----------------------------------------------------------|
+| 🔴 **Critical** | Critical issue that need to be fixed as soon as possible. |
+| 🟠 **Major**    | Major issue that need to be fixed before the release.     |
+| 🟡 **Minor**    | Minor issue that can be fixed after the release.          |
+<!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
+
+If you found a bug that is already reported in a previous build you can notify that it still exist in the current build.  
+'Still here in v0.4.7 - Preview 5' for example.  
+You can also click on the Plus emoji "➕" to add a reaction to the issue
+
+<!-- Discord Post Guidelines:
+Please read the Bug Reports Info page before post.
+- **Bug Reports Info** -> https://github.com/xavier150/MMVS/wiki/Bug-Reports
+- **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Game-Reports-Form
+- **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+-->
