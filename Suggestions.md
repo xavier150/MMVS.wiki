@@ -28,36 +28,36 @@ On github bug and suggestion are reported in "Issues" so please add the label "S
 
 On Discord here are the tags you can post:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🎮 **Gameplay**      | Suggestion related to the gameplay.                 |
-| 👽 **Translation**     | Suggestion related to translations.               |
-| 🤖 **AI**              | Suggestion related to artificial intelligence.     |
-| 💫 **Animation**       | Suggestion related to animation.                   |
-| 💎 **Rendering**        | Suggestion related to rendering.                  |
-| 🖥️ **User Interface**  | Suggestion related to the user interface.          |
+| **Tag**                | **Description**                                |
+|------------------------|------------------------------------------------|
+| 🎮 **Gameplay**        | Suggestion related to the gameplay.            |
+| 👽 **Translation**     | Suggestion related to translations.            |
+| 🤖 **AI**              | Suggestion related to artificial intelligence. |
+| 💫 **Animation**       | Suggestion related to animation.               |
+| 💎 **Rendering**       | Suggestion related to rendering.               |
+| 🖥️ **User Interface** | Suggestion related to the user interface.      |
 <!-- Emotes :video_game:, :alien:, :robot:, :dizzy:, :gem_stone:, :desktop_computer: -->
 
 
 Here are the other tags that can be posted only by MMVS Team:
 
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| ✅ **Implemented**    | Suggestion implemented in the game.        |
-| ⚠️ **Accepted & Progress**     | Suggestion accepted and currently being worked on. |
-| 🚫 **Refused**       | Suggestion refused and will not be implemented.        |
-| ⚔️ **Already In the game** | This suggestion is already in the game.               |
-| ⏸️ **Stand By**     | Suggestion on hold. (Need more time or details)       |
-| 🔀 **Duplicated Suggestion** | This suggestion was already reported.               |
-| ❌ **Invalid Suggestion** | This suggestion is not valid.               |
+| **Tag**                      | **Description**                                    |
+|------------------------------|----------------------------------------------------|
+| ✅ **Implemented**            | Suggestion implemented in the game.                |
+| ⚠️ **Accepted & Progress**   | Suggestion accepted and currently being worked on. |
+| 🚫 **Refused**               | Suggestion refused and will not be implemented.    |
+| ⚔️ **Already In the game**   | This suggestion is already in the game.            |
+| ⏸️ **Stand By**              | Suggestion on hold. (Need more time or details)    |
+| 🔀 **Duplicated Suggestion** | This suggestion was already reported.              |
+| ❌ **Invalid Suggestion**     | This suggestion is not valid.                      |
 <!-- Emotes :white_check_mark:, :warning:, :no_entry:, :crossed_swords:, :pause_button:, :twisted_rightwards_arrows:, :x: -->
 
 For accepted suggestions depending on the importance we will add specific tags to prioritize them:
-| **Tag**               | **Description**                                |
-|-----------------------|------------------------------------------------|
-| 🟢 **High Priority**           | Suggestion that need to be implemented as soon as possible.          |
-| 🟡 **Medium Priority**           | Suggestion that need to be implemented before the release.          |
-| 🔵 **Low Priority**           | Suggestion that can be implemented after the release.        |
+| **Tag**                | **Description**                                                      |
+|------------------------|----------------------------------------------------------------------|
+| 🟢 **High Priority**   | Suggestion that will be implemented for the next update.             |
+| 🟡 **Medium Priority** | Suggestion that will be implemented for a specific update milestone. |
+| 🔵 **Low Priority**    | Suggestion that will be implemented later.                           |
 <!-- Emotes :green_circle:, :yellow_circle:, :blue_circle: -->
 
 If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.

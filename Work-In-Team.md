@@ -33,11 +33,11 @@ In the issue report forum I will use specific tags to check the status of the is
 <!-- Emotes :white_check_mark:, :warning:, :pause_button:, :twisted_rightwards_arrows:, :cross_mark: -->
 
 For issues depending the importance we will add specific tags to prioritize them:
-| **Tag**         | **Description**                                           |
-|-----------------|-----------------------------------------------------------|
-| 🔴 **Critical** | Critical issue that need to be fixed as soon as possible. |
-| 🟠 **Major**    | Major issue that need to be fixed before the release.     |
-| 🟡 **Minor**    | Minor issue that can be fixed after the release.          |
+| **Tag**         | **Description**                                                       |
+|-----------------|-----------------------------------------------------------------------|
+| 🔴 **Critical** | Critical issue that need to be fixed as soon as possible.             |
+| 🟠 **Major**    | Major issue that need to be fixed before the next update if possible. |
+| 🟡 **Minor**    | Minor issue that can be fixed later.                                  |
 <!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
 
 If you found a issue that is already reported in a previous build you can notify that it still exist in the current build.  
@@ -57,8 +57,8 @@ In the issue report forum I will use specific tags to check the status of the is
 
 For issues depending the importance we will add specific tags to prioritize them:
 🔴 **Critical**: Critical issue that need to be fixed as soon as possible.
-🟠 **Major**: Major issue that need to be fixed before the release.
-🟡 **Minor**: Minor issue that can be fixed after the release.
+🟠 **Major**: Major issue that need to be fixed before the next update if possible.
+🟡 **Minor**: Minor issue that can be fixed later.
 
 If you found a issue that is already reported in a previous build you can notify that it still exist in the current build.
 'Still here in v0.4.7 - Preview 5' for example.
@@ -78,23 +78,23 @@ Both major and minor bugs.
 
 In the bug report forum I will use specific tags to check the status of the bug:
 
-| **Tag**                       | **Description**                                           |
-|-------------------------------|-----------------------------------------------------------|
-| ✅ **Fixed**                   | Bug fixed.                                                |
-| ⚠️ **In Progress**            | Bug currently being addressed.                            |
-| ⏸️ **Stand By**               | Bug on hold.                                              |
-| 🔗 **Help (Reproduce Steps)** | This Bug need help to found the steps to reproduce it.    |
+| **Tag**                       | **Description**                                            |
+|-------------------------------|------------------------------------------------------------|
+| ✅ **Fixed**                   | Bug fixed.                                                 |
+| ⚠️ **In Progress**            | Bug currently being addressed.                             |
+| ⏸️ **Stand By**               | Bug on hold.                                               |
+| 🔗 **Help (Reproduce Steps)** | This Bug need help to found the steps to reproduce it.     |
 | 🔄 **Help (Validate)**        | This Bug need a check in the next build if it still exist. |
-| 🔀 **Duplicated Bug**         | This Bug was already reported.                            |
-| ❌ **Invalid Bug**             | This Bug is not valid.                                    |
+| 🔀 **Duplicated Bug**         | This Bug was already reported.                             |
+| ❌ **Invalid Bug**             | This Bug is not valid.                                     |
 <!-- Emotes :white_check_mark:, :warning:, :pause_button:, :link:, :arrows_counterclockwise:, :twisted_rightwards_arrows:, :cross_mark: -->
 
 For bugs depending the importance we will add specific tags to prioritize them:
-| **Tag**         | **Description**                                         |
-|-----------------|---------------------------------------------------------|
-| 🔴 **Critical** | Critical bug that need to be fixed as soon as possible. |
-| 🟠 **Major**    | Major bug that need to be fixed before the release.     |
-| 🟡 **Minor**    | Minor bug that can be fixed after the release.          |
+| **Tag**         | **Description**                                                     |
+|-----------------|---------------------------------------------------------------------|
+| 🔴 **Critical** | Critical bug that need to be fixed as soon as possible.             |
+| 🟠 **Major**    | Major bug that need to be fixed before the next update if possible. |
+| 🟡 **Minor**    | Minor bug that can be fixed later.                                  |
 <!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
 
 If you found a bug that is already reported in a previous build you can notify that it still exist in the current build.  
@@ -117,8 +117,8 @@ In the bug report forum I will use specific tags to check the status of the bug:
 
 For bugs depending the importance we will add specific tags to prioritize them:
 🔴 **Critical**: Critical bug that need to be fixed as soon as possible.
-🟠 **Major**: Major bug that need to be fixed before the release.
-🟡 **Minor**: Minor bug that can be fixed after the release.
+🟠 **Major**: Major bug that need to be fixed before the next update if possible.
+🟡 **Minor**: Minor bug that can be fixed later.
 
 If you found a bug that is already reported in a previous build you can notify that it still exist in the current build.
 'Still here in v0.4.7 - Preview 5' for example.
@@ -152,11 +152,11 @@ In the suggestion forum I will use specific tags to check the status of the sugg
 <!-- Emotes :white_check_mark:, :warning:, :no_entry:, :crossed_swords:, :pause_button:, :twisted_rightwards_arrows:, :cross_mark: -->
 
 For accepted suggestions depending on the importance we will add specific tags to prioritize them:
-| **Tag**                | **Description**                                             |
-|------------------------|-------------------------------------------------------------|
-| 🟢 **High Priority**   | Suggestion that need to be implemented as soon as possible. |
-| 🟡 **Medium Priority** | Suggestion that need to be implemented before the release.  |
-| 🔵 **Low Priority**    | Suggestion that can be implemented after the release.       |
+| **Tag**                | **Description**                                                      |
+|------------------------|----------------------------------------------------------------------|
+| 🟢 **High Priority**   | Suggestion that will be implemented for the next update.             |
+| 🟡 **Medium Priority** | Suggestion that will be implemented for a specific update milestone. |
+| 🔵 **Low Priority**    | Suggestion that will be implemented later.                           |
 <!-- Emotes :green_circle:, :yellow_circle:, :blue_circle: -->
 
 If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
@@ -176,9 +176,9 @@ In the suggestion forum I will use specific tags to check the status of the sugg
 ❌ **Invalid Suggestion**: This suggestion is not valid.
 
 For accepted suggestions depending on the importance we will add specific tags to prioritize them:
-🟢 **High Priority**: Suggestion that need to be implemented as soon as possible.
-🟡 **Medium Priority**: Suggestion that need to be implemented before the release.
-🔵 **Low Priority**: Suggestion that can be implemented after the release.
+🟢 **High Priority**: Suggestion that will be implemented for the next update.
+🟡 **Medium Priority**: Suggestion that will be implemented for a specific update milestone.
+🔵 **Low Priority**: Suggestion that will be implemented later.
 
 If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
 

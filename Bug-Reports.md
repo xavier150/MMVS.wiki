@@ -53,7 +53,7 @@ Here are the tags you can post:
 | 🤖 **AI**                   | Issue related to artificial intelligence.             |
 | 💫 **Animation**            | Issue related to animation.                           |
 | 💎 **Rendering**            | Issue related to rendering.                           |
-| 🖥️ **User Interface**       | Issue related to the user interface.                 |
+| 🖥️ **User Interface**      | Issue related to the user interface.                  |
 | 👻 **Performances**         | Issue related to game performances. (Low FPS or Lags) |
 | 😨 **Crash**                | Issue related to a crash.                             |
 | 🤔 **Other**                | Other types of issues.                                |
@@ -72,11 +72,11 @@ Here are the other tags that can be posted only by MMVS Team:
 <!-- Emotes :white_check_mark:, :warning:, :pause_button:, :twisted_rightwards_arrows:, :cross_mark: -->
 
 For issues depending the importance we will add specific tags to prioritize them:
-| **Tag**         | **Description**                                           |
-|-----------------|-----------------------------------------------------------|
-| 🔴 **Critical** | Critical issue that need to be fixed as soon as possible. |
-| 🟠 **Major**    | Major issue that need to be fixed before the release.     |
-| 🟡 **Minor**    | Minor issue that can be fixed after the release.          |
+| **Tag**         | **Description**                                                       |
+|-----------------|-----------------------------------------------------------------------|
+| 🔴 **Critical** | Critical issue that need to be fixed as soon as possible.             |
+| 🟠 **Major**    | Major issue that need to be fixed before the next update if possible. |
+| 🟡 **Minor**    | Minor issue that can be fixed later.                                  |
 <!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
 
 If you found a bug that is already reported in a previous build you can notify that it still exist in the current build.  
