@@ -1,4 +1,4 @@
-![talas_nano_sole](https://github.com/user-attachments/assets/e075244b-4387-4e89-a1c2-0cb312d6c0bf)
+![Talas Sole Nano Level](images/talas_sole_nano_level/talas_sole_nano_level.png)
 
 The Talas Nano Sole Level is a voting suggestion for a future update of Macro Micro VR Service.
 This update will refresh the Talas Nano Sole level and is expected to require four months of development.

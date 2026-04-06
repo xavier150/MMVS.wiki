@@ -1,4 +1,4 @@
-![talas_house_kitchen](https://github.com/user-attachments/assets/57b20100-311b-4960-8018-dfdf1948237f)
+![Talas House Kitchen Update](images/talas_house_kitchen/talas_house_kitchen.png)
 
 The Talas House Kitchen is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option will be available after the Talas House General Update releases. This update is expected to require two months of development.

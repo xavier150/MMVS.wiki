@@ -1,4 +1,4 @@
-![modding_character_tool](https://github.com/user-attachments/assets/c1a0b18d-751d-4264-9a4a-7ba8d1b3af96)
+![Modding Tool Preview](images/modding_character_tool/modding_tool_preview.png)
 
 The Modding Character Tool is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option has been available since the New Talas Animations update and is expected to require three months of development.

@@ -1,4 +1,4 @@
-![camera_and_monitor](https://github.com/user-attachments/assets/cebd257d-e605-4f4f-b823-132e299ed775)
+![Camera And Monitor Update](images/camera_monitor_update/camera_monitor_preview.png)
 
 The Camera and Monitor update is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option will be available after the New Talas Animations and Talas Vore & Stomach Tour updates and is expected to require two months of development.

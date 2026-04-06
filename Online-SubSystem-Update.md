@@ -1,4 +1,4 @@
-![online_sub_system](https://github.com/user-attachments/assets/1568634e-19cf-419f-a4d4-99dbc0d3dc8d)
+![Online SubSystem Update](images/online_subsystem_update/online_subsystem_update.png)
 
 The Online SubSystem is a voting suggestion for a future update of Macro Micro VR Service.  
 This suggestion is not yet available and is expected to require four months of development.  

@@ -1,4 +1,4 @@
-![game_master](https://github.com/user-attachments/assets/57e4d0e3-8462-4444-a031-8d418124bd22)
+![VR Support Game Master Update](images/vr_support_game_master/vr_support_game_master.png)
 
 The VR Support for Game Master is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option will be available after the Game Master Mini Game Tools update and is expected to require two months of development.

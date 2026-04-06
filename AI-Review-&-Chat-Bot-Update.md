@@ -1,4 +1,4 @@
-![TalasAIChatWithBob](https://github.com/user-attachments/assets/e37233a4-cee5-405b-a8a5-8b7693ddbc69)
+![Talas AI Chat With Bob](images/ai_review_chatbot/talas_ai_chat_preview.png)
 
 The AI Chat Bot Update is a voting suggestion for a future update of Macro Micro VR Service.
 This update will include a chatbot that can take control of NPCs in-game and is expected to require three months of development.

@@ -1,4 +1,4 @@
-![talas_house_general_update](https://github.com/user-attachments/assets/81afb83b-7644-4052-8eb5-5841c2fbd059)
+![Talas House General Update](images/talas_house_general/talas_house_general.png)
 
 The Talas House General Update is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option has been available since the New Talas Animations update and is expected to require two months of development.

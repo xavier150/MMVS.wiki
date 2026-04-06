@@ -1,4 +1,4 @@
-![mini_game_with_micro](https://github.com/user-attachments/assets/188cec4c-d479-4c50-ad2d-023036f079af)
+![Mini Games With Macro Update](images/mini_games_macro_update/mini_games_macro_update.png)
 
 The Mini Games With Macro is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option will be available after the AI Review & Chat Bot update and will add new interactions with the AI, such as playing board games. It is expected to require one month of development.

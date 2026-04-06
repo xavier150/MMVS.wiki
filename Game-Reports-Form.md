@@ -76,4 +76,4 @@ Or crash reports. [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Fo
 ```
 
 
-![image](https://github.com/user-attachments/assets/83431f67-01cb-4879-ae8a-b17f0bd1d14f)
+![Game Reports Form](images/game_reports_form/game_reports_form.png)

@@ -7,4 +7,4 @@
 - For Quest 1 in the Meta Quest Link App settings -> General you need to enable allow "Unknown sources".
 - Then still in settings Setup OpenXR Runtime. to use Meta Quest Link as active OpenXR runtime.
 
-<img width="912" height="784" alt="image" src="https://github.com/user-attachments/assets/21a43bbc-4e5b-4b31-be12-c109287ce069" />
+<img width="912" height="784" alt="Meta Quest Setup" src="images/download_install_meta_quest/meta_quest_setup.png" />

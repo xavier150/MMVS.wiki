@@ -74,7 +74,7 @@ Use command
 OR
 * Open "UE5.sln"
 * Set Development Editor, Win64, UE5  
-    <img width="559" height="32" alt="image" src="https://github.com/user-attachments/assets/98660ef2-c4b9-4e10-a264-5f9b39336776" />  
+    <img width="559" height="32" alt="Build Output Info" src="images/prepare_engine_windows/build_output_info.png" />  
 * Right Click Solution -> Build Solution
 
 

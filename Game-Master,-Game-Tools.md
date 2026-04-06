@@ -1,4 +1,4 @@
-![game_master](https://github.com/user-attachments/assets/65777493-a13b-4553-b5f8-bba2ceade753)
+![Game Master Tools](images/game_master_tools/game_master_preview.png)
 
 The Game Master – Game Tools is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option is available and is expected to require two months of development.

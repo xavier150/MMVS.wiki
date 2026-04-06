@@ -24,7 +24,7 @@ If your suggestion already exists, you can add +1 emoji to support it.
 
 On Github:
 On github bug and suggestion are reported in "Issues" so please add the label "Suggestion / Enhancement" to your suggestion.
-![image](https://user-images.githubusercontent.com/7216958/187490896-86c17511-13cd-4391-aa0f-396c4a3ed217.png)
+![Suggestions Form Screenshot](images/suggestions/suggestions_form_screenshot.png)
 
 On Discord here are the tags you can post:
 

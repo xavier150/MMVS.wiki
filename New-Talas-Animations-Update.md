@@ -1,4 +1,4 @@
-![new_talas_animations](https://github.com/user-attachments/assets/3e442a5c-cbbd-48c8-a888-aba32a6f7f60)
+![New Talas Animations](images/new_talas_animations/new_animations_preview.png)
 
 The New Talas Animations was a community-voted suggestion for a Macro Micro VR Service update. This suggestion was originally planned to take two months of development but ended up taking nine months.
 

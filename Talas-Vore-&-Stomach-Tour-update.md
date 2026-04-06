@@ -1,4 +1,4 @@
-![naw_talas_vore_and_stomach_tour](https://github.com/user-attachments/assets/7c7cf6fc-8f35-4931-b8b1-f2a9a9371a44)
+![Talas Vore And Stomach Tour Update](images/talas_vore_stomach_tour/talas_vore_stomach_tour.png)
 
 The Talas Vore & Stomach Tour was a community-voted suggestion for a Macro Micro VR Service update.
 Originally planned to take two months, this update has ultimately required over a year of development due to the creation of new technologies and large-scale code refactoring.

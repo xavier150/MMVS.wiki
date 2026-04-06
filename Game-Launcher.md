@@ -1,4 +1,4 @@
-![game_launcher](https://github.com/user-attachments/assets/73f40d25-5098-4962-8211-80f9600ca1c0)
+![Game Launcher](images/game_launcher/game_launcher.png)
 
 The Game Launcher is a voting suggestion for a future update of Macro Micro VR Service.  
 This suggestion will be available after the Online SubSystem update and is expected to require four months of development.

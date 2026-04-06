@@ -1,4 +1,4 @@
-![photo_mode](https://github.com/user-attachments/assets/526e84ef-a01b-4789-ae4d-5ebca336e8b6)
+![VR Support Photo Mode Update](images/vr_support_photo_mode/vr_support_photo_mode.png)
 
 The VR Support for Photo Mode is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option will be available after the Photo Mode update and is expected to require one month of development.

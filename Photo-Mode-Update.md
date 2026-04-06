@@ -1,4 +1,4 @@
-![photo_mode](https://github.com/user-attachments/assets/ed6f35fc-dbd0-4307-90a7-5487bd663f2a)
+![Photo Mode Update](images/photo_mode_update/photo_mode_preview.png)
 
 The Photo Mode is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option is available and is expected to require two months of development.

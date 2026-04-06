@@ -1,4 +1,4 @@
-![new_toy_car](https://github.com/user-attachments/assets/b71a5bfb-d173-4a88-a001-0945d80fde1b)
+![Toy Car Update](images/toy_car_update/toy_car_update.png)
 
 The Toy Car update is a voting suggestion for a future update of Macro Micro VR Service.
 This voting option is available and is expected to require two months of development.

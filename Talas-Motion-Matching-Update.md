@@ -1,4 +1,4 @@
-![talas_motion_matching](https://github.com/user-attachments/assets/7abd9df7-444e-4291-8da9-5de44f695415)
+![Talas Motion Matching Update](images/talas_motion_matching/talas_motion_matching.png)
 
 Example video -> https://youtu.be/uEsjSYCoTBc
 

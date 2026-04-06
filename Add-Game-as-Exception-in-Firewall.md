@@ -14,7 +14,7 @@ In most cases, Windows does not block MMVS, but in some instances, you may need 
     - If you don't see it, click on the "Allow another app..." button.
     - Find the 'Macro Micro VR Service' executable file (usually a .exe file) and select it.
     - After selecting the MMVS executable, make sure both the "Private" and "Public" checkboxes are checked to allow it on all types of networks.
-      ![image](https://github.com/xavier150/MMVS/assets/7216958/640367f6-8185-421c-93d5-ef6d0bf3e842)
+      ![Firewall Settings](images/add_game_firewall/firewall_settings.png)
     - Click "OK" to apply and save your changes.
 
 3. Launch MMVS and test whether you can host games without any firewall-related issues.

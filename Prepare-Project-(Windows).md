@@ -87,7 +87,7 @@ Open console from the `M:\MMVS_ProjectFiles` folder.
 * Open "MacroMicroVRService.sln"
 * Set Development Editor
 
-![image](https://github.com/user-attachments/assets/bf89572f-812f-4218-9772-023c05a500f8)
+![Prepare Project Windows](images/prepare_project_windows/prepare_project_windows.png)
 * Right Click Solution -> Build Solution
 
 ### Note about Visual Studio
