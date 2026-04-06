@@ -3,21 +3,21 @@
 If you want to take a screenshot of the game and text, arrow or other information on it, **ImageDeCap** by Torvid.  
 - Download it here:  [ImageDeCap](http://www.mattwestphal.com/imagedecap)
 
-![ImageDeCap](Content/Report-Tips/ImageDeCap.gif)
+![ImageDeCap](images/report_tips/image_de_cap.gif)
 
 # Gif or Short Videos
 If you need record gif or short videos you can use ScreenToGif. It also contain a useful editor. 
 Download it here: [ScreenToGif](https://www.screentogif.com)
 
-![ScreenToGif](Content/Report-Tips/ScreenToGif_Preview.png)
+![ScreenToGif](images/report_tips/screen_to_gif_preview.png)
 
-See the exempla video here: [Example Video](Content/Report-Tips/ScreenToGif.mp4)
+See the exempla video here: [Example Video](images/report_tips/screen_to_gif.mp4)
 
 # Longer Videos or Gameplay 
 For record longer video or gameplay you can use OBS
 Download it here: [OBS](https://obsproject.com/fr)
 
-![OBS](Content/Report-Tips/OBS.png)
+![OBS](images/report_tips/obs.png)
 
 # Compress videos
 Because Discord accepts only files under 8MB, you need to compress your videos before sending them.  
@@ -39,4 +39,4 @@ Then when you can convert your notes in a true bug reports with the bug report f
 - PureRef: https://www.pureref.com/
 - Visual Studio Code: https://code.visualstudio.com
 
-![PureRef and Visual Studio Code](Content/Report-Tips/PureRef_VSCode.png)
+![PureRef and Visual Studio Code](images/report_tips/pure_ref_vs_code.png)
