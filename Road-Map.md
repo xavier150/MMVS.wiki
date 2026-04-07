@@ -16,7 +16,7 @@ I invite you to check out the dedicated pages for each update to see the detaile
 The roadmap is not final and may change over time.
 
 ## Update and Milestone details:
-1. [New Talas Animations](new-talas-animations)
+1. [New Talas Animations]((milestone)-New-Talas-Animations)
 2. [Talas House Improvements](talas-house-improvements)
 3. [Talas House Kitchen](talas-house-kitchen)
 4. [Talas House Bathroom](talas-house-bathroom)
