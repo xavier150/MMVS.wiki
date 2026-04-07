@@ -6,8 +6,14 @@
 This roadmap outlines the different updates planned for the game **Macro Micro VR Service**.  
 You'll be able to vote on the different support platforms to determine which update will be developed first.
 
-**VOTES ARE CLOSED FOR THE MOMENT 🔒**
-(I will announce it when it is ready.)
+<!--**VOTES ARE CLOSED FOR THE MOMENT 🔒**  
+(I will announce it when it is ready.)-->
+<!--**VOTING IS OPEN! 🗳️**  
+You can vote here: [Link](xxx)
+-->
+
+**VOTING IS OPEN! 🗳️**  
+You can see details and vote here -> [Link](https://www.bleuraven.fr/posts/12793964)
 
 Once voting is open, you'll only be able to vote for the blue tiles.  
 As you can see, some updates are not yet available for voting as they require specific conditions to be met.  
@@ -47,3 +53,5 @@ The roadmap is not final and may change over time.
 29. [AI Chatbot]((Milestone)-AI-Chatbot)
 30. [Ragdoll Player]((Milestone)-Ragdoll-Player)
 31. [Talas Shoes Nano Level]((Milestone)-Talas-Shoes-Nano-Level)
+
+<!-- TODO: Add a list with the previous votes and their results -->
