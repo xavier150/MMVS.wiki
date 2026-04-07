@@ -1,13 +1,13 @@
 # Road Map, Updates, Goals
 
-(Use Right click -> "Open in a new tab" to zoom on it)
-![Last Road Map](images/road_map/road_map.png)
+(Right-click → "Open in a new tab" to zoom in)
+![Last Road Map](images/road_map/last_road_map.png)
 
 This roadmap outlines the different updates planned for the game **Macro Micro VR Service**.  
-You'll be able to vote on the various support platforms to determine which update will be developed first.
+You'll be able to vote on the different support platforms to determine which update will be developed first.
 
 **VOTES ARE CLOSED FOR THE MOMENT 🔒**
-(I will announce it when it ready.)
+(I will announce it when it is ready.)
 
 Once voting is open, you'll only be able to vote for the blue tiles.  
 As you can see, some updates are not yet available for voting as they require specific conditions to be met.  
@@ -15,27 +15,35 @@ I invite you to check out the dedicated pages for each update to see the detaile
 
 The roadmap is not final and may change over time.
 
-## Update details:
-1. [New Talas Animations Update](https://github.com/xavier150/MMVS/wiki/New-Talas-Animations-Update)
-2. [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
-3. [Talas House General Update](https://github.com/xavier150/MMVS/wiki/Talas-House-General-Update)
-4. [Talas House Kitchen update](https://github.com/xavier150/MMVS/wiki/Talas-House-Kitchen-update)
-5. [Talas House Bathroom Update](https://github.com/xavier150/MMVS/wiki/Talas-House-Bathroom-Update)
-6. [AI Review & Chat Bot Update](https://github.com/xavier150/MMVS/wiki/AI-Review-&-Chat-Bot-Update)
-7. [Mini Games with Macro Update](https://github.com/xavier150/MMVS/wiki/Mini-Games-with-Macro-Update)
-8. [Talas Sole Nano Level](https://github.com/xavier150/MMVS/wiki/Talas-Sole-Nano-Level)
-9. [Talas Paws Update](https://github.com/xavier150/MMVS/wiki/Talas-Paws-Update)
-10. [Talas Motion Matching Update](https://github.com/xavier150/MMVS/wiki/Talas-Motion-Matching-Update)
-11. [Blood & Gore update](https://github.com/xavier150/MMVS/wiki/Blood-&-Gore-update)
-12. [Toy Car Update](https://github.com/xavier150/MMVS/wiki/Toy-Car-Update)
-13. [Camera & Monitor Update](https://github.com/xavier150/MMVS/wiki/Camera-&-Monitor-Update)
-14. [Photo Mode Update](https://github.com/xavier150/MMVS/wiki/Photo-Mode-Update)
-15. [VR support for Photo Mode update](https://github.com/xavier150/MMVS/wiki/VR-support-for-Photo-Mode-update)
-16. [Game Master, Game Tools](https://github.com/xavier150/MMVS/wiki/Game-Master,-Game-Tools)
-17. [VR support for Game Master update](https://github.com/xavier150/MMVS/wiki/VR-support-for-Game-Master-update)
-18. [Talas Vore & Stomach Tour update](https://github.com/xavier150/MMVS/wiki/Talas-Vore-&-Stomach-Tour-update)
-19. [Game Controls Review update](https://github.com/xavier150/MMVS/wiki/Game-Controls-Review-update)
-20. [Online SubSystem update](https://github.com/xavier150/MMVS/wiki/Online-SubSystem-Update)
-21. [Game Launcher](https://github.com/xavier150/MMVS/wiki/Game-Launcher)
-22. [Characters & Environments](https://github.com/xavier150/MMVS/wiki/Characters-&-Environments)
-23. [X-Ray View Update](https://github.com/xavier150/MMVS/wiki/X‐Ray-View-Update)
+## Update and Milestone details:
+1. [New Talas Animations](new-talas-animations)
+2. [Talas House Improvements](talas-house-improvements)
+3. [Talas House Kitchen](talas-house-kitchen)
+4. [Talas House Bathroom](talas-house-bathroom)
+5. [AI Improvements](ai-improvements)
+6. [Mini Games with Macro](mini-games-with-macro)
+7. [Talas Sole Nano Level](talas-sole-nano-level)
+8. [Talas Paws](talas-paws)
+9. [Walk Animation & Motion Matching](walk-animation-motion-matching)
+10. [Blood & Gore](blood-gore)
+11. [Toy Car](toy-car)
+12. [Camera & Monitor](camera-monitor)
+13. [Photo Mode](photo-mode)
+14. [Photo Mode VR Support](photo-mode-vr-support)
+15. [Game Master Improvements](game-master-improvements)
+16. [Game Master VR Support](game-master-vr-support)
+17. [Talas Vore & Stomach Tour](talas-vore-stomach-tour)
+18. [Game Controls & API](game-controls-api)
+19. [Server & Online SubSystem](server-online-subsystem)
+20. [Game Launcher](game-launcher)
+21. [Characters & Environments](characters-environments)
+22. [X-Ray View](x-ray-view)
+23. [Light Parkour](light-parkour)
+24. [Climbing](climbing)
+25. [Save and Load](save-and-load)
+26. [Physical Interactions & Animations](physical-interactions-animations)
+27. [MMVS SDK](mmvs-sdk)
+28. [In Game Character Import](in-game-character-import)
+29. [AI Chatbot](ai-chatbot)
+30. [Ragdoll Player](ragdoll-player)
+31. [Talas Shoes Nano Level](talas-shoes-nano-level)
