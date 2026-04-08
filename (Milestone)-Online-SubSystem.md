@@ -1,6 +1,6 @@
 # Online SubSystem
 
-![Online SubSystem](images/milestones/online_subsystem/online_sub_system.jpg)
+![Online SubSystem](images/milestones/online_subsystem/online_subsystem.jpg)
 
 The _Online SubSystem_ is a voting option for a future update of Macro Micro VR Service.  
 This voting option is **not yet available** and is expected to require **four months** of development.
