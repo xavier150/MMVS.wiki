@@ -1,4 +1,4 @@
-# AI Improvements
+﻿# AI Improvements
 
 ![AI Improvements](images/milestones/ai_improvements/ai_improvements.png)
 

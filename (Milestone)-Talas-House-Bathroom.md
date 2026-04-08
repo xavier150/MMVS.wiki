@@ -1,4 +1,4 @@
-# Talas House Bathroom
+﻿# Talas House Bathroom
 
 ![Talas House Bathroom](images/milestones/talas_house_bathroom/Talas_House_Bathroom.jpg)
 

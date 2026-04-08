@@ -1,4 +1,4 @@
-# Talas House Improvements
+﻿# Talas House Improvements
 
 ![Talas House Improvements](images/milestones/talas_house_improvements/talas_house_improvements.png)
 

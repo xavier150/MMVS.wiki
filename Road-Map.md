@@ -1,4 +1,4 @@
-# Road Map, Updates, Goals
+﻿# Road Map, Updates, Goals
 
 (Right-click → "Open in a new tab" to zoom in)
 ![Last Road Map](images/road_map/last_road_map.png)

@@ -1,4 +1,4 @@
-# Talas Paws
+﻿# Talas Paws
 
 ![Talas Paws](images/milestones/talas_paws/talas_paws.jpg)
 

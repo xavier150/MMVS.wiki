@@ -1,4 +1,4 @@
-# Talas Vore & Stomach Tour
+﻿# Talas Vore & Stomach Tour
 
 ![Talas Vore & Stomach Tour](images/milestones/talas_vore_stomach_tour/new_talas_vore_and_stomach_tour.jpg)
 

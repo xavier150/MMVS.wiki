@@ -1,4 +1,4 @@
-# Photo Mode
+﻿# Photo Mode
 
 ![Photo Mode](images/milestones/photo_mode/photo_mode.jpg)
 

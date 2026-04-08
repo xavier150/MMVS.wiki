@@ -1,4 +1,4 @@
-# Game Controls & API
+﻿# Game Controls & API
 
 ![Game Controls & API](images/milestones/game_controls_api/game_controls_api.png)
 

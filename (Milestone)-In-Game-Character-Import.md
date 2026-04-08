@@ -1,4 +1,4 @@
-# In Game Character Import
+﻿# In Game Character Import
 
 ![In Game Character Import](images/milestones/in_game_character_import/in_game_character_import.jpg)
 

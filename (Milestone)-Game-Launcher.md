@@ -1,4 +1,4 @@
-# Game Launcher
+﻿# Game Launcher
 
 ![Game Launcher](images/milestones/game_launcher/game_launcher.png)
 

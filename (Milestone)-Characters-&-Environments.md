@@ -1,4 +1,4 @@
-# Characters & Environments
+﻿# Characters & Environments
 
 _Characters & Environments_ are planned for the **v0.5 update** of **Macro Micro VR Service**.  
 This voting option will be available after update **v0.4.11**, and it is expected to take more than **one year of development**.
