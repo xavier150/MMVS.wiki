@@ -16,3 +16,6 @@ It will be possible to:
 
 Photo Mode will initially be available only available **for non-VR players**.  
 If this suggestion is selected through voting, it will unlock another suggestion specifically for a VR-compatible Photo Mode.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

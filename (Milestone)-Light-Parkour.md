@@ -16,5 +16,5 @@ Example in VR it will be possible to grab the edge of a wall and pull yourself u
 
 I will also update the environments to make use of these new movements for exploration or interactions with Talas.  
 
-
-
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

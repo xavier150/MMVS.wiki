@@ -10,3 +10,6 @@ This update will add **blood** and **gore** in the game. You will be able to see
 This will also unlock new context-based animation and effects. For example, if **Cobble falls into the blender**, **gets microwaved**, or in similar scenarios.
 
 Of course, the **blood and gore** will be fully optional, and it will be possible to disable it or scale it in the game settings.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

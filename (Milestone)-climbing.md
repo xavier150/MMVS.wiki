@@ -11,3 +11,6 @@ It will of course be possible to climb Talas, but that will be more complicated 
 
 In VR, it will be possible to climb using the VR controllers to hold and pull yourself up.  
 For the desktop version, you will be able to choose the direction and in some cases hold your position to avoid falling.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

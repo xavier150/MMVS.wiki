@@ -11,3 +11,6 @@ It will focus on making all the interactions and UI of the Game Master mode comp
 - It will be possible to move, rescale yourself, and fly around using a VR free camera.
 - You will be able to use your VR controllers to interact with the floating UI and 3D interactions controlling the Game Master actions.
 - It will also be possible to move and place spawned objects using the VR controls.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

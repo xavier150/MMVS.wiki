@@ -12,3 +12,6 @@ This update will allow players to see through certain elements and will improve 
 
 This update will also include improvements to body geometry deformation with animations when Cobble is pressed in Talas' sole.  
 And fix some camera issues when pinned between Talas' paw and the ground.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

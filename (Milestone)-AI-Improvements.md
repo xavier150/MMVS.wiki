@@ -36,3 +36,5 @@ Micro NPC will run away from Talas and hide before continuing their exploration.
 For the moment the AI focus only on one micro and ignore the others.  
 With this update, the AI will be able to manage multiple micros and take decisions based on them.
 
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

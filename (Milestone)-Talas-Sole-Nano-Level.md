@@ -14,3 +14,6 @@ Every scale on the sole will be modeled, you will be able to explore the wrinkle
 
 I will also add new interactions and gameplay elements related to the player's size. You will be able to clean dirt. It will be possible to get crushed **between the wrinkles** of Talas’ skin or **drown in drops of sweat**, among other dangers.  
 Maybe you will be able to **get Talas' attention** but it’s not guaranteed he will care about a tiny micro on his sole...
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

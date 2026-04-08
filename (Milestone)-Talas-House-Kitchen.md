@@ -19,3 +19,6 @@ If it is already released, I will add custom animations and effects for Cobble g
 Otherwise, I will keep common deaths, animations, and effects, and move this to the _Blood & Gore_ update as a future addition.
 
 I will also add new exploration because it will be possible to enter the furniture and the fridge.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

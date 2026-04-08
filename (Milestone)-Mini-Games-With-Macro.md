@@ -12,3 +12,6 @@ Talas will be able to pick a game and play with you depending on his **relations
 
 This will add new types of interactions with Talas while taking advantage of the **size difference** during gameplay.  
 It will also be possible to cheat if you are ready to risk Talas' reaction when he catches you...
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

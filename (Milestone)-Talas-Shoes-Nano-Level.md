@@ -11,3 +11,6 @@ The shoe will feature highly detailed environments with the dirt, sweat, crushed
 This time Talas will sometimes **wear shoes**, so you’ll need to be careful not to get crushed and find safe spots to avoid being stepped on.
 
 I will add similar gameplay of the Talas Sole Nano Level, with new environments and challenges specific to the shoes.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

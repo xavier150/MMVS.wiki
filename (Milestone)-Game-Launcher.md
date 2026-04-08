@@ -15,3 +15,6 @@ The **Game Launcher** will add a small standalone application to:
 - Include **simple tools** and shortcuts to common actions.
 
 The Game Launcher is very specific to the game. It is not a launcher like GOG Galaxy, Steam, or Epic Games, but a small application focused on managing the game installation and providing quick access to common actions.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

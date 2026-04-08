@@ -11,4 +11,5 @@ It will support importing characters using open standards such as **VRM** or **P
 It provides a quick and easy way to add custom characters without needing Unreal Engine or the SDK.  
 However, it will be more limited in features and customization compared to the SDK.
 
-
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

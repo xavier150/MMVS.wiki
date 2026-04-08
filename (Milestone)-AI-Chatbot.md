@@ -19,3 +19,6 @@ The integration will be **open**, allowing you to choose the chatbot provider yo
 (Mistral AI, ChatGPT, DeepSeek, Grok, etc.)
 
 Of course, the chatbot will be fully **optional**.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

@@ -24,7 +24,7 @@ I strongly encourage you to read or browse the development logs to see the work 
 - [v0.4.4.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.4.2_Alpha.md)
 - [v0.4.4.3 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.4.3_Alpha.md)
 
-# Related dev blogs
+## Related dev blogs
 - [Devblog - December 2022](https://www.bleuraven.fr/mmvs/devblog/december-2022)
 - [Devblog - January 2023](https://www.bleuraven.fr/mmvs/devblog/january-2023)
 - [Devblog - February 2023](https://www.bleuraven.fr/mmvs/devblog/february-2023)
@@ -35,3 +35,6 @@ I strongly encourage you to read or browse the development logs to see the work 
 - [Devblog - July 2023](https://www.bleuraven.fr/mmvs/devblog/july-2023)
 - [Devblog - August 2023](https://www.bleuraven.fr/mmvs/devblog/august-2023)
 - [Devblog - September 2023](https://www.bleuraven.fr/mmvs/devblog/september-2023)
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

@@ -17,3 +17,6 @@ This update will allow:
 - **Host admin tools** to manage the session, kick players, and set rules.
 
 This update requires **at least €5000/month in funding**, as it will involve purchasing new tools and covering **server hosting costs**.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

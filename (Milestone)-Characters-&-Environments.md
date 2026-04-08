@@ -92,3 +92,5 @@ Other characters are planned, but I don't want to reveal them all here.
 You can expect a **chicken**, an **antelope**, a **spider**, a **third rat** that likes alcohol too much, a **lizard**, a **fox**, and a **rabbit**.
 
 Some of them are not ready yet, either because they would add too much work for the v0.5 update or because they still need more development to truly bring something unique to the game.
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

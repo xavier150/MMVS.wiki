@@ -33,3 +33,6 @@ Currently on the development side, the Game Master code needs to set up every ac
 With the _AI Improvements_ update or the _Game Master Improvements_ (depending on which comes first),  
 it will be possible to send simple requests to the AI, and it will decide how to achieve them without having to control it directly in the game code.
 That will help a lot the management of the AI internally.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

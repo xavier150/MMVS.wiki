@@ -13,3 +13,6 @@ New layers of **dirt**, **sweat**, and **crumbs** to remove, as well as new **cl
 I will add new **gameplay mechanics** focused on **cleaning paws**.
 
 Additionally, it will also be possible for **Cobble** to become **covered in dirt**.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)

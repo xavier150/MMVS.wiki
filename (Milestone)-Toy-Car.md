@@ -10,3 +10,6 @@ This update will rework the **vehicle system**, **VR controls** for vehicles, an
 A brand-new **Toy Car model** for **Cobble** will be added, featuring multiple **interactions**, **seats** allowing multiple players on the same vehicle, and a high level of detail with fully functional **moving parts**.
 
 Talas will also be able to interact with the Toy Car by **grabbing**, **throwing**, or **crushing** it.
+
+##
+Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)
