@@ -44,7 +44,7 @@ If you found a issue that is already reported in a previous build you can notify
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the issue.
 
-<!-- Discord Post Guidelines:
+<!-- Discord Post Guidelines for Issue reports:
 Here you can report every issue that is not a bug. And discuss inside.
 Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
 
@@ -101,7 +101,7 @@ If you found a bug that is already reported in a previous build you can notify t
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the Bug.
 
-<!-- Discord Post Guidelines:
+<!-- Discord Post Guidelines for Bug reports:
 Here you can report any bug. One post per bug, you need to respect a strict form.
 - Here is the form: Game Reports Form
 - To find crash reports: Found Crash Report
@@ -127,7 +127,7 @@ You can also click on the Plus emoji "➕" to add a reaction to the Bug
 - **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
 - **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Game-Reports-Form
 - **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
-- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Tips-to-Reports
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
 
 
@@ -161,7 +161,7 @@ For accepted suggestions depending on the importance we will add specific tags t
 
 If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
 
-<!-- Discord Post Guidelines:
+<!-- Discord Post Guidelines for Suggestions:
 Here you can make suggestions related to game dev.
 If you need tools to do more efficient game testing? Software for translations? In-game tools for teleport or noclip, etc.
 For common suggestions related to the game, it is better to post in the main server in the suggestion forum.
@@ -183,7 +183,7 @@ For accepted suggestions depending on the importance we will add specific tags t
 If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
 
 - **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
-- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Tips-to-reports
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
 
 
