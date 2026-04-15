@@ -1,48 +1,39 @@
 # Before reporting a bug
-Are you having an issue with the game such as...
+Are you having a bug with the game such as...
 - The game doesn't start
 - Crash
 - Stuck on a black screen
 - Other issues
 
+### Bug or Issue?
+- Bug = Something that is not working as intended or broken. (Game crashes, stuck on a black screen, etc.)
+- Issue = Something that is not necessarily broken but could be improved or clarified. (UX issues, unclear instructions, unbalanced gameplay, etc.)
+
+For the issue report you can found more details here: [Issue Reports](Issue-Reports)
+
+
 To report a bug you can report on: 
-- Discord [Discord server](https://discord.com/invite/svctk57) in the forum channel `#bug-reports`. 
-- Or on GitHub: [Issues](https://github.com/xavier150/MMVS/issues)
+- Discord [Discord server](https://discord.com/invite/svctk57) in the forum channel `#🐛bug-reports`.  
+(For the moment we use the same channel for bug and issues)
+- Or on GitHub: [Issues](https://github.com/xavier150/MMVS/issues) (Not recommended)
 
 Please report on my Discord server in priority,  
-if you can't because privacy or censorship issues, you can report on GitHub.
+If you can't because privacy or censorship issues, you can report on GitHub.
 
 
 Before reporting a bug, try the following first:
 - Check your system requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
 - Update your drivers
+- Check the common issues and solutions here: [Common Issues](Common-issues-and-fixes)
 
-### Corrupted file
-The MacroMicroVRService.exe must have a talon icon. If not, it is possible that the .zip file got corrupted during the download.
-
-The zip file that contains the game is around 10 GB. 
-Depending on your location and download speed, it is possible that the download will stop before completion.
-To avoid this, you can try using the Dropbox Desktop App or MEGA Desktop App to download the game.
-
-### No DLL
-If you encounter missing DLL issues, try running the Unreal Engine Prerequisite Setup.  
-After installing the game, run the file `UEPrereqSetup_x64.exe` inside `MacroMicroVRService\Engine\Extras\Redist\en-us\`.
-
-### Avoid duplicated reports
-Please check if the bug hasn't already been reported by other users.  
-If your bug already exists, you can add +1 emoji to support it. or add details about it in the comments.
-
-# Reporting a bug
-You can report new bugs and see the already reported bugs on my [Discord server](https://discord.com/invite/svctk57) in the forum channel `#bug-reports`.  
-Please report on my Discord server in priority, if you can't because privacy or censorship issues, you can report on GitHub.
-
-### How to report
-Before all you need to prepare your report, you can use this form to do it: [Game Reports Form](Game-Reports-Form)  
-
+# Reporting a bug (On Discord)
+- Please do only one bug report per post, you can do several posts of course.
+- To avoid duplicated reports, you can check if the bug hasn't already been reported by other users.
+- If your bug already exists, you can add +1 emoji to support it. or add details about it in the comments.
+- Add a title and a detailed description using the [Bug Report Form](Report-Form-(In---Game-Bug))  
+- You can also add pictures or drawings to better explain your bug.
 - For medias you can find useful tips here: [Tips to reports](Report-Tips)
-- If you want to report several issues, create one post per issue.
 - For crash reports, you can find them here: [Found Crash Report](Found-Crash-Report)
-- In Discord and GitHub, some tags are provided to help identify the bug type and its status.
 
 Here are the tags you can post:
 
@@ -86,7 +77,19 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue
 <!-- Discord Post Guidelines:
 Please read the Bug Reports Info page before post.
 - **Bug Reports Info** -> https://github.com/xavier150/MMVS/wiki/Bug-Reports
-- **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Game-Reports-Form
+- **Bug Reports Form** -> https://github.com/xavier150/MMVS/wiki/Report-Form-(In---Game-Bug)
 - **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
+
+# Reporting a bug (On GitHub)
+- Please do only one bug report per post, you can do several posts of course.
+- Add a title and a detailed description using the [Bug Report Form](Report-Form-(In---Game-Bug))  
+- You can also add pictures or drawings to better explain your bug.
+- For medias you can find useful tips here: [Tips to reports](Report-Tips)
+- For crash reports, you can find them here: [Found Crash Report](Found-Crash-Report)
+
+On github bug and suggestion are reported in "Issues" so please add the label "Bug / Issue" to your post.  
+![Suggestions Form Screenshot](images/bug_report/bug_github_label.png)
+
+@TODO, Page not finished, more details will be added.

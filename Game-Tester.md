@@ -11,7 +11,7 @@ If you want to be a Game Tester, I need your time to do a lot of tests in specif
 
 Once you find a bug, you need to report it properly in a valid form.  
 The most important thing is explaining how to reproduce the bug with step-by-step instructions.  
-Here is the report form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)  
+Here is the report form: [Tester Bug Report Form](Tester-Report-Form-(In---Game-Bug))  
 Taking screenshots and recording videos help a lot.
 
 Game testing may be fun, but in most cases it gets repetitive and mind-numbing after a while.  

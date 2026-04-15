@@ -7,26 +7,23 @@ Do you have a suggestion for the game such as...
 - Other suggestions
 
 To submit a suggestion you can report on: Discord:
-- Discord: [Discord server](https://discord.com/invite/svctk57) in the forum channel `#suggestions`. 
-- Or on GitHub: [Issues](https://github.com/xavier150/MMVS/issues)
+- Discord: [Discord server](https://discord.com/invite/svctk57) in the forum channel `#💡suggestions`. 
+- Or on GitHub: [Issues](https://github.com/xavier150/MMVS/issues) (Not recommended)
 
 Please report on my Discord server in priority,  
-if you can't because privacy or censorship issues, you can report on GitHub.
+If you can't because privacy or censorship issues, you can report on GitHub.
 
 ### Avoid duplicated suggestions
 Please check if the suggestion hasn't already been reported by other users.  
 If your suggestion already exists, you can add +1 emoji to support it.  
 
-# Submit a suggestion
+# Submit a suggestion (On Discord)
 - Please do only one suggestion per post, you can do several posts of course.  
-- Add a title and a detailed description of your suggestion.  
+- Add a title and a detailed description using the [Suggestion Report Form](Report-Form-(Suggestion))  
 - You can also add pictures or drawings to better explain your suggestion.
+- For medias you can find useful tips here: [Tips to reports](Report-Tips)
 
-On Github:
-On github bug and suggestion are reported in "Issues" so please add the label "Suggestion / Enhancement" to your suggestion.
-![Suggestions Form Screenshot](images/suggestions/suggestions_form_screenshot.png)
-
-On Discord here are the tags you can post:
+Here are the tags you can post:
 
 | **Tag**                | **Description**                                |
 |------------------------|------------------------------------------------|
@@ -67,3 +64,14 @@ Please read the Suggestions Info page before post.
 - **Suggestions Info** -> https://github.com/xavier150/MMVS/wiki/Suggestions
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
+
+# Submit a suggestion (On GitHub)
+- Please do only one suggestion per post, you can do several posts of course.  
+- Add a title and a detailed description of your suggestion.  
+- You can also add pictures or drawings to better explain your suggestion.
+- For medias you can find useful tips here: [Tips to reports](Report-Tips)
+
+On github bug and suggestion are reported in "Issues" so please add the label "Suggestion / Enhancement" to your post.  
+![Suggestions Form Screenshot](images/suggestion_report/suggestions_github_label.png)
+
+@TODO, Page not finished, more details will be added.

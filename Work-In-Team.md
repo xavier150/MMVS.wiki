@@ -21,6 +21,11 @@ Here you can talk about anything, share memes, etc.
 Here you can report every issue that is not a bug. And discuss inside.  
 Example : "The light map contains glitch here", "The level design is wrong here", "Talas is too less expressive", etc
 
+**If you report in :📝 Issue reports (forums)**
+- You need follow the [issue form](Tester-Report-Form-(In---Game-Issue)) for any new issue.
+- If the issue is already reported you can add details.
+- Or notify that the issue is still here in the current version
+
 In the issue report forum I will use specific tags to check the status of the issue:
 
 | **Tag**                 | **Description**                  |
@@ -40,7 +45,7 @@ For issues depending the importance we will add specific tags to prioritize them
 | 🟡 **Minor**    | Minor issue that can be fixed later.                                  |
 <!-- Emotes :red_circle:, :orange_circle:, :yellow_circle: -->
 
-If you found a issue that is already reported in a previous build you can notify that it still exist in the current build.  
+If you found an issue that is already reported in a previous build you can notify that it still exists in the current build.  
 'Still here in v0.4.7 - Preview 5' for example.  
 You can also click on the Plus emoji "➕" to add a reaction to the issue.
 
@@ -60,7 +65,7 @@ For issues depending the importance we will add specific tags to prioritize them
 🟠 **Major**: Major issue that need to be fixed before the next update if possible.
 🟡 **Minor**: Minor issue that can be fixed later.
 
-If you found a issue that is already reported in a previous build you can notify that it still exist in the current build.
+If you found an issue that is already reported in a previous build you can notify that it still exists in the current build.  
 'Still here in v0.4.7 - Preview 5' for example.
 You can also click on the Plus emoji "➕" to add a reaction to the issue
 
@@ -73,8 +78,13 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue
 ### 🐛 Bug reports (forums)
 Here you can report any bug. One post per bug, you need to respect a strict form.  
 Both major and minor bugs.  
-- Here is the form: [Game Reports Form](https://github.com/xavier150/MMVS/wiki/Game-Reports-Form)
+- Here is the form: [Game Report Form](Tester-Report-Form-(In---Game-Bug))
 - To find crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
+
+**If you report in :🐛 Bug reports (forums)**
+- You need follow the [Bug form](Tester-Report-Form-(In---Game-Bug)) for any new bug.
+- If the bug is already reported you can add details.
+- Or notify that the bug is still here in the current version
 
 In the bug report forum I will use specific tags to check the status of the bug:
 
@@ -125,7 +135,7 @@ If you found a bug that is already reported in a previous build you can notify t
 You can also click on the Plus emoji "➕" to add a reaction to the Bug
 
 - **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
-- **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Game-Reports-Form
+- **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Tester-Report-Form-(In---Game-Bug)
 - **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
@@ -193,6 +203,11 @@ If you like a suggestion and want to support it, you can click on the Thumbs Up 
 Here you can share stuff about your game testing,  
 have common discussions about it, search for bugs and ask for help about it. 
 You can also report small bugs and issues. (I read all the messages)  
+
+**If you report in :🎮 Game-testing (chat)**
+- If the bug if very easy to fix I will just fix it and notify you
+- If the bug is more complicated to fix or if I can't fix now I will ask you to report in :bug: Bug reports (forums)  
+    (So I don't miss it)
 
 I will also use specific emotes to check: 
 - What need to be fixed ⚠️, 

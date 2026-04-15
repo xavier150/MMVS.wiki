@@ -11,9 +11,10 @@
 
 ### Bugs and suggestions
 - [Report a bug](Bug-Reports)
-    - [Game Reports Form](Game-Reports-Form)
+    - [Report Form (In-Game Bug)](Report-Form-(In---Game-Bug))
     - [Finding and sending crash reports](Found-Crash-Report)
 - [Submit a suggestion](Suggestions)
+    - [Report Form (Suggestion)](Report-Form-(Suggestion))
 - [Tips to reports](Report-Tips)
 
 ### Volunteer and Job
@@ -24,6 +25,9 @@
 - [Check spelling](Check-spelling)
 - [Job](https://www.bleuraven.fr/job)
 - [Work In Team](Work-In-Team)
+    - [Tester Report Form (In-Game Bug)](Tester-Report-Form-(In---Game-Bug))
+    - [Tester Report Form (In-Game Issue)](Tester-Report-Form-(In---Game-Issue))
+    - [Tester Report Form (In-Game Suggestion)](Tester-Report-Form-(Suggestion))
 
 ### Tech Detail
 - [Host a game in multiplayer](Host)
