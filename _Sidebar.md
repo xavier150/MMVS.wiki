@@ -12,6 +12,7 @@
 ### Bugs and suggestions
 - [Report a bug](Bug-Reports)
     - [Report Form (In-Game Bug)](Report-Form-(In---Game-Bug))
+    - [Report Form (In-Game Issue)](Report-Form-(In---Game-Issue))
     - [Finding and sending crash reports](Found-Crash-Report)
 - [Submit a suggestion](Suggestions)
     - [Report Form (Suggestion)](Report-Form-(Suggestion))
