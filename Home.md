@@ -15,7 +15,6 @@
     - [Finding and sending crash reports](Found-Crash-Report)
 - [Submit a suggestion](Suggestions)
     - [Report Form (Suggestion)](Report-Form-(Suggestion))
-- [Common issues and fixes](Common-issues-and-fixes)
 - [Tips to reports](Report-Tips)
 
 ### Volunteer and Job
@@ -28,7 +27,7 @@
 - [Work In Team](Work-In-Team)
     - [Tester Report Form (In-Game Bug)](Tester-Report-Form-(In---Game-Bug))
     - [Tester Report Form (In-Game Issue)](Tester-Report-Form-(In---Game-Issue))
-    - [Tester Report Form (Suggestion)](Tester-Report-Form-(Suggestion))
+    - [Tester Report Form (In-Game Suggestion)](Tester-Report-Form-(Suggestion))
 
 ### Tech Detail
 - [Host a game in multiplayer](Host)

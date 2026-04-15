@@ -12,9 +12,6 @@ More details here: [Submit a suggestion](Suggestions)
 ```md
 # Description
 ...
-
-### Expected Benefit
-...
 ```
 
 # Details
@@ -34,16 +31,6 @@ Provide a detailed explanation of the suggestion.
 ```
 I think adding a toy train to the game would be fun.  
 Micro could ride the toy train and macro could mess with it.
-```
-
----
-
-### Expected Benefit
-Explain what benefits and advantages this suggestion would bring to the game.  
-**Example:**
-```
-Adding a toy train would provide a fun interaction between micro and macro players.  
-It would create new gameplay opportunities and add more objects to interact with in the world.
 ```
 
 ---
