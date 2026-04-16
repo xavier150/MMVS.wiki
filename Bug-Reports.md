@@ -24,7 +24,7 @@ If you can't because privacy or censorship issues, you can report on GitHub.
 Before reporting a bug, try the following first:
 - Check your system requirements here: [System Requirements](https://github.com/xavier150/MMVS/wiki/System-requirements)
 - Update your drivers
-- Check the common issues and solutions here: [Common Issues](Common-issues-and-fixes)
+- Check the common issues and solutions here: [Common Issues](Common-Issues-and-Fixes)
 
 # Reporting a bug (On Discord)
 - Please do only one bug report per post, you can do several posts of course.
@@ -76,12 +76,16 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue
 
 <!-- Discord Post Guidelines:
 Please read the Bug Reports Info page before post.
-- **Bug Reports Info** -> https://github.com/xavier150/MMVS/wiki/Bug-Reports
-- **Bug Reports Form** -> https://github.com/xavier150/MMVS/wiki/Report-Form-(In---Game-Bug)
-- **Issue Reports** -> https://github.com/xavier150/MMVS/wiki/Issue-Reports
-- **Issue Report Form** -> https://github.com/xavier150/MMVS/wiki/Issue-Report-Form-(In---Game-Issue)
-- **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
-- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+**Bugs**
+- Bug Reports Info -> https://github.com/xavier150/MMVS/wiki/Bug-Reports
+- Bug Reports Form -> https://github.com/xavier150/MMVS/wiki/Report-Form-(In---Game-Bug)
+**Issues**
+- Issue Reports -> https://github.com/xavier150/MMVS/wiki/Issue-Reports
+- Issue Report Form -> https://github.com/xavier150/MMVS/wiki/Issue-Report-Form-(In---Game-Issue)
+**Tips**
+- Common Issues -> https://github.com/xavier150/MMVS/wiki/Common-Issues-and-Fixes
+- Found Crash Report -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
+- Tips to reports -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
 
 # Reporting a bug (On GitHub)

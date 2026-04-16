@@ -61,8 +61,11 @@ If you like a suggestion and want to support it, you can click on the Thumbs Up 
 
 <!-- Discord Post Guidelines:
 Please read the Suggestions Info page before post.
-- **Suggestions Info** -> https://github.com/xavier150/MMVS/wiki/Suggestions
-- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+**Suggestions**
+- Suggestions Info -> https://github.com/xavier150/MMVS/wiki/Suggestions
+- Suggestion Report Form -> https://github.com/xavier150/MMVS/wiki/Report-Form-(Suggestion)
+**Tips**
+- Tips to reports -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
 
 # Submit a suggestion (On GitHub)
