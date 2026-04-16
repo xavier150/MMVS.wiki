@@ -46,3 +46,14 @@ After extracting the game, run the file `UEPrereqSetup_x64.exe` inside `MacroMic
 
 <img src="images/common_issues/unreal_engine_prerequisite_setup.png" alt="Unreal Engine Prerequisite Setup" width="80%"/>
 
+<!-- Discord Channel Topic for trouble-and-community-help:
+**Trouble and Community Help**
+If you have any trouble with the game, you can ask for help in this channel.
+You can also check the common issues and solutions here: https://github.com/xavier150/MMVS/wiki/Common-Issues-and-Fixes
+
+If a issue is become common it can be added to the common issues page. (Contact me if you want to add a common issue)
+
+**More tips**:
+- Host a game session: https://github.com/xavier150/MMVS/wiki/Host
+- Download and installation: https://github.com/xavier150/MMVS/wiki/Download-and-installation
+ -->
