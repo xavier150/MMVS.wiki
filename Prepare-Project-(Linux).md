@@ -59,7 +59,7 @@ git am /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/Other/WwisePatchs/M
 ## Get Steam Audio Plugin
 1. Download the Steam Audio plugin for Unreal Engine from https://valvesoftware.github.io/steam-audio
 2. Extract "SteamAudio" and "SteamAudioWwise" folders into `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Plugins/`
-3. Open `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Plugins/SteamAudio/SteamAudio.uplugin` and add SteamAudioWwise Dependenciesfor SteamAudio module.
+3. Open `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Plugins/SteamAudio/SteamAudio.uplugin` and add SteamAudioWwise dependencies for SteamAudio module.
 ```json
     {
       "Name": "SteamAudio",
