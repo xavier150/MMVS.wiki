@@ -78,6 +78,8 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue
 Please read the Bug Reports Info page before post.
 - **Bug Reports Info** -> https://github.com/xavier150/MMVS/wiki/Bug-Reports
 - **Bug Reports Form** -> https://github.com/xavier150/MMVS/wiki/Report-Form-(In---Game-Bug)
+- **Issue Reports** -> https://github.com/xavier150/MMVS/wiki/Issue-Reports
+- **Issue Report Form** -> https://github.com/xavier150/MMVS/wiki/Issue-Report-Form-(In---Game-Issue)
 - **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->

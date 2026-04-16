@@ -70,6 +70,7 @@ If you found an issue that is already reported in a previous build you can notif
 You can also click on the Plus emoji "➕" to add a reaction to the issue
 
 - **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Tester Issue Reports Form** -> https://github.com/xavier150/MMVS/wiki/Tester-Report-Form-(In---Game-Issue)
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
 
@@ -78,11 +79,11 @@ You can also click on the Plus emoji "➕" to add a reaction to the issue
 ### 🐛 Bug reports (forums)
 Here you can report any bug. One post per bug, you need to respect a strict form.  
 Both major and minor bugs.  
-- Here is the form: [Game Report Form](Tester-Report-Form-(In---Game-Bug))
+- Here is the form: [Tester Bug Reports Form](Tester-Report-Form-(In---Game-Bug))
 - To find crash reports: [Found Crash Report](https://github.com/xavier150/MMVS/wiki/Found-Crash-Report)
 
 **If you report in :🐛 Bug reports (forums)**
-- You need follow the [Bug form](Tester-Report-Form-(In---Game-Bug)) for any new bug.
+- You need follow the [Tester Bug Reports Form](Tester-Report-Form-(In---Game-Bug)) for any new bug.
 - If the bug is already reported you can add details.
 - Or notify that the bug is still here in the current version
 
@@ -135,7 +136,7 @@ If you found a bug that is already reported in a previous build you can notify t
 You can also click on the Plus emoji "➕" to add a reaction to the Bug
 
 - **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
-- **Game Reports Form** -> https://github.com/xavier150/MMVS/wiki/Tester-Report-Form-(In---Game-Bug)
+- **Tester Bug Reports Form** -> https://github.com/xavier150/MMVS/wiki/Tester-Report-Form-(In---Game-Bug)
 - **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
@@ -193,6 +194,7 @@ For accepted suggestions depending on the importance we will add specific tags t
 If you like a suggestion and want to support it, you can click on the Thumbs Up emoji "👍" to add a reaction to the suggestion.
 
 - **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Tester Suggestion Form** -> https://github.com/xavier150/MMVS/wiki/Tester-Suggestion-Form
 - **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
 -->
 
@@ -211,16 +213,70 @@ You can also report small bugs and issues. (I read all the messages)
 
 I will also use specific emotes to check: 
 - What need to be fixed ⚠️, 
-- What I have not yet check what fixed  ✅ 
+- what is fixed  ✅ 
 - And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+- And have I have not yet check don't have emotes.
 
 For minor bugs you can report in the game-testing chat if you think it is a bug that can be fixed easily, otherwise or if I ask you can report in Issue report (forums) or Bug reports (forums).  
 It because many minor bugs can't be fixed without doing big changes in the code.
+
+<!-- Discord Channel Topic:
+Here you can share stuff about your game testing,  
+have common discussions about it, search for bugs and ask for help about it. 
+You can also report small bugs and issues. (I read all the messages)  
+
+**If you report in :🎮 Game-testing (chat)**
+- If the bug or issue if very easy to fix I will just fix it and notify you
+- If the bug or issue is more complicated to fix or if I can't fix now I will ask you to report in :bug: Bug reports (forums)  
+    (So I don't miss it)
+
+I will also use specific emotes to check: 
+- What need to be fixed ⚠️, 
+- what is fixed  ✅ 
+- And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+- And have I have not yet check don't have emotes.
+
+For minor bugs you can report in the game-testing chat if you think it is a bug that can be fixed easily, otherwise or if I ask you can report in Issue report (forums) or Bug reports (forums).  
+It because many minor bugs can't be fixed without doing big changes in the code.
+
+- **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Found Crash Report** -> https://github.com/xavier150/MMVS/wiki/Found-Crash-Report
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+-->
 
 ---------------
 
 ### 🌐 Translations (chat)
 Here you can have common discussions about the game translation, issues related to the localization, help about translation sense, etc.
+
+**If you report in :🌐 Translations (chat)**
+- If the issue if very easy to fix I will just fix it and notify you
+- If the issue is more complicated to fix or if I can't fix now I will ask you to report in :bug: Bug reports (forums)  
+    (So I don't miss it)
+
+I will also use specific emotes to check: 
+- What need to be fixed ⚠️, 
+- what is fixed  ✅ 
+- And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+- And have I have not yet check don't have emotes.
+
+<!-- Discord Channel Topic:
+Here you can have common discussions about the game translation, issues related to the localization, help about translation sense, etc.
+
+**If you report in :🌐 Translations (chat)**
+- If the issue if very easy to fix I will just fix it and notify you
+- If the issue is more complicated to fix or if I can't fix now I will ask you to report in :bug: Bug reports (forums)  
+    (So I don't miss it)
+
+I will also use specific emotes to check: 
+- What need to be fixed ⚠️, 
+- what is fixed  ✅ 
+- And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+- And have I have not yet check don't have emotes.
+
+- **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+-->
 
 ---------------
 
@@ -228,6 +284,37 @@ Here you can have common discussions about the game translation, issues related 
 Here you can report small issues related to grammar or English and have small discussions.  
 For grammar issue with longer discussions, it's better to post in Issue report (forums).
 It is why I use the slowmode in this channel.
+
+**If you report in :✍🏻 English and grammar reports (chat)**
+- If the issue if very easy to fix I will just fix it and notify you
+- If the issue is more complicated to fix or if I can't fix now I will ask you to report in :bug: Bug reports (forums)  
+    (So I don't miss it)
+
+I will also use specific emotes to check: 
+- What need to be fixed ⚠️, 
+- what is fixed  ✅ 
+- And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+- And have I have not yet check don't have emotes.
+
+<!-- Discord Channel Topic:
+Here you can report small issues related to grammar or English and have small discussions.  
+For grammar issue with longer discussions, it's better to post in Issue report (forums).
+It is why I use the slowmode in this channel.
+
+**If you report in :✍🏻 English and grammar reports (chat)**
+- If the issue if very easy to fix I will just fix it and notify you
+- If the issue is more complicated to fix or if I can't fix now I will ask you to report in :bug: Bug reports (forums)  
+    (So I don't miss it)
+
+I will also use specific emotes to check: 
+- What need to be fixed ⚠️, 
+- what is fixed  ✅ 
+- And what moved to Issue report (forums) or Bug reports (forums) ⤴️
+- And have I have not yet check don't have emotes.
+
+- **Work In Team** -> https://github.com/xavier150/MMVS/wiki/Work-In-Team
+- **Tips to reports** -> https://github.com/xavier150/MMVS/wiki/Report-Tips
+-->
 
 ## Tips
 To help with the reports I have a page that contains tips to report better.
