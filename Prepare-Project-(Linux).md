@@ -53,8 +53,7 @@ cd /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/plugins/Wwise
 git init
 git remote add origin https://github.com/xavier150/Wwise-for-MMVS.git
 git fetch origin
-git checkout -B mmvs-wwise-2024 origin/mmvs-wwise-2024
-git reset --hard origin/mmvs-wwise-2024
+git checkout -f -b mmvs-wwise-2024 origin/mmvs-wwise-2024
 ```
 
 ## Get Steam Audio Plugin
