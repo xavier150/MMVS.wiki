@@ -25,7 +25,7 @@ The Wwise plugin is not included and ignored in the main SVN repo.
 And the installation on Engine contain issues to I install it on the project side.
 
 - Install Audiokinetic Launcher and run it. https://www.audiokinetic.com/en/download/
-- Wwise -> Install A new Version -> All -> 2024.1 -> 2024.1.8.8979 -> Install (I don't use the latest because I need use a compatible version with Unreal Engine 5.4)
+- Wwise -> Install A new Version -> All -> 2024.1 -> 2024.1.8.8898 -> Install (I don't use the latest because I need use a compatible version with Unreal Engine 5.4)
 - Include SDK(C++) files
 - Deployment Platforms: Check Linux, Windows
 
@@ -39,10 +39,10 @@ More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-star
 ## Integrate Wwise in Project
 - Open the Wwise Launcher.
 - Unreal Engine -> Open Other -> Navigate to MMVS UProject `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/MacroMicroVRService.uproject` -> Select it.
-- Unreal Engine -> Macro Micro VR Service -> Integrate Wwise in Project...
-    Integration Version: All -> 2024.1 -> 2024.1.8.8979.3839
-    Unreal Engine Version: 5.4
-    Wwise Project: Keep: `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/engine_WwiseProject/engine_WwiseProject.wproj`
+- Unreal Engine -> Macro Micro VR Service -> Integrate Wwise in Project...  
+    **Integration Version**: All -> 2024.1 -> 2024.1.8.8898.3839  
+    **Unreal Engine Version**: 5.4  
+    **Wwise Project**: Keep: `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/MMVS_WwiseProject/MMVS_WwiseProject.wproj`  
     Click Integrate.
 
 ## Patch Wwise for MMVS
@@ -51,9 +51,10 @@ We use a custom version of the Wwise Unreal Engine integration for MMVS, so you 
 ``` bash
 cd /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/plugins/Wwise
 git init
-git add .
-git commit -m "Vanilla"
-git am /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/Other/WwisePatchs/MMVS_CustomWwiseIntegration.patch
+git remote add origin https://github.com/xavier150/Wwise-for-MMVS.git
+git fetch origin
+git checkout -B mmvs-wwise-2024 origin/mmvs-wwise-2024
+git reset --hard origin/mmvs-wwise-2024
 ```
 
 ## Get Steam Audio Plugin
