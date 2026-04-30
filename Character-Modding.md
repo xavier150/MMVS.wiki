@@ -64,8 +64,9 @@ Check the vote update [Modding Character Tool Update](https://github.com/xavier1
 Some tips to keep in mind (Any softwares)
 
 ### Root bone
-Using a root bone help with the retargeting and animation.
-In Blender you can create a simple bone and name it "root". at the origin of the armature. (Not the pelvis or hips bone)
+Using a root bone is needed for the retargeting and animation.
+In Blender you can create a simple bone and name it "root". at the origin of the armature. 
+Not the pelvis or hips bone should be a parent of the root bone. 
 
 ### Character Size
 Please use a common human size for the character.
@@ -186,10 +187,11 @@ Note: This step may complicated I will try to automate in future.
 - Go in MMVS_ModsRoot/Characters/[CharacterName]_Character/Animations
 - Create a new "IKRig" asset and name it "[CharacterName]_IKRig"
 - Open it and setup "Full body IK" Solver.
+	- On the New "Full body IK" solver, set the following settings:  
+		**Root Behavior**: "Free"  
+		**Pull Chain Alpha**: 0.0  
 	- Right click on the Hips or Pelvis bone -> "Set Retarget Root".
 	- Right click again on the Hips or Pelvis bone -> "Set Root Bone on selected solver". 
-		Root Behavior: "Free"
-		Pull Chain Alpha: 0.0
 	- Add IK Goals for hands and feet and name it: "LeftHandIK", "RightHandIK", "LeftFootIK", "RightFootIK"
 	- Set following settings for each goal:
 		- LeftHandIK -> Chain Depth: 2 (Forearm, Upperarm)
@@ -204,7 +206,7 @@ Note: This step may complicated I will try to automate in future.
 	- Add settings for each bone with right click -> "Add settings to selected bone":
 	- Pelvis bone: -> Rotation Stiffness: 0.95
 	- Shoulder or Clavicle -> Rotation Stiffness: 0.95
-	- Forearm -> Set limit on "Free" for the axis that should rotate and set "Locked" for the others.
+	- Forearm or Lowerarm -> Set limit on "Free" for the axis that should rotate and set "Locked" for the others.
 		(Most of the time X is the free one)
 	- Foot -> Rotation Stiffness: 0.85
 	- Calf (If plantigrade) -> Set limit on "Limited" for the axis that should rotate and set "Locked" for the others.
@@ -225,7 +227,7 @@ Note: This step may complicated I will try to automate in future.
 	- When all is done Click "Auto Create Retarget Chains"
 	Add the missing chains if some are not created.
 	- Set the following chains settings:
-		- Root (If exist)
+		- Root
 		- Spine
 		- Neck
 		- Head
@@ -280,6 +282,7 @@ For the both assets do the following:
 	- In Click LeftLeg chain
 		- Set Blend to Source: 1.0
 		- Set Static Offset to fit with the character leg position.
+	- Do the same for RightLeg.
 
 
 ## Character Actor Blueprint
@@ -319,7 +322,10 @@ Open "Mod_[CharacterName]" in Character Mod Configs add two new entries and set:
 	- Character Fullbody Cosmetic Actor FPV: "B_[CharacterName]_FPV"
 	- Cosmetic Set Method: "Retarget Cosmetic Set"
 	- IK Retargeting Asset: "RTG_CobbleTo[CharacterName]"
-	- Addditional Modifications Tags: Add "Modding.Character.DisableDigestiveThreads", "Modding.Character.DisableFootThreads" and "Modding.Character.DisableSweatDrop".
+	- Addditional Modifications Tags: 
+		- Add "Modding.Character.DisableDigestiveThreads", 
+		- "Modding.Character.DisableFootThreads" 
+		- and "Modding.Character.DisableSweatDrop".
 - Close and save
 - Do the same for "CMC_[CharacterName]ForTalas" but use "Character.Talas" and "RTG_TalasTo[CharacterName]"
 
