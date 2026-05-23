@@ -94,4 +94,5 @@ Open console from the `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles` fo
 
 
 # More Infos
-https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/
+- Build Unreal Engine from source for VS code (Windows / Linux):  
+https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/  
