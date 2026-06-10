@@ -1,4 +1,4 @@
-﻿# Talas Shoes Nano Level
+# Talas Shoes Nano Level
 
 ![Talas Shoes Nano Level](images/milestones/talas_shoes_nano_level/talas_shoes_nano_level.png)
 

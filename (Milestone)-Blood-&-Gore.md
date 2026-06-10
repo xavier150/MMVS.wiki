@@ -1,4 +1,4 @@
-﻿# Blood & Gore
+# Blood & Gore
 
 ![Blood & Gore](images/milestones/blood_gore/BloodAndGore.jpg)
 

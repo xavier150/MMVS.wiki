@@ -1,4 +1,4 @@
-﻿# Game Master Improvements
+# Game Master Improvements
 
 ![Game Master Improvements](images/milestones/game_master_improvements/game_master_improvements.png)
 

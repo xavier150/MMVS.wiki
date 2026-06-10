@@ -1,4 +1,4 @@
-﻿# Talas House Kitchen
+# Talas House Kitchen
 
 ![Talas House Kitchen](images/milestones/talas_house_kitchen/talas_house_kitchen.jpg)
 

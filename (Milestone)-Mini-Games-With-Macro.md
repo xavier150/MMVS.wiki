@@ -1,4 +1,4 @@
-﻿# Mini Games With Macro
+# Mini Games With Macro
 
 ![Mini Games With Macro](images/milestones/mini_games_with_macro/mini_games_with_macro.png)
 

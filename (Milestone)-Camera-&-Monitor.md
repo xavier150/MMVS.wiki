@@ -1,4 +1,4 @@
-﻿# Camera & Monitor
+# Camera & Monitor
 
 ![Camera & Monitor](images/milestones/camera_monitor/camera_and_monitor.jpg)
 

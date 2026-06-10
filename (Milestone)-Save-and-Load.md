@@ -1,4 +1,4 @@
-﻿# Save and Load
+# Save and Load
 
 ![Save and Load](images/milestones/save_and_load/jump_in_blender.png)
 

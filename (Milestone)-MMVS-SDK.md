@@ -1,4 +1,4 @@
-﻿# MMVS SDK
+# MMVS SDK
 
 ![MMVS SDK](images/milestones/mmvs_sdk/mmvs_sdk.jpg)
 

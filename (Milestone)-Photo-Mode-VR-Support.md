@@ -1,4 +1,4 @@
-﻿# Photo Mode VR Support
+# Photo Mode VR Support
 
 ![Photo Mode VR Support](images/milestones/photo_mode_vr_support/photo_mode_vr_support.jpg)
 

@@ -1,4 +1,4 @@
-﻿# Physical Interactions & Animations
+# Physical Interactions & Animations
 
 ![Physical Interactions & Animations](images/milestones/physical_interactions_animations/physical_interactions_animations.jpg)
 

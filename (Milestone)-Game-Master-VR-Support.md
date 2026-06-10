@@ -1,4 +1,4 @@
-﻿# Game Master VR support 
+# Game Master VR support 
 
 ![Game Master VR Support](images/milestones/game_master_vr_support/game_master.jpg)
 

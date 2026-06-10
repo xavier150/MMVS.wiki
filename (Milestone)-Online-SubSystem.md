@@ -1,4 +1,4 @@
-﻿# Online SubSystem
+# Online SubSystem
 
 ![Online SubSystem](images/milestones/online_subsystem/online_subsystem.jpg)
 

@@ -1,4 +1,4 @@
-﻿# Walk Animation & Motion Matching
+# Walk Animation & Motion Matching
 
 ![Walk Animation & Motion Matching](images/milestones/walk_animation_motion_matching/walk_animation_motion_matching.jpg)
 
