@@ -1,4 +1,4 @@
-﻿# Road Map, Updates, Goals
+# Road Map, Updates, Goals
 
 (Right-click → "Open in a new tab" to zoom in)
 ![Last Road Map](images/road_map/last_road_map.png)
@@ -12,8 +12,7 @@ You'll be able to vote on the different support platforms to determine which upd
 You can vote here: [Link](xxx)
 -->
 
-**VOTING IS OPEN! 🗳️**  
-You can see details and vote here -> [Link](https://www.bleuraven.fr/posts/12793964)
+**VOTES ARE CLOSED FOR THE MOMENT 🔒**  
 
 Once voting is open, you'll only be able to vote for the blue tiles.  
 As you can see, some updates are not yet available for voting as they require specific conditions to be met.  
@@ -55,3 +54,8 @@ The roadmap is not final and may change over time.
 31. [Talas Shoes Nano Level]((Milestone)-Talas-Shoes-Nano-Level)
 
 <!-- TODO: Add a list with the previous votes and their results -->
+## Previous Polls:
+- Talas Shoe Poll ???
+- v0.4.x Poll ??? -> Winner: New Talas Animations
+- v0.4.x Poll ??? -> Winner: Vore Update 
+- v0.4.9 poll [Link](https://www.bleuraven.fr/posts/12793964) -> Winner: AI Improvements
