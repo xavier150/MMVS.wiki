@@ -117,8 +117,12 @@ Discussion about Fab on Linux: https://forums.unrealengine.com/t/downloading-3rd
 - then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
 
 ### Open Editor
-```
+``` bash
 ./Engine/Binaries/Linux/UnrealEditor
+```
+If Unreal crash in Wayland session, you can try with:
+``` bash
+SDL_VIDEODRIVER=x11 ./Engine/Binaries/Linux/UnrealEditor
 ```
 
 # More Infos
