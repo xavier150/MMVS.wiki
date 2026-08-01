@@ -99,6 +99,31 @@ The following plugin need to be installed in the engine, not in the project.
 **CesiumForUnreal**
 - Install it from GitHub in Unreal Engine 5.4 [GitHub link](https://github.com/CesiumGS/cesium-unreal/releases) Install the version v2.21.0 for Unreal Engine 5.4
 - then extract and copy the folder "CesiumForUnreal" to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
+Now we will do an hot source edit to fix crash error report on dedicated server:
+- Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\ScreenCreditsWidget.cpp` and replace:
+```cpp
+UScreenCreditsWidget::UScreenCreditsWidget(
+    const FObjectInitializer& ObjectInitializer)
+    : UUserWidget(ObjectInitializer) {
+  static ConstructorHelpers::FObjectFinder<UFont> RobotoFontObj(
+      *UWidget::GetDefaultFontName());
+  _font = FSlateFontInfo(RobotoFontObj.Object, 8);
+}
+```
+with
+```cpp
+UScreenCreditsWidget::UScreenCreditsWidget(
+    const FObjectInitializer& ObjectInitializer)
+    : UUserWidget(ObjectInitializer) {
+#if UE_SERVER
+  _font = FCoreStyle::GetDefaultFontStyle("Regular", 8); // Use default Slate font
+#else
+  static ConstructorHelpers::FObjectFinder<UFont> RobotoFontObj(
+      *UWidget::GetDefaultFontName());
+  _font = FSlateFontInfo(RobotoFontObj.Object, 8);
+#endif
+}
+```
 
 **Assets Cleaner - Project Cleaning Tool**
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)

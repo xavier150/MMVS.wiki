@@ -111,6 +111,31 @@ Discussion about Fab on Linux: https://forums.unrealengine.com/t/downloading-3rd
 **Assets Cleaner - Project Cleaning Tool**
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
 - Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
+Now we will do an hot source edit to fix crash error report on dedicated server:
+- Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/CesiumForUnreal/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
+```cpp
+UScreenCreditsWidget::UScreenCreditsWidget(
+    const FObjectInitializer& ObjectInitializer)
+    : UUserWidget(ObjectInitializer) {
+  static ConstructorHelpers::FObjectFinder<UFont> RobotoFontObj(
+      *UWidget::GetDefaultFontName());
+  _font = FSlateFontInfo(RobotoFontObj.Object, 8);
+}
+```
+with
+```cpp
+UScreenCreditsWidget::UScreenCreditsWidget(
+    const FObjectInitializer& ObjectInitializer)
+    : UUserWidget(ObjectInitializer) {
+#if UE_SERVER
+  _font = FCoreStyle::GetDefaultFontStyle("Regular", 8); // Use default Slate font
+#else
+  static ConstructorHelpers::FObjectFinder<UFont> RobotoFontObj(
+      *UWidget::GetDefaultFontName());
+  _font = FSlateFontInfo(RobotoFontObj.Object, 8);
+#endif
+}
+```
 
 **CesiumForUnreal**
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/76c295fe-0dc6-4fd6-8319-e9833be427cd)
