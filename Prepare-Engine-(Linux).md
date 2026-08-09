@@ -113,7 +113,7 @@ Discussion about Fab on Linux: https://forums.unrealengine.com/t/downloading-3rd
 - then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
 
 Now we will do an hot source edits to fix crash error report on dedicated server and manage custom bounds:
-- Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/CesiumForUnreal/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
+1. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/CesiumForUnreal/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
     const FObjectInitializer& ObjectInitializer)
@@ -135,6 +135,47 @@ UScreenCreditsWidget::UScreenCreditsWidget(
       *UWidget::GetDefaultFontName());
   _font = FSlateFontInfo(RobotoFontObj.Object, 8);
 #endif
+}
+```
+2. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.h` and add in the class UCesiumGltfPrimitiveComponent
+```h
+public:
+	// Bound Custom Offset
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Tag|CesiumOverride")
+	FVector BoundCustomOffset = FVector(0.0f, 0.0f, 0.0f);
+
+	// Bound Custom Extend
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Tag|CesiumOverride")
+	FVector BoundCustomExtend = FVector(0.0f, 0.0f, 0.0f);
+
+	// Set custom bound
+	UFUNCTION(BlueprintCallable, Category = "Tag|CesiumOverride")
+	void SetCesiumBoundOverride(FVector CustomOffset, FVector CustomExtend) {
+		BoundCustomOffset = CustomOffset;
+		BoundCustomExtend = CustomExtend;
+	}
+```
+3. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.cpp` and replace:
+```cpp
+FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
+	const FTransform& LocalToWorld) const {
+  if (auto bounds = calcBounds(*this, LocalToWorld)) {
+	return *bounds;
+  }
+  return Super::CalcBounds(LocalToWorld);
+}
+```
+with
+```cpp
+FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
+	const FTransform& LocalToWorld) const {
+  if (auto bounds = calcBounds(*this, LocalToWorld)) {
+	FBoxSphereBounds expandedBounds = *bounds;
+	expandedBounds.Origin += BoundCustomOffset; // Move center with offset (Override)
+	expandedBounds.BoxExtent += BoundCustomExtend; // Extend box with custom extend (Override)
+	return expandedBounds;
+  }
+  return Super::CalcBounds(LocalToWorld);
 }
 ```
 
