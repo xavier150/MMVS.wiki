@@ -101,18 +101,19 @@ MMVS use CPU Lightmass.
 ./Engine/Build/BatchFiles/Linux/Build.sh UnrealLightmass Linux Development -verbose
 ```
 
-### External Engine Plugins
+## External Engine Plugins
 MMVS use some external plugins.
 The following plugin need to be installed in the engine, not in the project.
 
 Please note: Fab store is not available on Linux... So you need download it on Windows first then copy the files in Linux.
 Discussion about Fab on Linux: https://forums.unrealengine.com/t/downloading-3rd-party-plugins-from-fab-in-linux/2086192
 
-**CesiumForUnreal**
+### CesiumForUnreal
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/76c295fe-0dc6-4fd6-8319-e9833be427cd)
 - then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
 
-Now we will do an hot source edits to fix crash error report on dedicated server and manage custom bounds:
+Now we will do an hot source edits.
+**Fix crash error report on dedicated server**
 1. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/CesiumForUnreal/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
@@ -137,6 +138,8 @@ UScreenCreditsWidget::UScreenCreditsWidget(
 #endif
 }
 ```
+
+**Add custom bounds for CesiumGltfPrimitiveComponent**
 2. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.h` and add in the class UCesiumGltfPrimitiveComponent
 ```h
 public:
@@ -179,7 +182,14 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 }
 ```
 
-**Assets Cleaner - Project Cleaning Tool**
+**Fix dynamic material that loose reference when using LifecycleEventReceiver**
+4. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfComponent.cpp` and comment the lines
+```cpp
+//pBaseMaterial = pMaterialForGltfPrimitive->Parent.Get(); // LINE 3205
+//pUserDesignatedMaterialAsDynamic = nullptr; // LINE 3207
+```
+
+### Assets Cleaner - Project Cleaning Tool
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
 - Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
 

@@ -89,18 +89,19 @@ MMVS use CPU Lightmass.
 ./Engine/Build/BatchFiles/Build.bat UnrealLightmass Win64 Development -verbose
 ```
 
-### External Engine Plugins
+## External Engine Plugins
 MMVS use some external plugins.
 The following plugin need to be installed in the engine, not in the project.
 
 **Visual Studio Integration Tool Status**
 (v2.5 for Unreal Engine 5.4) <- Can be installed from Visual Studio in the "Unreal Engine Integration Configuration" page.
 
-**CesiumForUnreal**
+### CesiumForUnreal
 - Install it from GitHub in Unreal Engine 5.4 [GitHub link](https://github.com/CesiumGS/cesium-unreal/releases) Install the version v2.21.0 for Unreal Engine 5.4
 - then extract and copy the folder "CesiumForUnreal" to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
 
-Now we will do an hot source edits to fix crash error report on dedicated server and manage custom bounds:
+Now we will do an hot source edits.
+**Fix crash error report on dedicated server**
 1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\ScreenCreditsWidget.cpp` and replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
@@ -125,6 +126,8 @@ UScreenCreditsWidget::UScreenCreditsWidget(
 #endif
 }
 ```
+
+**Add custom bounds for CesiumGltfPrimitiveComponent**
 2. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfPrimitiveComponent.h` and add in the class UCesiumGltfPrimitiveComponent
 ```h
 public:
@@ -167,7 +170,14 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 }
 ```
 
-**Assets Cleaner - Project Cleaning Tool**
+**Fix dynamic material that loose reference when using LifecycleEventReceiver**
+4. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfComponent.cpp` and comment the lines
+```cpp
+//pBaseMaterial = pMaterialForGltfPrimitive->Parent.Get(); // LINE 3205
+//pUserDesignatedMaterialAsDynamic = nullptr; // LINE 3207
+```
+
+### Assets Cleaner - Project Cleaning Tool### 
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
 - then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace`
 
