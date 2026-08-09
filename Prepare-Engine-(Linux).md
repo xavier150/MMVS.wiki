@@ -108,10 +108,11 @@ The following plugin need to be installed in the engine, not in the project.
 Please note: Fab store is not available on Linux... So you need download it on Windows first then copy the files in Linux.
 Discussion about Fab on Linux: https://forums.unrealengine.com/t/downloading-3rd-party-plugins-from-fab-in-linux/2086192
 
-**Assets Cleaner - Project Cleaning Tool**
-- Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
-- Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
-Now we will do an hot source edit to fix crash error report on dedicated server:
+**CesiumForUnreal**
+- Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/76c295fe-0dc6-4fd6-8319-e9833be427cd)
+- then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
+
+Now we will do an hot source edits to fix crash error report on dedicated server and manage custom bounds:
 - Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/CesiumForUnreal/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
@@ -137,9 +138,9 @@ UScreenCreditsWidget::UScreenCreditsWidget(
 }
 ```
 
-**CesiumForUnreal**
-- Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/76c295fe-0dc6-4fd6-8319-e9833be427cd)
-- then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
+**Assets Cleaner - Project Cleaning Tool**
+- Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
+- Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
 
 ### Open Editor
 ``` bash

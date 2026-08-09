@@ -99,7 +99,8 @@ The following plugin need to be installed in the engine, not in the project.
 **CesiumForUnreal**
 - Install it from GitHub in Unreal Engine 5.4 [GitHub link](https://github.com/CesiumGS/cesium-unreal/releases) Install the version v2.21.0 for Unreal Engine 5.4
 - then extract and copy the folder "CesiumForUnreal" to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
-Now we will do an hot source edit to fix crash error report on dedicated server:
+
+Now we will do an hot source edits to fix crash error report on dedicated server and manage custom bounds:
 - Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\ScreenCreditsWidget.cpp` and replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
