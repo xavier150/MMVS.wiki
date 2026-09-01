@@ -8,7 +8,7 @@ If you are a supporter, keep in mind:
 If needed, please update your name on the support site:  
 - Change your Display name on [Patreon](https://www.patreon.com/settings/basics)
 - Change your Name on [Subscribestar](https://subscribestar.adult/profile/settings)
-- Change your Username on [Boosty](https://boosty.to/app/settings/edit)
+- Change your Name on [Boosty](https://boosty.to/app/settings/edit)
 - Change your Pseudonyme on [Tipeee](https://www.tipeee.com/account)
 
 And more info:
