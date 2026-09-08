@@ -1,8 +1,10 @@
-## Known Issues in v0.4.6
+## Known Issues
 
-### Artefacts Around VR Eyes
+### General Rendering Issues
+- Broken Mirror reflections: https://discord.com/channels/575033486927331369/1351716322865844255
 
-<img src="images/known_issues/known_issues.png" alt="Known Issues" width="500px">
-
-
-[More details](https://forums.unrealengine.com/t/artefacts-around-eyes-when-using-post-process-material/2028911)
+### VR Rendering Issues
+- Eye border: https://discord.com/channels/575033486927331369/1430971988444446720
+- Dynamic Light Render: https://discord.com/channels/575033486927331369/1292156632297504830
+- Black Light Render: https://discord.com/channels/575033486927331369/1430976845238767687
+- Twitching Elements: https://discord.com/channels/575033486927331369/1430988227845820558
