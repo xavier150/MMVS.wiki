@@ -3,7 +3,7 @@ Open the chat menu and type the cheat commands below to activate the cheat codes
 I highly encourage you to explore the game and enjoy it before using cheat codes!
 Some cheat codes are hidden for the moment. I will reveal them later and you can find some in the game.
 
-Please note that these are the current cheat codes for version **0.4.6**.
+Please note that these are the current cheat codes for version **0.4.7**.
 If you want see the cheat codes in previous versions, you can check the older revisions at the up of this page.
 
 ### Game State
@@ -18,7 +18,7 @@ If you want see the cheat codes in previous versions, you can check the older re
 |------------|------------|------------|
 | Spawn Cobble: Spawn a new Cobble character. | `/cheat_loup` | None |
 | Spawn Talas: Spawn a new Talas character. | `/cheat_oiseau` | None |
-| Remove NPCs: Remove all non-player characters. | `/cheat_tesou` | None |
+| Remove NPCs: Remove all spawned non-player characters. | `/cheat_tesou` | None |
 
 ### Photo Mode
 
@@ -60,8 +60,8 @@ If you want see the cheat codes in previous versions, you can check the older re
 
 | Effect | Code | Arguments |
 |------------|------------|------------|
-| Grow: Grow the player's scale. | `/cheat_ciel` | None |
-| Shrink: Shrink the player's scale. | `/cheat_sol` | None |
+| Grow: Grow the player's scale. (x1.5) | `/cheat_ciel` | None |
+| Shrink: Shrink the player's scale. (/1.5) | `/cheat_sol` | None |
 | Set Player Scale: Set the player's scale (relative to the environment's scale). | `/cheat_scale` | New Scale (default: 1) |
 | Set Player Height: Set the player's height in centimeters or feet, depending on the unit system (relative to the environment's scale). | `/cheat_height` | New Height (default: 175) |
 | Reset Scale: Reset the player's scale. | `/cheat_pomme` | None |
@@ -129,6 +129,14 @@ If you want see the cheat codes in previous versions, you can check the older re
 | Game Master Reach Zones Visibility: Set whether the game master can see the reach zones or not. | `/cheat_gmsrz` | None |
 | Reset All Reach Zones: Reset all reach zones. | `/cheat_reswrz` | None |
 | Remove All Reach Zones: Remove all reach zones. | `/cheat_pasrz` | None |
+
+### My Cheat Code Lib
+
+| Effect | Code | Arguments |
+|------------|------------|------------|
+| Height Rescale Pad: Spawn a new rescale pad using height target. | `/cheat_scalepad` | New Scale (default: 1) |
+| Scale Rescale Pad: Spawn a new rescale pad using scale target. | `/cheat_heightpad` | New Height (default: 175) |
+| Remove All Rescal Pads: Remove all rescale pads in the world. | `/cheat_paspad` | None |
 
 ***
 
