@@ -6,7 +6,7 @@
 
 ## Special Devices
 - Steam Deck: [Getting-Started (Steam Deck)](Getting-Started-(Steam-Deck))  
-- Steam Machine: Soon.
+- Steam Machine: [Getting-Started (Steam Machine)](Getting-Started-(Steam-Machine))
 
 ## PC VR
 <!-- Getting Started (Headset System Connection) -->
