@@ -8,3 +8,5 @@
 - Then still in settings Setup OpenXR Runtime. to use Meta Quest Link as active OpenXR runtime.
 
 <img width="912" height="784" alt="Meta Quest Setup" src="images/download_install_meta_quest/meta_quest_setup.png" />
+
+Return to [Getting Started](Getting-Started)

@@ -6,7 +6,7 @@ Steam button -> Power -> Switch to Desktop
 
 - Download the game from Patreon post or previous versions on the [Game Site](https://www.bleuraven.fr/mmvs/)  
 Be careful to download the Linux game build and not the dedicated server.
-<img src="images/download_install_steam_deck/download_game_build.png" alt="Download Game Build" width="80%" height="80%">
+<img src="images/getting_started/downloads/download_linux_build.png" alt="Download Game Build" width="80%" height="80%">
 
 - Extract the content of the Zip file.  
 Extracted content is the game folder. You can extract it to your Desktop or Downloads folder
@@ -25,3 +25,5 @@ Extracted content is the game folder. You can extract it to your Desktop or Down
 - You can now find Macro Micro VR Service game in your Steam Deck Library.  
 Steam button -> Library -> Non-Steam -> MacroMicroVRService.sh (or Tag.sh)
 <img src="images/download_install_steam_deck/steam_deck_library.jpg" alt="Steam Deck Library" width="80%" height="80%">
+
+Return to [Getting Started](Getting-Started)

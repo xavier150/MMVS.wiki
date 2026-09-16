@@ -1,7 +1,7 @@
 # Linux
-- Download the game from Patreon post or previous versions on the [Game Site](https://www.bleuraven.fr/mmvs/)  
-Be careful to download the Linux game build and not the dedicated server.
-<img src="images/download_install_linux/download_game_build_linux.png" alt="Download Game Build Linux" width="80%" height="80%">
+- Download the [Game Site](https://www.bleuraven.fr/mmvs/download)  
+Be careful to download the Linux game build and not Windows or the dedicated server.
+<img src="images/getting_started/downloads/download_linux_build.png" alt="Download Game Build Linux" width="80%" height="80%">
 - Extract the content of the Zip file.  
 Extracted content is the game folder. You can extract it to your Desktop or Downloads folder
 
@@ -13,3 +13,6 @@ Extracted content is the game folder. You can extract it to your Desktop or Down
 - Then type `chmod +x MacroMicroVRService.sh` (or Tag.sh) to make the game file executable.
 
 - Then type `sh ./MacroMicroVRService.sh` (or Tag.sh) to execute the file and run the game!
+
+
+Return to [Getting Started](Getting-Started)
