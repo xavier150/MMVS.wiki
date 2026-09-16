@@ -29,6 +29,7 @@ Still in desktop mode, you can add `MacroMicroVRService.sh` as a "Non-Steam Game
 - Browse to the location of `MacroMicroVRService.sh` and add it.
 
 You can now launch the game directly from your Steam Library in the Non-Steam section.
+
 <img src="images/getting_started/steam_os/mmvs_in_steam_library.jpg" alt="MMVS in Steam Library" width="40%">
 
 Return to [Getting Started](Getting-Started)

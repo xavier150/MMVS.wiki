@@ -38,6 +38,7 @@ You can add `MacroMicroVRService.exe` as a "Non-Steam Game" in the Steam app.
 - Browse to the location of `MacroMicroVRService.exe` and add it.
 
 You can now launch the game directly from your Steam Library in the Non-Steam section.
+
 <img src="images/getting_started/steam_os/mmvs_in_steam_library.jpg" alt="MMVS in Steam Library" width="40%">
 
 Return to [Getting Started](Getting-Started)
