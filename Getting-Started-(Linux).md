@@ -11,7 +11,7 @@ The extracted content is the game folder. You can extract it to your Desktop or 
 
 <img src="images/getting_started/install/set_as_executable_linux.jpg" alt="Set As Executable" width="80%">
 
-- Or in the terminal in the extracted game folder type `chmod +x MacroMicroVRService.sh` to make the game file executable.
+- Alternatively, open a terminal in the extracted game folder and type `chmod +x MacroMicroVRService.sh`.
 
 ## Launch the game
 Double-click `MacroMicroVRService.sh` or type `./MacroMicroVRService.sh` in the terminal to launch the game.

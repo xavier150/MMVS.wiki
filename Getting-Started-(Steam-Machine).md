@@ -4,7 +4,7 @@ Side menu (Steam button) -> Power -> Switch to Desktop.
 <img src="images/getting_started/steam_os/switch_to_desktop_mode.png" alt="Switch To Desktop Mode" width="50%">
 
 ## Install the game
-- Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/).  
+- Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
 Be careful to download the Linux game build, not the Windows build, the Linux ARM64 build, or the dedicated server.
 
 <img src="images/getting_started/downloads/download_linux_build.png" alt="Download Game Build Linux" width="80%">
@@ -22,9 +22,9 @@ The extracted content is the game folder. You can extract it to your Desktop or 
 Double-click `MacroMicroVRService.sh` or type `./MacroMicroVRService.sh` in the terminal to launch the game.
 
 ## Optional: Add the game to Steam
-Still in desktop mode, you can  add `MacroMicroVRService.sh` as a "Non-Steam Game" in the Steam app.
-- Open Steam Library.
-- Click on "Add a Game" at the bottom left corner.
+Still in desktop mode, you can add `MacroMicroVRService.sh` as a "Non-Steam Game" in the Steam app.
+- Open your Steam Library.
+- Click "Add a Game" in the bottom-left corner.
 - Select "Add a Non-Steam Game..."
 - Browse to the location of `MacroMicroVRService.sh` and add it.
 

@@ -1,8 +1,9 @@
 > **Compatibility:** Steam Link officially supports Meta Quest 2, Meta Quest 3, and Meta Quest Pro. Meta Quest 1 is not supported.
+> Meta Quest headsets require Meta Horizon OS v74 or later.
 
 ## Install the game
-- Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/).  
-Be careful to download the Win64 game build, not the dedicated server.
+- Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
+Be careful to download the Win64 game build, not a Linux build or the dedicated server.
 
 <img src="images/getting_started/downloads/download_win64_build.png" alt="Download Game Build Windows" width="80%" height="80%">
 
@@ -30,9 +31,9 @@ See the [official Steam Link VR requirements and setup guide](https://help.steam
 - Find `MacroMicroVRService.exe` in the extracted game folder and run it.
 
 ## Optional: Add the game to Steam
-Still in desktop mode, you can  add `MacroMicroVRService.exe` as a "Non-Steam Game" in the Steam VR app.
-- Open Steam Library.
-- Click on "Add a Game" at the bottom left corner.
+You can add `MacroMicroVRService.exe` as a "Non-Steam Game" in the Steam app.
+- Open your Steam Library.
+- Click "Add a Game" in the bottom-left corner.
 - Select "Add a Non-Steam Game..."
 - Browse to the location of `MacroMicroVRService.exe` and add it.
 
