@@ -7,10 +7,10 @@ Be careful to download the Win64 game build, not the dedicated server.
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to a folder of your choice, such as your Desktop.
 
-## Install Meta Quest Link
-- Download and install the [Meta Quest Link app](https://www.meta.com/fr/quest/setup/) on your Windows PC.
-- In the Meta Quest Link app settings, open "General" and enable "Unknown Sources."
-- In the app settings, set Meta Quest Link as the active OpenXR runtime.
+## Install Meta Horizon Link
+- Download and install the [Meta Horizon Link app](https://www.meta.com/fr/quest/setup/) on your Windows PC.
+- In the Meta Horizon Link app settings, open "General" and enable "Unknown Sources."
+- In the app settings, set Meta Horizon Link as the active OpenXR runtime.
 
 <img width="50%" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.png">
 
@@ -21,13 +21,13 @@ The extracted content is the game folder. You can extract it to a folder of your
 - Connect your headset to the PC with Air Link.
 - Find `MacroMicroVRService.exe` in the extracted game folder and run it.
 
-## Optional: Add the game to Meta Quest Link
-You can add the game to your Meta Quest Link library to launch it directly from VR after connecting to your PC.
-- Open "Library" in the Meta Quest Link app on your PC.
+## Optional: Add the game to Meta Horizon Link
+You can add the game to your Meta Horizon Link library to launch it directly from VR after connecting to your PC.
+- Open "Library" in the Meta Horizon Link app on your PC.
 - Select the `+` button to add a desktop app.
 - If the game is not detected automatically, browse to `MacroMicroVRService.exe` and add it.
 
-After connecting with Air Link, open your Meta Quest Link library in VR and launch Macro Micro VR Service.
+After connecting with Air Link, open your Meta Horizon Link library in VR and launch Macro Micro VR Service.
 
 ## Additional Notes
 - I highly recommend connecting your PC to your router with an Ethernet cable for a more stable and faster connection.
