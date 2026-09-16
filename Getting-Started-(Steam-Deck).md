@@ -15,11 +15,16 @@ The extracted content is the game folder. You can extract it to your Desktop or 
 - Find `MacroMicroVRService.sh` in the game folder and enable "Is executable" in its properties.  
 ![Set As Executable](images/getting_started/steam_deck/set_as_executable.gif)
 
-## Add the game to Steam
+## Launch the game
+> Steam is not required to launch the game.
+
+Double-click `MacroMicroVRService.sh` or type `./MacroMicroVRService.sh` in the terminal to launch the game.
+
+## Optional: Add the game to Steam
 - Still in desktop mode, add MMVS as a "Non-Steam Game" in the Steam app.  
 ![Add To Steam](images/getting_started/steam_deck/add_to_steam.gif)
 
-## Launch the game
+## Optional: Launch the game from Steam
 - Return to game mode using the "Return to Gaming Mode" icon, or restart your Steam Deck.  
 ![Return To Gaming Mode](images/getting_started/steam_deck/return_to_gaming_mode.jpg)
 

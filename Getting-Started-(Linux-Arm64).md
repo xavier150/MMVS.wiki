@@ -14,7 +14,7 @@ The extracted content is the game folder. You can extract it to your Desktop or 
 - Type `chmod +x MacroMicroVRService-Arm64.sh` to make the game file executable.
 
 ## Launch the game
-- Type `./MacroMicroVRService-Arm64.sh` to launch the game.
+Double-click `MacroMicroVRService-Arm64.sh` or type `./MacroMicroVRService-Arm64.sh` in the terminal to launch the game.
 
 
 Return to [Getting Started](Getting-Started)
