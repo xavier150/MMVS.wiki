@@ -3,11 +3,7 @@
 - [Road Map](Road-Map)
 
 ### Download and installation
-- [Download and installation](Download-and-installation)
-    - [Windows](Download-and-installation-(Windows))  
-    - [Linux](Download-and-installation-(Linux))  
-    - [Steam Deck](Download-and-installation-(Steam-Deck))  
-    - [Meta Quest](Download-and-installation-(Meta-Quest))  
+- [Getting Started](Getting-Started)
 
 ### Bugs and suggestions
 - [Report a bug](Bug-Reports)
