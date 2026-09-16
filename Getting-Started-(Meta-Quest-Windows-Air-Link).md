@@ -7,16 +7,29 @@ Be careful to download the Win64 game build, not the dedicated server.
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to a folder of your choice, such as your Desktop.
 
-## Set up Meta Quest Link
+## Install Meta Quest Link
 - Download and install the [Meta Quest Link app](https://www.meta.com/fr/quest/setup/) on your Windows PC.
-- Set up Air Link by following this video: [Air Link Setup | Meta Quest 2](https://www.youtube.com/watch?v=aVLWYAu9aPQ) (also works for Quest 1 and 3).
-- For Quest 1, enable "Unknown Sources" under General in the Meta Quest Link app settings.
+- In the Meta Quest Link app settings, open "General" and enable "Unknown Sources."
 - In the app settings, set Meta Quest Link as the active OpenXR runtime.
 
 <img width="50%" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.png">
 
+## Set up Air Link
+- Set up Air Link by following this video: [Air Link Setup | Meta Quest 2](https://www.youtube.com/watch?v=aVLWYAu9aPQ) (also works for Quest 1 and 3).
+
 ## Launch the game
 - Connect your headset to the PC with Air Link.
 - Find `MacroMicroVRService.exe` in the extracted game folder and run it.
+
+## Optional: Add the game to Meta Quest Link
+You can add the game to your Meta Quest Link library to launch it directly from VR after connecting to your PC.
+- Open "Library" in the Meta Quest Link app on your PC.
+- Select the `+` button to add a desktop app.
+- If the game is not detected automatically, browse to `MacroMicroVRService.exe` and add it.
+
+After connecting with Air Link, open your Meta Quest Link library in VR and launch Macro Micro VR Service.
+
+## Additional Notes
+- I highly recommend connecting your PC to your router with an Ethernet cable for a more stable and faster connection.
 
 Return to [Getting Started](Getting-Started)

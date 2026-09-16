@@ -11,7 +11,7 @@
 ## PC VR
 <!-- Getting Started (Headset System Connection) -->
 - Meta Quest - Windows - Air Link: [Getting-Started (Meta Quest - Windows - Air Link)](Getting-Started-(Meta-Quest-Windows-Air-Link))  
-- Meta Quest - Windows - Steam Link: Soon.
+- Meta Quest - Windows - Steam Link: [Getting-Started (Meta Quest - Windows - Steam Link)](Getting-Started-(Meta-Quest-Windows-Steam-Link))
 - Meta Quest - Linux - Steam Link: Soon.
 - Meta Quest - Linux ARM64 - Steam Link: Soon.
 - Steam Frame - Windows - Steam Link: Soon.
