@@ -7,6 +7,6 @@
 - For Quest 1, enable "Unknown Sources" under General in the Meta Quest Link App settings.
 - In the settings, set Meta Quest Link as the active OpenXR runtime.
 
-<img width="912" height="784" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.png" />
+<img width="50%" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.png">
 
 Return to [Getting Started](Getting-Started)
