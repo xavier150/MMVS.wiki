@@ -15,7 +15,16 @@ The extracted content is the game folder. You can extract it to a folder of your
 <img width="50%" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.png">
 
 ## Set up Air Link
-- Set up Air Link by following this video: [Air Link Setup | Meta Quest 2](https://www.youtube.com/watch?v=aVLWYAu9aPQ) (also works for Quest 1 and 3).
+- Connect your PC and Meta Quest headset to the same local network.
+- For the best connection, connect your PC to the router with an Ethernet cable and connect the headset to a 5 GHz or faster Wi-Fi network.
+- Open Meta Horizon Link on your PC and sign in to your Meta account.
+- Put on your headset and open "Quick Settings" from the universal menu.
+- Select "Air Link." The exact menu name may vary depending on your Meta Horizon OS version.
+- Enable Air Link if prompted, then select your PC from the list of available computers.
+- Select "Pair" and verify that the pairing code shown in the headset matches the code shown on your PC.
+- Confirm the pairing on your PC, then select "Launch" in the headset to start Air Link.
+
+<img src="images/getting_started/meta_quest/air_link_setup.png" alt="Air Link Setup" width="80%" height="80%">
 
 ## Launch the game
 - Connect your headset to the PC with Air Link.
@@ -28,8 +37,5 @@ You can add the game to your Meta Horizon Link library to launch it directly fro
 - If the game is not detected automatically, browse to `MacroMicroVRService.exe` and add it.
 
 After connecting with Air Link, open your Meta Horizon Link library in VR and launch Macro Micro VR Service.
-
-## Additional Notes
-- I highly recommend connecting your PC to your router with an Ethernet cable for a more stable and faster connection.
 
 Return to [Getting Started](Getting-Started)
