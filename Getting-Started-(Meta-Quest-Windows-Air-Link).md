@@ -38,4 +38,6 @@ You can add the game to your Meta Horizon Link library to launch it directly fro
 
 After connecting with Air Link, open your Meta Horizon Link library in VR and launch Macro Micro VR Service.
 
+<img src="images/getting_started/meta_quest/mmvs_in_meta_horizon_link_library.png" alt="MMVS in Meta Horizon Link Library">
+
 Return to [Getting Started](Getting-Started)
