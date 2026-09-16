@@ -9,10 +9,14 @@
 - Steam Machine: Soon.
 
 ### PC VR
-- Meta Quest (Wi-Fi: Air Link): [Getting-Started (Meta Quest)](Getting-Started-(Meta-Quest))  
-- Meta Quest (Wi-Fi: Steam Link): Soon.
-- Steam Frame (Wi-Fi: Steam Link): Soon.
-
+<!-- Getting Started (Headset System Connection) -->
+- Meta Quest - Windows - Air Link: [Getting-Started (Meta Quest - Windows - Air Link)](Getting-Started-(Meta-Quest-Windows-Air-Link))  
+- Meta Quest - Windows - Steam Link: Soon.
+- Meta Quest - Linux - Steam Link: Soon.
+- Meta Quest - Linux ARM64 - Steam Link: Soon.
+- Steam Frame - Windows - Steam Link: Soon.
+- Steam Frame - Linux - Steam Link: Soon.
+- Steam Frame - Linux ARM64 - Steam Link: Soon.
 
 ### VR Standalone
 - Meta Quest (Native): Not supported.  
