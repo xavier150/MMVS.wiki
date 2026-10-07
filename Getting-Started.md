@@ -19,5 +19,7 @@
 - Steam Frame - Linux ARM64: [Getting-Started (Steam Frame - Linux ARM64)](Getting-Started-(Steam-Frame-Linux-Arm64))
 
 ## VR Standalone
-- Meta Quest (Native): **Not supported**.  
-- Steam Frame (Native): **Soon**.
+- Meta Quest 1 (Native): **Not supported**.  
+- Meta Quest 2 (Native): **Not supported**.  
+- Meta Quest 3 (Native): **Need to Test**.  
+- Steam Frame (Native): [Getting-Started (Steam Frame - Native)](Getting-Started-(Steam-Frame-Native)) <- **/!\ Spectator mode only for the moment**.
