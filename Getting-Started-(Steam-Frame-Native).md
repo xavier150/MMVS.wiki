@@ -1,7 +1,7 @@
-> **Compatibility:** The Steam Frame can run the Linux ARM64 build of the game directly on the headset. 
-> - Because of a incompatibility with the current game engine version 5.4.4 (see [Unreal Engine on Steam Frame](https://partner.steamgames.com/doc/steamhardware/steamframe/engines/unreal)), the game don't detect the HMD and run in spectator mode on the headset. A better native support is planned for the **v0.4.8** update. In the meantime, stream the game from a PC instead (see [Getting Started](Getting-Started)).
-> - Since the game is not on Steam, this procedure requires enabling **Developer Mode** on the headset and using the free **SteamOS Devkit Client** on a PC to install it. 
-> (If you have better solutions avoiding the devmode, feel free to share them.)
+> **Compatibility:** The Steam Frame can run the Linux ARM64 build of the game directly on the headset.
+> - Because of an incompatibility with the current game engine version (Unreal Engine 5.4.4, see [Unreal Engine on Steam Frame](https://partner.steamgames.com/doc/steamhardware/steamframe/engines/unreal)), the game does not detect the HMD and runs in spectator mode on the headset. Better native support is planned for the **v0.4.8** update. In the meantime, stream the game from a PC instead (see [Getting Started](Getting-Started)).
+> - Since the game is not on Steam, this procedure requires enabling **Developer Mode** on the headset and using the free **SteamOS Devkit Client** on a PC to install it.  
+> If you know a better solution that avoids Developer Mode, feel free to share it.
 
 ## Download the game
 - On your PC, download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
@@ -17,7 +17,7 @@ The extracted content is the game folder. Remember where you extracted it; you w
 - Go to Steam Settings -> Developer and select **Pair new host**. Leave this screen open.
 
 ## Install the SteamOS Devkit Client on your PC
-- In Steam on your PC, search for and install the free **SteamOS Devkit Client** (available for Windows and Linux). [SteamOS Devkit Client](https://partner.steamgames.com/doc/steamhardware/loadgames)
+- In Steam on your PC, search for and install the free [SteamOS Devkit Client](https://partner.steamgames.com/doc/steamhardware/loadgames) (available for Windows and Linux).
 - Launch it from your Steam Library.
 - In the **Devkits** tab, click **Register** next to your Steam Frame, then confirm the pairing on the headset.
 
