@@ -14,9 +14,9 @@
 - Meta Quest - Windows - Steam Link: [Getting-Started (Meta Quest - Windows - Steam Link)](Getting-Started-(Meta-Quest-Windows-Steam-Link))
 - Meta Quest - Linux - Steam Link: [Getting-Started (Meta Quest - Linux - Steam Link)](Getting-Started-(Meta-Quest-Linux-Steam-Link))
 - Meta Quest - Linux ARM64 - Steam Link: [Getting-Started (Meta Quest - Linux ARM64 - Steam Link)](Getting-Started-(Meta-Quest-Linux-Arm64-Steam-Link))
-- Steam Frame - Windows: **Soon**.
-- Steam Frame - Linux: **Soon**.
-- Steam Frame - Linux ARM64: **Soon**.
+- Steam Frame - Windows: [Getting-Started (Steam Frame - Windows)](Getting-Started-(Steam-Frame-Windows))
+- Steam Frame - Linux: [Getting-Started (Steam Frame - Linux)](Getting-Started-(Steam-Frame-Linux))
+- Steam Frame - Linux ARM64: [Getting-Started (Steam Frame - Linux ARM64)](Getting-Started-(Steam-Frame-Linux-Arm64))
 
 ## VR Standalone
 - Meta Quest (Native): **Not supported**.  
