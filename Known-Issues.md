@@ -10,4 +10,10 @@
 - Twitching Elements: https://discord.com/channels/575033486927331369/1430988227845820558
 
 ### Linux Specific Issues
-- Light rendering issue in mouth (Hardware Ray Tracing only) https://discord.com/channels/575033486927331369/1483203522890829915
+- Light rendering issue in mouth (Hardware Ray Tracing only): https://discord.com/channels/575033486927331369/1483203522890829915
+
+### Gameplay Issues
+- Talas put micro inside the floor: https://discord.com/channels/575033486927331369/1558363554778849400
+
+### Other visual issues
+- Cobble tail and ears can go crazy.
