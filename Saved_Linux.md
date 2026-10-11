@@ -37,9 +37,9 @@ If you want to remove all saved files:
     (You can also rename the folder to `Saved_old` if you want to keep a backup of your old saves.)
 
 ### Clear Debug Saves
-If you want to clear debug settings:
+If you want to reset the debug settings:
 - Close the game if it is running.
-- Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/Saved/SaveGames`  
-- Then remove the file "DebugV2.sav"
+- Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/Saved/SaveGames/`  
+- Then remove the file `DebugV2.sav`.
 
 Return to [Game Files and Saves](Save)

@@ -4,7 +4,7 @@ so that it can reuse it when you restart the game and avoid resetting your prefe
 On Windows, the game files and saves are stored in the AppData local folder.  
 
 ## Access the Saved folder
-- Press `Windows + R` and type `%LOCALAPPDATA%\MacroMicroVrService\Saved`, this will open the folder.  
+- Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService\Saved` and press Enter. This will open the folder.  
 - The full path will look like this: `C:\Users\[YourUserName]\AppData\Local\MacroMicroVrService\Saved`  
 
 ![Save Location Screenshot](images/save_game/windows/windows_save_location_screenshot.png)
@@ -28,15 +28,15 @@ If you want to save your skin customization outside the game save system, you ca
 ### Remove All Saved Files
 If you want to remove all saved files:
 - Close the game if it is running.
-- Press Windows + R and type `%LOCALAPPDATA%\MacroMicroVrService`, this will open the folder.  
+- Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService` and press Enter. This will open the folder.  
 - Locate the folder named `Saved`. This folder contains all your game save files.
 - Remove the folder named `Saved` to delete all your game save files.
     (You can also rename the folder to `Saved_old` if you want to keep a backup of your old saves.)
 
 ### Clear Debug Saves
-If you want to clear debug settings:
+If you want to reset the debug settings:
 - Close the game if it is running.
-- Press Windows + R and type `%LOCALAPPDATA%\MacroMicroVrService\Saved\SaveGames` this will open a new folder.  
-- Then remove the file "DebugV2.sav"
+- Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService\Saved\SaveGames` and press Enter. This will open the folder.  
+- Then remove the file `DebugV2.sav`.
 
 Return to [Game Files and Saves](Save)
