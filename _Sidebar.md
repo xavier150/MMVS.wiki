@@ -30,7 +30,7 @@
 - [Host a game in multiplayer](Host)
     - [Dedicated Server](Dedicated-Server)
     - [Add Game as Exception in Firewall](Add-Game-as-Exception-in-Firewall)
-- [Game Files and Saves](Save)
+- [Game Files and Saves](Game-Saves)
 - [System Requirements](System-requirements)
 - [In-Game PathTracing](In-Game-PathTracing)
 - [Set Render Hardware Interface](Set-Render-Hardware-Interface)

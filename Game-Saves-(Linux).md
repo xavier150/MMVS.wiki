@@ -1,7 +1,7 @@
-## Game files and saves (Linux)
 Macro Micro VR Service saves data such as graphics settings or character customization to your computer,  
 so that it can reuse it when you restart the game and avoid resetting your preferences.  
 On Linux, the game files and saves are stored in the `.config` folder.  
+For other Platforms -> [Game Files and Saves](Game-Saves)
 
 ## Access the Saved folder
 - Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/Saved/`  
@@ -42,4 +42,4 @@ If you want to reset the debug settings:
 - Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/Saved/SaveGames/`  
 - Then remove the file `DebugV2.sav`.
 
-Return to [Game Files and Saves](Save)
+Return to [Game Files and Saves](Game-Saves)

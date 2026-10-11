@@ -1,7 +1,7 @@
-## Game files and saves (Windows)
 Macro Micro VR Service saves data such as graphics settings or character customization to your computer,  
 so that it can reuse it when you restart the game and avoid resetting your preferences.  
 On Windows, the game files and saves are stored in the AppData local folder.  
+For other Platforms -> [Game Files and Saves](Game-Saves)
 
 ## Access the Saved folder
 - Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService\Saved` and press Enter. This will open the folder.  
@@ -39,4 +39,4 @@ If you want to reset the debug settings:
 - Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService\Saved\SaveGames` and press Enter. This will open the folder.  
 - Then remove the file `DebugV2.sav`.
 
-Return to [Game Files and Saves](Save)
+Return to [Game Files and Saves](Game-Saves)
