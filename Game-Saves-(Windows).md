@@ -30,10 +30,10 @@ If you want to remove all saved files:
 - Close the game if it is running.
 - Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService` and press Enter. This will open the folder.  
 - Locate the folder named `Saved`. This folder contains all your game save files.
-- Remove the folder named `Saved` to delete all your game save files.
+- Remove the folder named `Saved` to delete all your game save files.  
     (You can also rename the folder to `Saved_old` if you want to keep a backup of your old saves.)
 
-### Clear Debug Saves
+### Reset Debug Saves
 If you want to reset the debug settings:
 - Close the game if it is running.
 - Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService\Saved\SaveGames` and press Enter. This will open the folder.  
