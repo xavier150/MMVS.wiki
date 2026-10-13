@@ -1,6 +1,3 @@
-* Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
-* Windows: [Prepare Engine (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Windows))
-
 ### Get sources from GitHub
 Open console from `/media/[USER]/MMVS_EngineFiles` (Skip if it already exists)
 ```git
@@ -206,3 +203,5 @@ SDL_VIDEODRIVER=x11 ./Engine/Binaries/Linux/UnrealEditor
 https://github.com/EpicGames/UnrealEngine
 https://youtu.be/Pt8oudvCPUA?si=CVZyrb8ixdmLFTGG
 https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/
+
+Return to [Dev Notes](Dev-Notes)

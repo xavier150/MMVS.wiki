@@ -1,6 +1,3 @@
-* Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
-* Windows: [Prepare Project (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Windows))
-
 ### Install SVN Client
 ``` bash
 sudo apt update
@@ -96,3 +93,5 @@ Open console from the `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles` fo
 # More Infos
 - Build Unreal Engine from source for VS code (Windows / Linux):  
 https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/  
+
+Return to [Dev Notes](Dev-Notes)

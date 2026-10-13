@@ -1,15 +1,33 @@
 Notes for dev and modding.
 
-### Prepare Engine
-- Linux [Prepare Engine (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux))
-- Windows [Prepare Engine (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Windows))
+# MMVS Development
 
-### Prepare Project
-- Linux [Prepare Project (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Linux))
-- Windows [Prepare Project (Windows)](https://github.com/xavier150/MMVS/wiki/Prepare-Project-(Windows))
+Here the steps to follow to install the full development environment for MMVS.  
+MMVS will turn Open Source? Yes but not soon here it just note for the other developers.  
+The following instructions will update with the version progress.
+
+### Windows
+1. [Prepare Visual Studio (Windows)](Prepare-Visual-Studio-(Windows))
+2. [Prepare Additional Tools (Windows)](Prepare-Additional-Tools-(Windows))
+3. [Prepare Engine (Windows)](Prepare-Engine-(Windows))
+4. [Prepare Project (Windows)](Prepare-Project-(Windows))
+
+### Linux
+1. [Prepare Project (Linux)](Prepare-Project-(Linux))
+2. [Prepare Engine (Linux)](Prepare-Engine-(Linux))
+
+# MMVS Modding
+
+### Windows
+...
+
+### Linux
+...
+
+# Other
 
 ### Build Project
-- [Cross‐Compilation](https://github.com/xavier150/MMVS/wiki/Cross‐Compilation)
+- [Cross‐Compilation](Cross‐Compilation)
 
 ### Debug Crashes
-- [Debug Crashes (Windows)](https://github.com/xavier150/MMVS/wiki/Debug-Crashes-(Windows))
+- [Debug Crashes (Windows)](Debug-Crashes-(Windows))

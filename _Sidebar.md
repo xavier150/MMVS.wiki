@@ -36,12 +36,6 @@
 - [Set Render Hardware Interface](Set-Render-Hardware-Interface)
 - [Internal Tech Details](Internal-Tech-detail)
 - [Dev Notes](Dev-Notes)
-    - [Prepare Engine (Linux)](Prepare-Engine-(Linux))
-    - [Prepare Engine (Windows)](Prepare-Engine-(Windows))
-    - [Prepare Project (Linux)](Prepare-Project-(Linux))
-    - [Prepare Project (Windows)](Prepare-Project-(Windows))
-    - [Cross‐Compilation](Cross‐Compilation)
-    - [Debug Crashes (Windows)](Debug-Crashes-(Windows))
 - [Character Modding](Character-Modding)
 
 ### Additional Detail

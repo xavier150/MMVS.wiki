@@ -1,41 +1,60 @@
-* Dev Notes: [Dev Notes](https://github.com/xavier150/MMVS/wiki/Dev-Notes)
-* Linux: [Prepare Engine (Linux)](https://github.com/xavier150/MMVS/wiki/Prepare-Engine-(Linux))
+### Set PowerShell Variables
+Open a new PowerShell window for Engine preparation.
+``` powershell
+$engine_root = "M:\MMVS_EngineFiles"
+$project_root = "M:\MMVS_ProjectFiles_v2"
+$engine_version = "5.4.4-release"
+```
 
 ### Get sources from GitHub
-Open console from `M:\MMVS_EngineFiles` (Skip if it already exists)
-```git
-git clone git@github.com:EpicGames/UnrealEngine.git
-```
+From powershell console from we will download and clone the Unreal Engine sources (Skip if it already exists)
+``` powershell
+# Create engine root directory and navigate into it
+mkdir -p $engine_root
+cd $engine_root
+mkdir UnrealEngine
+cd UnrealEngine
 
-### Prepare Files
-Open console from the `M:\MMVS_EngineFiles\UnrealEngine` folder or move to folder `cd UnrealEngine`
-Update local references with the latest changes from the server:
-```git
-git fetch
-```
+# Initialize Git and clone the repository
+git init
+git remote add origin git@github.com:EpicGames/UnrealEngine.git
+git fetch origin $engine_version --depth 1
+git checkout -b $engine_version FETCH_HEAD
 
-Reset all local changes and switch branches:
-```git
-git clean -fdx
-git reset --hard HEAD
-git stash clear
-```
-
-Check is clean with:
-```git
+# Check if it clean
 git status
 ```
 
+### Reset sources from GitHub
+In the case the installation is corrupted or you need to reset the sources, follow these steps:
+
+``` powershell
+# Update local references with the latest changes from the server
+cd $engine_root/UnrealEngine
+git fetch origin $engine_version --depth 1
+git checkout -b $engine_version FETCH_HEAD
+
+# Reset all local changes and switch branches
+git clean -fdx
+git reset --hard HEAD
+git stash clear
+
+# Check is clean with
+git status
+```
+<!--
 List available tags and update:
 - Press 'Space' to move to the bottom of the page.
 - Press the 'q' button to exit interactive mode.
-```git
+``` powershell
 git tag
-git checkout 5.4.4-release
+git checkout $engine_version
 ```
+-->
 
+### Setup and Generate Project Files
 Run the setup and project files generation scripts for Unreal Engine:
-```cmd
+``` powershell
 .\Setup.bat
 .\GenerateProjectFiles.bat
 ```
@@ -43,8 +62,8 @@ Run the setup and project files generation scripts for Unreal Engine:
 ### Set Engine Config
 
 For disabling git check open `BuildConfiguration.xml`
-```
-notepad .\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+``` powershell
+notepad $engine_root/UnrealEngine\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
 ```
 
 Replace its content with:
@@ -61,48 +80,44 @@ Replace its content with:
 ```
 
 For speeding up Engine Compiling open `BaseEngine.ini`
-```
-notepad .\Engine\Config\BaseEngine.ini
+``` powershell
+notepad $engine_root/UnrealEngine\Engine\Config\BaseEngine.ini
 ```
 Search for `WorkerProcessPriority` and change it from `-1` to `1`
 
 ### Build Engine
 Use command
-```
+``` powershell
+cd $engine_root/UnrealEngine
+
+# Build Unreal Engine
 .\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
+.\Engine\Build\BatchFiles\Build.bat ShaderCompileWorker Win64 Development -waitmutex
+
+ # UnrealLightmass Build (MMVS use CPU Lightmass)
+.\Engine\Build\BatchFiles\Build.bat UnrealLightmass Win64 Development -verbose
 ```
-OR
+
+You can also build the engine from Visual Studio by following these steps:
 * Open "UE5.sln"
 * Set Development Editor, Win64, UE5  
     <img width="559" height="32" alt="Build Output Info" src="images/prepare_engine_windows/build_output_info.png" />  
-* Right Click Solution -> Build Solution
-
-
-Then
-
-- Download the latest Clang for Unreal Engine. (Cross-Compile Toolchain) Restart if first install or changes
-https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4
-
-### Build UnrealLightmass
-MMVS use CPU Lightmass.
-```
-./Engine/Build/BatchFiles/Build.bat UnrealLightmass Win64 Development -verbose
-```
+1. Right Click on Solution -> Build Solution
+2. Go in Solution/Programs/UnrealLightmass, Right Click -> Build
 
 ## External Engine Plugins
 MMVS use some external plugins.
 The following plugin need to be installed in the engine, not in the project.
 
-**Visual Studio Integration Tool Status**
-(v2.5 for Unreal Engine 5.4) <- Can be installed from Visual Studio in the "Unreal Engine Integration Configuration" page.
-
 ### CesiumForUnreal
-- Install it from GitHub in Unreal Engine 5.4 [GitHub link](https://github.com/CesiumGS/cesium-unreal/releases) Install the version v2.21.0 for Unreal Engine 5.4
-- then extract and copy the folder "CesiumForUnreal" to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
+1. Download the CesiumForUnreal v2.21.0 plugin from GitHub.
+	- In [GitHub Releases](https://github.com/CesiumGS/cesium-unreal/releases/tag/v2.21.0) -> CesiumForUnreal-54-SourceOnly-v2.21.0.zip
+	- Extract the folder "CesiumForUnreal" directly into `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
 
 Now we will do an hot source edits.
-**Fix crash error report on dedicated server**
-1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\ScreenCreditsWidget.cpp` and replace:
+**Fix crash error report on dedicated server**  
+1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\ScreenCreditsWidget.cpp` 
+2. And replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
     const FObjectInitializer& ObjectInitializer)
@@ -127,8 +142,9 @@ UScreenCreditsWidget::UScreenCreditsWidget(
 }
 ```
 
-**Add custom bounds for CesiumGltfPrimitiveComponent**
-2. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfPrimitiveComponent.h` and add in the class UCesiumGltfPrimitiveComponent
+**Add custom bounds for CesiumGltfPrimitiveComponent**  
+1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfPrimitiveComponent.h` 
+2. And add inside the class UCesiumGltfPrimitiveComponent, at the end:
 ```h
 public:
 	// Bound Custom Offset
@@ -146,12 +162,13 @@ public:
 		BoundCustomExtend = CustomExtend;
 	}
 ```
-3. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfPrimitiveComponent.cpp` and replace:
+3. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfPrimitiveComponent.cpp` 
+4. And replace:
 ```cpp
 FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
-	const FTransform& LocalToWorld) const {
+    const FTransform& LocalToWorld) const {
   if (auto bounds = calcBounds(*this, LocalToWorld)) {
-	return *bounds;
+    return *bounds;
   }
   return Super::CalcBounds(LocalToWorld);
 }
@@ -170,21 +187,40 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 }
 ```
 
-**Fix dynamic material that loose reference when using LifecycleEventReceiver**
-4. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfComponent.cpp` and comment the lines
+**Fix dynamic material that loose reference when using LifecycleEventReceiver**  
+1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfComponent.cpp`
+2. And comment the lines 3204 and 3206
 ```cpp
-//pBaseMaterial = pMaterialForGltfPrimitive->Parent.Get(); // LINE 3205
-//pUserDesignatedMaterialAsDynamic = nullptr; // LINE 3207
+      check(pMaterialForGltfPrimitive);
+      // pMaterialForGltfPrimitive created above may not have used the
+      // suggested pBaseMaterial passed as input
+      pBaseMaterial = pMaterialForGltfPrimitive->Parent.Get();
+      // may have changed but we don't need it from now on:
+      pUserDesignatedMaterialAsDynamic = nullptr;
 ```
 
-### Assets Cleaner - Project Cleaning Tool### 
+```cpp
+      check(pMaterialForGltfPrimitive);
+      // pMaterialForGltfPrimitive created above may not have used the
+      // suggested pBaseMaterial passed as input
+      //pBaseMaterial = pMaterialForGltfPrimitive->Parent.Get();
+      // may have changed but we don't need it from now on:
+      //pUserDesignatedMaterialAsDynamic = nullptr;
+```
+
+
+### Assets Cleaner - Project Cleaning Tool (Optional)
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
 - then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace`
 
-### Open Editor
+### Open Unreal Editor
+Open the Editor a first time to build the base shaders.
 ```
-./Engine/Binaries/Win64/UnrealEditor.exe
+cd $engine_root/UnrealEngine
+.\Engine\Binaries\Win64\UnrealEditor.exe -log
 ```
 
 # More Infos
 https://github.com/EpicGames/UnrealEngine
+
+Return to [Dev Notes](Dev-Notes)
