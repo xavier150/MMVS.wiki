@@ -1,14 +1,14 @@
 ### Set PowerShell Variables
 Open a new PowerShell window for Engine preparation.
-``` powershell
+```powershell
 $engine_root = "M:\MMVS_EngineFiles"
 $project_root = "M:\MMVS_ProjectFiles_v2"
 $engine_version = "5.4.4-release"
 ```
 
 ### Get sources from GitHub
-From powershell console from we will download and clone the Unreal Engine sources (Skip if it already exists)
-``` powershell
+Use PowerShell to download and clone the Unreal Engine sources. Skip this section if the repository already exists.
+```powershell
 # Create engine root directory and navigate into it
 mkdir -p $engine_root
 cd $engine_root
@@ -21,14 +21,14 @@ git remote add origin git@github.com:EpicGames/UnrealEngine.git
 git fetch origin $engine_version --depth 1
 git checkout -b $engine_version FETCH_HEAD
 
-# Check if it clean
+# Check that the working tree is clean
 git status
 ```
 
 ### Reset sources from GitHub
-In the case the installation is corrupted or you need to reset the sources, follow these steps:
+If the source checkout is corrupted or you need to reset it, follow these steps. This removes uncommitted changes and ignored/generated files from the Unreal Engine repository.
 
-``` powershell
+```powershell
 # Update local references with the latest changes from the server
 cd $engine_root/UnrealEngine
 git fetch origin $engine_version --depth 1
@@ -39,14 +39,14 @@ git clean -fdx
 git reset --hard HEAD
 git stash clear
 
-# Check is clean with
+# Check that the working tree is clean
 git status
 ```
 <!--
 List available tags and update:
 - Press 'Space' to move to the bottom of the page.
 - Press the 'q' button to exit interactive mode.
-``` powershell
+```powershell
 git tag
 git checkout $engine_version
 ```
@@ -54,16 +54,16 @@ git checkout $engine_version
 
 ### Setup and Generate Project Files
 Run the setup and project files generation scripts for Unreal Engine:
-``` powershell
+```powershell
 .\Setup.bat
 .\GenerateProjectFiles.bat
 ```
 
 ### Set Engine Config
 
-For disabling git check open `BuildConfiguration.xml`
-``` powershell
-notepad $engine_root/UnrealEngine\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+To disable the Git status check, open `BuildConfiguration.xml`:
+```powershell
+notepad "$engine_root\UnrealEngine\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml"
 ```
 
 Replace its content with:
@@ -79,22 +79,22 @@ Replace its content with:
 </Configuration>
 ```
 
-For speeding up Engine Compiling open `BaseEngine.ini`
-``` powershell
-notepad $engine_root/UnrealEngine\Engine\Config\BaseEngine.ini
+To speed up engine compilation, open `BaseEngine.ini`:
+```powershell
+notepad "$engine_root\UnrealEngine\Engine\Config\BaseEngine.ini"
 ```
 Search for `WorkerProcessPriority` and change it from `-1` to `1`
 
 ### Build Engine
-Use command
-``` powershell
+Run these commands:
+```powershell
 cd $engine_root/UnrealEngine
 
 # Build Unreal Engine
 .\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
 .\Engine\Build\BatchFiles\Build.bat ShaderCompileWorker Win64 Development -waitmutex
 
- # UnrealLightmass Build (MMVS use CPU Lightmass)
+# Build UnrealLightmass (MMVS uses CPU Lightmass)
 .\Engine\Build\BatchFiles\Build.bat UnrealLightmass Win64 Development -verbose
 ```
 
@@ -107,14 +107,14 @@ You can also build the engine from Visual Studio by following these steps:
 
 ## External Engine Plugins
 MMVS use some external plugins.
-The following plugin need to be installed in the engine, not in the project.
+The following plugins need to be installed in the engine, not in the project.
 
 ### CesiumForUnreal
 1. Download the CesiumForUnreal v2.21.0 plugin from GitHub.
 	- In [GitHub Releases](https://github.com/CesiumGS/cesium-unreal/releases/tag/v2.21.0) -> CesiumForUnreal-54-SourceOnly-v2.21.0.zip
 	- Extract the folder "CesiumForUnreal" directly into `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins`
 
-Now we will do an hot source edits.
+Apply the following source edits.
 **Fix crash error report on dedicated server**  
 1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\ScreenCreditsWidget.cpp` 
 2. And replace:
@@ -145,7 +145,7 @@ UScreenCreditsWidget::UScreenCreditsWidget(
 **Add custom bounds for CesiumGltfPrimitiveComponent**  
 1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfPrimitiveComponent.h` 
 2. And add inside the class UCesiumGltfPrimitiveComponent, at the end:
-```h
+```cpp
 public:
 	// Bound Custom Offset
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Tag|CesiumOverride")
@@ -187,7 +187,7 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 }
 ```
 
-**Fix dynamic material that loose reference when using LifecycleEventReceiver**  
+**Fix dynamic material references lost when using LifecycleEventReceiver**  
 1. Open `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\CesiumForUnreal\Source\CesiumRuntime\Private\CesiumGltfComponent.cpp`
 2. And comment the lines 3204 and 3206
 ```cpp
@@ -214,13 +214,13 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 - then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `M:\MMVS_EngineFiles\UnrealEngine\Engine\Plugins\Marketplace`
 
 ### Open Unreal Editor
-Open the Editor a first time to build the base shaders.
-```
+Open the editor once to compile the base shaders.
+```powershell
 cd $engine_root/UnrealEngine
 .\Engine\Binaries\Win64\UnrealEditor.exe -log
 ```
 
-# More Infos
+# More Information
 https://github.com/EpicGames/UnrealEngine
 
 Return to [Dev Notes](Dev-Notes)

@@ -6,33 +6,34 @@ $project_root = "M:\MMVS_ProjectFiles_v2"
 ```
 
 ### Install SVN Client
-Download and install TortoiseSVN from https://tortoisesvn.net/downloads.html
+- Download and install TortoiseSVN from https://tortoisesvn.net/downloads.html. 
+- Include the command-line client tools so `svn` is available in PowerShell.
 
 ### Get project sources from SVN
-From powershell console we will download and checkout the project sources from SVN.
-``` powershell
+Use PowerShell to check out the project sources from SVN.
+```powershell
 mkdir -p $project_root
 cd $project_root
 svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev $project_root
 ```
 
-For the modding files the files are not included in the main SVN repo because it not part of the main project and the files can't be shared publicly.
+The modding files are not included in the main SVN repository because they are not part of the main project and cannot be shared publicly.
 
 Still in the console after checking out the main project:
-``` powershell
+```powershell
 svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root\UnrealProject\Plugins\GameFeatures\MMVS_Add"
 ```
 
 ## Get Wwise
-The Wwise plugin is not included and ignored in the main SVN repo. 
-And the installation on Engine contain issues to I install it on the project side.
+The Wwise plugin is not included and ignored in the main SVN repository.  
+The engine-side installation has issues, so I install it in the project instead.
 
 - Install Audiokinetic Launcher and run it. https://www.audiokinetic.com/en/download/
 - Wwise -> Install A new Version -> All -> 2024.1 -> 2024.1.8.8898 -> Install (I don't use the latest because I need use a compatible version with Unreal Engine 5.4)
 - Include SDK(C++) files
 - Deployment Platforms: Check **Linux**, **Windows**
 
-## Get Steam Audio for Wwise (Need to be done before integrate Wwise in Project)
+## Get Steam Audio for Wwise (Install Before Integrating Wwise)
 1. Download the v4.8.0 of the Steam Audio Wwise integration.  
     - In [GitHub v4.8.0](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.8.0), Releases, steamaudio_wwise_x.x.x.zip
     - Extract the contents of this file to any directory of your choosing.
@@ -55,7 +56,7 @@ More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-star
 ## Patch Wwise for MMVS
 We use a custom version of the Wwise Unreal Engine integration for MMVS, so you need to patch the Wwise plugin after integrate it in the project.
 
-``` powershell
+```powershell
 cd $project_root\UnrealProject\Plugins\Wwise
 git init
 git remote add origin git@github.com:xavier150/Wwise-for-MMVS.git
@@ -68,7 +69,7 @@ git checkout -f -b mmvs-wwise-2024 origin/mmvs-wwise-2024
     - In [GitHub v4.8.0](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.8.0), Releases, steamaudio_unreal_x.x.x.zip
     - Extract the contents of this file to any directory of your choosing.
 2. From steamaudio_unreal\unreal, copy the "SteamAudio" and "SteamAudioWwise" folders into `M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\`
-3. Open `M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\SteamAudio\SteamAudio.uplugin` and add SteamAudioWwise dependencies for SteamAudio module.
+3. In the `Modules` array of `M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\SteamAudio\SteamAudio.uplugin`, add `SteamAudioWwise` to the `AdditionalDependencies` for the `SteamAudio` module.
 ```json
     {
       "Name": "SteamAudio",
@@ -87,15 +88,15 @@ Kdtree_UE5.4.0_free.zip.
 
 ## Get VaRest Plugin
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/5b751595-fe3e-4e85-b217-9b5496ab6d3f)
-- then copy the folder "VaRestPlugin" from Unreal Engine 5.4 to in `M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\`
+- Then copy the `VaRestPlugin` folder from the Unreal Engine 5.4 installation into `M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\`.
 
 ## Update Unreal Engine Source Code
-Macro Micro VR Service use a custom source build of Unreal Engine 5.4  
-This script update the source but it the future this step will be removed.  
-You will have to directly download the custom source from a specific repo at the prepare engine step.
+Macro Micro VR Service uses a custom source build of Unreal Engine 5.4.  
+This script updates the source, but this step will be removed in the future.  
+You will then download the custom source from a dedicated repository during the engine preparation step.
 
 Run the script "run_source_engine_update.py"
-``` powershell
+```powershell
 py $project_root\Tools\SourceEngineUpdate\run_source_engine_update.py
 ```
 
@@ -105,10 +106,10 @@ py $project_root\Tools\SourceEngineUpdate\run_source_engine_update.py
     This will open Wwise
 - Go in Layout -> Soundbank.
 - "Generate All"
-- Finish the generation finish and close Wwise.
+- Wait for generation to finish, then close Wwise.
 
 ## Generate Project Files
-Still in the powershell console, run the following command to generate the project files:
+Still in PowerShell, run the following command to generate the project files:
 ```powershell
 & "$engine_root\UnrealEngine\GenerateProjectFiles.bat" "-project=$project_root\UnrealProject\MacroMicroVRService.uproject" -game -engine
 ```
@@ -124,7 +125,7 @@ For the check "Visual Studio Integration Tool Status" it will fail.
 
 ### Build Project
 Still in Visual Studio, follow the steps below to build the project.
-* Set Development Editor, Win64, MacrosMicroVRService
+* Set Development Editor, Win64, MacroMicroVRService
 
 ![Prepare Project Windows](images/prepare_project_windows/prepare_project_windows.png)
 * Right Click Solution -> Build Solution  
