@@ -27,7 +27,7 @@ svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Ad
 
 For SteamOS, enter the SVN container from the host terminal:
 ```bash
-distrobox enter mmvs-svn
+distrobox enter mmvs-dev
 ```
 Then, inside the container, set the project path and check out both repositories:
 ```bash
