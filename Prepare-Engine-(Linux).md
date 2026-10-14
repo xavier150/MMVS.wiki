@@ -1,53 +1,65 @@
+### Set Bash Variables
+Open a new terminal for Engine preparation.
+```bash
+engine_root="/media/$USER/MMVS_EngineFiles"
+project_root="/media/$USER/MMVS_ProjectFiles_v2"
+engine_version="5.4.4-release"
+
+# Personal Use on Steam Machine
+engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
+project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
+engine_version="5.4.4-release"
+```
+
 ### Get sources from GitHub
-Open console from `/media/[USER]/MMVS_EngineFiles` (Skip if it already exists)
-```git
-git clone git@github.com:EpicGames/UnrealEngine.git
+Use the terminal to download and check out the Unreal Engine sources. Skip this section if the repository already exists.
+```bash
+mkdir -p "$engine_root/UnrealEngine"
+cd "$engine_root/UnrealEngine"
+git init
+git remote add origin git@github.com:EpicGames/UnrealEngine.git
+git fetch origin "$engine_version" --depth 1
+git checkout -b "$engine_version" FETCH_HEAD
 ```
 
-### Prepare Files
-Open console from the `/media/[USER]/MMVS_EngineFiles/UnrealEngine` folder or move to folder `cd UnrealEngine`
-Update local references with the latest changes from the server:
-```git
-git fetch
+### Reset sources from GitHub
+If the source checkout is corrupted or you need to reset it, follow these steps. This removes uncommitted changes, ignored/generated files, and all Git stashes from the Unreal Engine repository.
+```bash
+cd "$engine_root/UnrealEngine"
+git fetch origin "$engine_version" --depth 1
+git checkout -b "$engine_version" FETCH_HEAD
+git clean -fdx
+git reset --hard HEAD
+git stash clear
 ```
 
-Reset all local changes and switch branches:
-```git
-git clean -fdx;
-git reset --hard HEAD;
-git stash clear;
-```
-
-Check is clean with:
-```git
+# Check that the working tree is clean
+```bash
 git status
 ```
 
-List available tags and update:
+To list available tags:
 - Press 'Space' to move to the bottom of the page.
 - Press the 'q' button to exit interactive mode.
-```git
+```bash
 git tag
-git checkout 5.4.4-release
 ```
 
-Prepare Linux
-```
-sudo apt update
-sudo apt install mono-complete
-```
+Before continuing, follow the distro-specific steps in [Prepare System (Linux)](Prepare-System-(Linux)).
 
 Run the setup and project files generation scripts for Unreal Engine:
-```
-./Setup.sh;
-./GenerateProjectFiles.sh ~vscode;
-./Engine/Build/BatchFiles/Linux/SetupToolchain.sh;
+```bash
+cd "$engine_root/UnrealEngine"
+./Setup.sh
+./Engine/Build/BatchFiles/Linux/SetupToolchain.sh
+# Generate the VS Code workspace
+./GenerateProjectFiles.sh -vscode
 ```
 
 ### Set Engine Config
 For disabling git check open `BuildConfiguration.xml`
-```
-nano ./Engine/Saved/UnrealBuildTool/BuildConfiguration.xml
+```bash
+nano "$engine_root/UnrealEngine/Engine/Saved/UnrealBuildTool/BuildConfiguration.xml"
 ```
 
 And replace its content with:
@@ -66,8 +78,8 @@ And replace its content with:
 ```
 
 For setting IDE on Linux open `BaseEngine.ini`
-```
-nano ./Engine/Config/BaseEngine.ini
+```bash
+nano "$engine_root/UnrealEngine/Engine/Config/BaseEngine.ini"
 ```
 
 And include the following:
@@ -77,41 +89,43 @@ PreferredAccessor=VisualStudioCode
 ```
 
 For speeding up Engine Compiling open `BaseEngine.ini`
-```
-nano ./Engine/Config/BaseEngine.ini
+```bash
+nano "$engine_root/UnrealEngine/Engine/Config/BaseEngine.ini"
 ```
 Search for `WorkerProcessPriority` and change it from `-1` to `1`
 
 ### Build Engine
-Use command
-```
-make
+Build the Unreal Editor and shader worker from the engine root directory:
+```bash
+cd "$engine_root/UnrealEngine"
+
+# Build Unreal Engine
+./Engine/Build/BatchFiles/Linux/Build.sh UnrealEditor Linux Development
+./Engine/Build/BatchFiles/Linux/Build.sh ShaderCompileWorker Linux Development
+
+./Engine/Build/BatchFiles/Linux/Build.sh UnrealLightmass Linux Development -verbose
 ```
 OR
 * Open "UE5.code-workspace"
 * Set Launch UnrealEditor (Development)
 * Run Build (Ctrl+F5)
 
-### Build UnrealLightmass
-MMVS use CPU Lightmass.
-```
-./Engine/Build/BatchFiles/Linux/Build.sh UnrealLightmass Linux Development -verbose
-```
+
 
 ## External Engine Plugins
-MMVS use some external plugins.
-The following plugin need to be installed in the engine, not in the project.
+MMVS uses some external plugins.
+The following plugins need to be installed in the engine, not in the project.
 
-Please note: Fab store is not available on Linux... So you need download it on Windows first then copy the files in Linux.
+Please note: The Fab store is not available on Linux, so download the plugins on Windows first and then copy the files to Linux.
 Discussion about Fab on Linux: https://forums.unrealengine.com/t/downloading-3rd-party-plugins-from-fab-in-linux/2086192
 
 ### CesiumForUnreal
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/76c295fe-0dc6-4fd6-8319-e9833be427cd)
-- then copy the folder "CesiumForUnreal_5.4" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
+- Then copy the `CesiumForUnreal_5.4` folder from the Unreal Engine 5.4 installation to `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/`.
 
-Now we will do an hot source edits.
-**Fix crash error report on dedicated server**
-1. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/CesiumForUnreal/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
+Apply the following source edits.
+**Fix the crash error report on a dedicated server**  
+1. Open `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal_5.4/Source/CesiumRuntime/Private/ScreenCreditsWidget.cpp` and replace:
 ```cpp
 UScreenCreditsWidget::UScreenCreditsWidget(
     const FObjectInitializer& ObjectInitializer)
@@ -137,8 +151,8 @@ UScreenCreditsWidget::UScreenCreditsWidget(
 ```
 
 **Add custom bounds for CesiumGltfPrimitiveComponent**
-2. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.h` and add in the class UCesiumGltfPrimitiveComponent
-```h
+2. Open `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal_5.4/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.h` and add this to the `UCesiumGltfPrimitiveComponent` class:
+```cpp
 public:
 	// Bound Custom Offset
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Tag|CesiumOverride")
@@ -155,7 +169,7 @@ public:
 		BoundCustomExtend = CustomExtend;
 	}
 ```
-3. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.cpp` and replace:
+3. Open `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal_5.4/Source/CesiumRuntime/Private/CesiumGltfPrimitiveComponent.cpp` and replace:
 ```cpp
 FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 	const FTransform& LocalToWorld) const {
@@ -179,27 +193,29 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 }
 ```
 
-**Fix dynamic material that loose reference when using LifecycleEventReceiver**
-4. Open `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal/Source/CesiumRuntime/Private/CesiumGltfComponent.cpp` and comment the lines
+**Fix dynamic material references lost when using LifecycleEventReceiver**
+4. Open `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/CesiumForUnreal_5.4/Source/CesiumRuntime/Private/CesiumGltfComponent.cpp` and comment out these lines:
 ```cpp
 //pBaseMaterial = pMaterialForGltfPrimitive->Parent.Get(); // LINE 3205
 //pUserDesignatedMaterialAsDynamic = nullptr; // LINE 3207
 ```
 
-### Assets Cleaner - Project Cleaning Tool
+### Assets Cleaner - Project Cleaning Tool (Optional)
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
-- Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the build from source folder in `/media/[USER]/MMVS_EngineFiles/UnrealEngine/Engine/Plugins/Marketplace`
+- Then copy the `AssetsCleaner` folder from the Unreal Engine 5.4 installation to `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/`.
 
 ### Open Editor
-``` bash
+Open the editor once to compile the base shaders.
+```bash
+cd "$engine_root/UnrealEngine"
 ./Engine/Binaries/Linux/UnrealEditor
 ```
-If Unreal crash in Wayland session, you can try with:
-``` bash
+If Unreal crashes in a Wayland session, try:
+```bash
 SDL_VIDEODRIVER=x11 ./Engine/Binaries/Linux/UnrealEditor
 ```
 
-# More Infos
+# More Information
 https://github.com/EpicGames/UnrealEngine
 https://youtu.be/Pt8oudvCPUA?si=CVZyrb8ixdmLFTGG
 https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/

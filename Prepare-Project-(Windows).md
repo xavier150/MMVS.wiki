@@ -53,6 +53,14 @@ More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-star
     - **Wwise Project**: Keep by default
     - Click "Integrate".
 
+## Update Wwise Soundbank
+- Run Audiokinetic Launcher.
+- Projects -> Open Other -> 'M:\MMVS_ProjectFiles_v2\UnrealProject\MMVS_WwiseProject'
+    This will open Wwise
+- Go in Layout -> Soundbank.
+- "Generate All"
+- Wait for generation to finish, then close Wwise.
+
 ## Patch Wwise for MMVS
 We use a custom version of the Wwise Unreal Engine integration for MMVS, so you need to patch the Wwise plugin after integrate it in the project.
 
@@ -97,16 +105,9 @@ You will then download the custom source from a dedicated repository during the 
 
 Run the script "run_source_engine_update.py"
 ```powershell
+cd "$project_root"
 py $project_root\Tools\SourceEngineUpdate\run_source_engine_update.py
 ```
-
-## Update Wwise Soundbank
-- Run Audiokinetic Launcher.
-- Projects -> Open Other -> 'M:\MMVS_ProjectFiles_v2\UnrealProject\MMVS_WwiseProject'
-    This will open Wwise
-- Go in Layout -> Soundbank.
-- "Generate All"
-- Wait for generation to finish, then close Wwise.
 
 ## Generate Project Files
 Still in PowerShell, run the following command to generate the project files:

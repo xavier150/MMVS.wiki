@@ -1,62 +1,69 @@
-### Install SVN Client
-``` bash
-sudo apt update
-sudo apt install subversion
+### Set Bash Variables
+Open a new terminal for Project preparation.
+```bash
+engine_root="/media/$USER/MMVS_EngineFiles"
+project_root="/media/$USER/MMVS_ProjectFiles_v2"
+
+# Personal Use on Steam Machine
+engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
+project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
 ```
+
+Before checking out the project, follow the distro-specific SVN setup in [Prepare System (Linux)](Prepare-System-(Linux)).
 
 ### Get project sources from SVN
-Open console from `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles` (Skip if it already exists)
-``` bash
-svn checkout svn://nastycore/MacroMicroVRService/branches/dev /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine
+Use the terminal to check out the project sources from SVN. Skip this section if the project directory already exists.
+
+The modding files are not included in the main SVN repository because they are not part of the main project and cannot be shared publicly.
+
+```bash
+mkdir -p "$project_root"
+cd "$project_root"
+distrobox enter mmvs-svn # Only if using distrobox for SVN
+engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles" # Only if using distrobox 
+project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2" # Only if using distrobox 
+
+svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
+svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
 ```
 
-For the modding files the files are not included in the main SVN repo because it not part of the main project and the files can't be shared publicly.
+Or If you using distrobox for SVN, follow the steps below:
+```bash
+mkdir -p "$project_root"
+cd "$project_root"
 
-Still in the console from `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles` run:
-``` bash
-svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Plugins/GameFeatures/MMVS_Add"
+distrobox enter mmvs-svn
+engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
+project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
+
+svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
+svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
+exit
 ```
 
-## Get Wwise
-The Wwise plugin is not included and ignored in the main SVN repo. 
-And the installation on Engine contain issues to I install it on the project side.
 
-- Install Audiokinetic Launcher and run it. https://www.audiokinetic.com/en/download/
-- Wwise -> Install A new Version -> All -> 2024.1 -> 2024.1.8.8898 -> Install (I don't use the latest because I need use a compatible version with Unreal Engine 5.4)
-- Include SDK(C++) files
-- Deployment Platforms: Check Linux, Windows
+## Get Wwise Plugin
+Sadly Wwise Launcher and Wwise it not supported on Linux, so you will need to handle Wwise integration on a Windows machine.
 
-## Get Steam Audio for Wwise (Need to be done before integrate Wwise in Project)
-1. Download the latest version of the Steam Audio Wwise integration: steamaudio_wwise.zip. Extract the contents of this file to any directory of your choosing.
-2. Open the Wwise Launcher.
-3. In the left column, click Plugins, then click the Add from directory button that appears.
-4. In the dialog box that appears, select the wwise subdirectory of the directory you extracted steamaudio_wwise.zip into, then click Select Folder.
-More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-started.html
+1. Follow the following steps in [Prepare-Project-(Windows)](Prepare-Project-(Windows)):
+    
+    - Get Wwise
+    - Get Steam Audio for Wwise (Install Before Integrating Wwise)
+    - Integrate Wwise in Project
+    - Update Wwise Soundbank
+    - Patch Wwise for MMVS
 
-## Integrate Wwise in Project
-- Open the Wwise Launcher.
-- Unreal Engine -> Open Other -> Navigate to MMVS UProject `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/MacroMicroVRService.uproject` -> Select it.
-- Unreal Engine -> Macro Micro VR Service -> Integrate Wwise in Project...  
-    **Integration Version**: All -> 2024.1 -> 2024.1.8.8898.3839  
-    **Unreal Engine Version**: 5.4  
-    **Wwise Project**: Keep: `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/MMVS_WwiseProject/MMVS_WwiseProject.wproj`  
-    Click Integrate.
+2. From windows to linux copy the Wwise plugins and Soundbank folders to Linux:
 
-## Patch Wwise for MMVS
-We use a custom version of the Wwise Unreal Engine integration for MMVS, so you need to patch the Wwise plugin after integrate it in the project.
-
-``` bash
-cd /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/plugins/Wwise
-git init
-git remote add origin https://github.com/xavier150/Wwise-for-MMVS.git
-git fetch origin
-git checkout -f -b mmvs-wwise-2024 origin/mmvs-wwise-2024
-```
+    - [ProjectFolder]/Plugins/Wwise
+    - [ProjectFolder]/Plugins/WwiseNiagara
+    - [ProjectFolder]/Plugins/WwiseSoundEngine
+    - [ProjectFolder]/MMVS_WwiseProject/GeneratedSoundBanks
 
 ## Get Steam Audio Plugin
-1. Download the Steam Audio plugin for Unreal Engine from https://valvesoftware.github.io/steam-audio
-2. Extract "SteamAudio" and "SteamAudioWwise" folders into `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Plugins/`
-3. Open `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Plugins/SteamAudio/SteamAudio.uplugin` and add SteamAudioWwise dependencies for SteamAudio module.
+1. Download v4.8.0 of the Steam Audio plugin for Unreal Engine from the [GitHub release](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.8.0). Download `steamaudio_unreal_x.x.x.zip` and extract its contents.
+2. Copy the `SteamAudio` and `SteamAudioWwise` folders from `steamaudio_unreal/unreal` into `$project_root/UnrealProject/Plugins/`.
+3. In the `Modules` array of `$project_root/UnrealProject/Plugins/SteamAudio/SteamAudio.uplugin`, add `SteamAudioWwise` to the `AdditionalDependencies` for the `SteamAudio` module.
 ```json
     {
       "Name": "SteamAudio",
@@ -67,21 +74,28 @@ git checkout -f -b mmvs-wwise-2024 origin/mmvs-wwise-2024
     }
 ```
 
+  ## Get Kdtree Plugin
+  Download the Kdtree 1.3.0 plugin for Unreal Engine from the [GitHub release](https://github.com/nutti/UEPlugin-Kdtree/releases/tag/v1.3.0). Download `Kdtree_UE5.4.0_free.zip` and extract the `Kdtree` folder into `$project_root/UnrealProject/Plugins/`.
+
+  ## Get VaRest Plugin
+  Install VaRest from Fab in Unreal Engine 5.4 using the [Fab listing](https://www.fab.com/listings/5b751595-fe3e-4e85-b217-9b5496ab6d3f). Copy the `VaRestPlugin` folder from the Windows Unreal Engine 5.4 installation into `$project_root/UnrealProject/Plugins/`.
+
 ### Update Unreal Engine Source Code
-Macro Micro VR Service use a custom source build of Unreal Engine 5.4  
-This script update the source but it the future this step will be removed.  
-You will have to directly download the custom source from a specific repo at the prepare engine step.
+Macro Micro VR Service uses a custom source build of Unreal Engine 5.4.  
+This script updates the source, but this step will be removed in the future.  
+You will then download the custom source from a dedicated repository during the engine preparation step.
 
 Run the script "run_source_engine_update.py"
-``` bash
-python /media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/Other/SourceEngineUpdate/run_source_engine_update.py
+```bash
+cd "$project_root"
+python3 "$project_root/Tools/SourceEngineUpdate/run_source_engine_update.py"
 ```
 
 ### Generate Project Files
 
-Open console from the `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles` folder.
+Open a terminal and run the project files generation command:
 ```bash
-"/media/$USER/macro_micro_vr_service/UnrealEngine/GenerateProjectFiles.sh" -project="/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles/engine/MacroMicroVRService.uproject" -game -engine -vscode
+"$engine_root/UnrealEngine/GenerateProjectFiles.sh" -project="$project_root/UnrealProject/MacroMicroVRService.uproject" -game -engine -vscode
 ```
 
 ### Build Project
@@ -90,7 +104,7 @@ Open console from the `/media/$USER/macro_micro_vr_service/MMVS_ProjectFiles` fo
 * Run Build (Ctrl+F5)
 
 
-# More Infos
+# More Information
 - Build Unreal Engine from source for VS code (Windows / Linux):  
 https://voithos.io/articles/building-unreal-engine-from-source-for-vscode/  
 
