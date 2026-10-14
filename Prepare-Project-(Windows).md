@@ -1,4 +1,4 @@
-### Set PowerShell Variables
+### Set Variables
 Open a new PowerShell window for Project preparation.
 ```powershell
 $engine_root = "M:\MMVS_EngineFiles"
@@ -9,7 +9,7 @@ $project_root = "M:\MMVS_ProjectFiles_v2"
 - Download and install TortoiseSVN from https://tortoisesvn.net/downloads.html. 
 - Include the command-line client tools so `svn` is available in PowerShell.
 
-### Get project sources from SVN
+### Get Project Sources from SVN
 Use PowerShell to check out the project sources from SVN.
 ```powershell
 mkdir -p $project_root

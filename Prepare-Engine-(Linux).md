@@ -1,17 +1,17 @@
-### Set Bash Variables
+### Set Variables
 Open a new terminal for Engine preparation.
 ```bash
+# Ubuntu/Arch Linux
 engine_root="/media/$USER/MMVS_EngineFiles"
 project_root="/media/$USER/MMVS_ProjectFiles_v2"
 engine_version="5.4.4-release"
 
-# Personal Use on Steam Machine
-engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
-project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
-engine_version="5.4.4-release"
+# SteamOS with an external drive: use these paths instead
+# engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
+# project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
 ```
 
-### Get sources from GitHub
+### Get Sources from GitHub
 Use the terminal to download and check out the Unreal Engine sources. Skip this section if the repository already exists.
 ```bash
 mkdir -p "$engine_root/UnrealEngine"
@@ -22,7 +22,7 @@ git fetch origin "$engine_version" --depth 1
 git checkout -b "$engine_version" FETCH_HEAD
 ```
 
-### Reset sources from GitHub
+### Reset Sources from GitHub
 If the source checkout is corrupted or you need to reset it, follow these steps. This removes uncommitted changes, ignored/generated files, and all Git stashes from the Unreal Engine repository.
 ```bash
 cd "$engine_root/UnrealEngine"
@@ -33,7 +33,7 @@ git reset --hard HEAD
 git stash clear
 ```
 
-# Check that the working tree is clean
+Check that the working tree is clean:
 ```bash
 git status
 ```
@@ -47,6 +47,7 @@ git tag
 
 Before continuing, follow the distro-specific steps in [Prepare System (Linux)](Prepare-System-(Linux)).
 
+### Setup and Generate Project Files
 Run the setup and project files generation scripts for Unreal Engine:
 ```bash
 cd "$engine_root/UnrealEngine"
@@ -102,15 +103,13 @@ cd "$engine_root/UnrealEngine"
 # Build Unreal Engine
 ./Engine/Build/BatchFiles/Linux/Build.sh UnrealEditor Linux Development
 ./Engine/Build/BatchFiles/Linux/Build.sh ShaderCompileWorker Linux Development
-
+# Build UnrealLightmass (MMVS uses CPU Lightmass)
 ./Engine/Build/BatchFiles/Linux/Build.sh UnrealLightmass Linux Development -verbose
 ```
 OR
 * Open "UE5.code-workspace"
 * Set Launch UnrealEditor (Development)
 * Run Build (Ctrl+F5)
-
-
 
 ## External Engine Plugins
 MMVS uses some external plugins.
@@ -204,7 +203,7 @@ FBoxSphereBounds UCesiumGltfPrimitiveComponent::CalcBounds(
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
 - Then copy the `AssetsCleaner` folder from the Unreal Engine 5.4 installation to `$engine_root/UnrealEngine/Engine/Plugins/Marketplace/`.
 
-### Open Editor
+### Open Unreal Editor
 Open the editor once to compile the base shaders.
 ```bash
 cd "$engine_root/UnrealEngine"

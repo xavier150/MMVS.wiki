@@ -13,8 +13,9 @@ The following instructions will update with the version progress.
 4. [Prepare Project (Windows)](Prepare-Project-(Windows))
 
 ### Linux
-1. [Prepare Project (Linux)](Prepare-Project-(Linux))
-2. [Prepare Engine (Linux)](Prepare-Engine-(Linux))
+1. [Prepare System (Linux)](Prepare-System-(Linux))
+2. [Prepare Project (Linux)](Prepare-Project-(Linux))
+3. [Prepare Engine (Linux)](Prepare-Engine-(Linux))
 
 # MMVS Modding
 

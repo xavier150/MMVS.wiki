@@ -1,4 +1,4 @@
-### Set PowerShell Variables
+### Set Variables
 Open a new PowerShell window for Engine preparation.
 ```powershell
 $engine_root = "M:\MMVS_EngineFiles"
@@ -6,7 +6,7 @@ $project_root = "M:\MMVS_ProjectFiles_v2"
 $engine_version = "5.4.4-release"
 ```
 
-### Get sources from GitHub
+### Get Sources from GitHub
 Use PowerShell to download and clone the Unreal Engine sources. Skip this section if the repository already exists.
 ```powershell
 # Create engine root directory and navigate into it
@@ -25,7 +25,7 @@ git checkout -b $engine_version FETCH_HEAD
 git status
 ```
 
-### Reset sources from GitHub
+### Reset Sources from GitHub
 If the source checkout is corrupted or you need to reset it, follow these steps. This removes uncommitted changes and ignored/generated files from the Unreal Engine repository.
 
 ```powershell
@@ -93,7 +93,6 @@ cd $engine_root/UnrealEngine
 # Build Unreal Engine
 .\Engine\Build\BatchFiles\Build.bat UnrealEditor Win64 Development -waitmutex
 .\Engine\Build\BatchFiles\Build.bat ShaderCompileWorker Win64 Development -waitmutex
-
 # Build UnrealLightmass (MMVS uses CPU Lightmass)
 .\Engine\Build\BatchFiles\Build.bat UnrealLightmass Win64 Development -verbose
 ```
@@ -106,7 +105,7 @@ You can also build the engine from Visual Studio by following these steps:
 2. Go in Solution/Programs/UnrealLightmass, Right Click -> Build
 
 ## External Engine Plugins
-MMVS use some external plugins.
+MMVS uses some external plugins.
 The following plugins need to be installed in the engine, not in the project.
 
 ### CesiumForUnreal
