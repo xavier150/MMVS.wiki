@@ -31,11 +31,16 @@ Once you have an account, please send me your username or email used on the site
 # Translate on Crowdin
 You can translate texts directly on the Crowdin site.  
 - After logging in, click on the language you want to translate and open the file `MacroMicroVRService.po`.
-- By default, Crowdin does not show the context. Change the Editor View to Comfortable Mode.  
-  ![Crowdin Comfortable Mode](images/translation_apps/translation_app_1.png)
+- By default, Crowdin does not show the context. "Translation" on the right side.
+  ![Crowdin Comfortable Mode](images/translation_apps/translation_button.png)
 
-Editor view example:  
-![Crowdin Editor View](images/translation_apps/translation_app_2.png)
+You can now show the context for each string in Crowdin.  
+The text at the right if "#: " is the context key for the string.
+
+- Copy it and paste in the search section to quickly find all the strings with the same context.
+
+![Crowdin Translation View](images/translation_apps/crowdin_translation_view.png)
+
 
 - After each change, click Save to submit the translation.
 - Then click Approve to add the translation to the file.  
