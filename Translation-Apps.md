@@ -31,8 +31,9 @@ Once you have an account, please send me your username or email used on the site
 # Translate on Crowdin
 You can translate texts directly on the Crowdin site.  
 - After logging in, click on the language you want to translate and open the file `MacroMicroVRService.po`.
-- By default, Crowdin does not show the context. "Translation" on the right side.
-  ![Crowdin Comfortable Mode](images/translation_apps/translation_button.png)
+- By default, Crowdin does not show the context. "Translation" on the right side.  
+
+![Crowdin Comfortable Mode](images/translation_apps/translation_button.png)
 
 You can now show the context for each string in Crowdin.  
 The text at the right if "#: " is the context key for the string.
@@ -44,9 +45,12 @@ The text at the right if "#: " is the context key for the string.
 
 - After each change, click Save to submit the translation.
 - Then click Approve to add the translation to the file.  
-  ![Crowdin Approve Translation](images/translation_apps/translation_app_3.png)
+
+![Crowdin Approve Translation](images/translation_apps/translation_app_3.png)
+
 - You can find all submitted translations below and approve the correct one.  
-  ![Crowdin Suggestions](images/translation_apps/translation_app_4.png)
+
+![Crowdin Suggestions](images/translation_apps/translation_app_4.png)
 
 # Translating on Poedit
 You can also translate texts using Poedit on your computer.  (Not recommended for the moment)
@@ -56,7 +60,8 @@ You can also translate texts using Poedit on your computer.  (Not recommended fo
 - Go to `Accounts` and add a new Crowdin account if it’s not already set up.
 - Return to the welcome page and click `Translate cloud project`.
 - Select `MMVS` as the project, choose the language you’re translating, and open the file `MacroMicroVRService.po`, then click OK.  
-  ![Poedit Project Selection](images/translation_apps/translation_app_5.png)
+
+![Poedit Project Selection](images/translation_apps/translation_app_5.png)
 
 Editor view example:  
 ![Poedit Editor View](images/translation_apps/translation_app_6.png)
@@ -64,7 +69,3 @@ Editor view example:
 - After each change, click Save to submit the translation.
 
 Unfortunately, in Poedit, it’s not possible to approve a translation, so you will continue to see the current approved text after resyncing.  
-- To approve a suggestion, connect to [Crowdin.com](https://crowdin.com).
-- Click on the language you’re translating and open the file `MacroMicroVRService.po`.
-- Change the Editor View to Comfortable Mode.  
-  ![Crowdin Comfortable Mode Second Instance](images/translation_apps/translation_app_1.png)
