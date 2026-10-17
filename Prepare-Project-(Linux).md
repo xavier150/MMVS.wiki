@@ -6,8 +6,8 @@ engine_root="/media/$USER/MMVS_EngineFiles"
 project_root="/media/$USER/MMVS_ProjectFiles_v2"
 
 # SteamOS with an external drive: use these paths instead
-# engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
-# project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
+# engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles"
+# project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
 ```
 
 ### Install SVN Client
@@ -31,7 +31,7 @@ distrobox enter mmvs-dev
 ```
 Then, inside the container, set the project path and check out both repositories:
 ```bash
-project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
+project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
 mkdir -p "$project_root"
 cd "$project_root"
 

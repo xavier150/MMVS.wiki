@@ -7,8 +7,8 @@ project_root="/media/$USER/MMVS_ProjectFiles_v2"
 engine_version="5.4.4-release"
 
 # SteamOS with an external drive: use these paths instead
-# engine_root="/run/media/$USER/steam_machine_external/MMVS_EngineFiles"
-# project_root="/run/media/$USER/steam_machine_external/MMVS_ProjectFiles_v2"
+# engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles"
+# project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
 ```
 
 ### Get Sources from GitHub
