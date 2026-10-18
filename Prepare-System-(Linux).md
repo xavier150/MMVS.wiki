@@ -106,6 +106,39 @@ sudo pacman -S mono
 ### SteamOS
 Avoid installing Mono in the SteamOS host just for Unreal Engine setup. Mono installed in the `mmvs-dev` container is available only inside that container; it will not satisfy a dependency of Unreal Engine scripts run on the SteamOS host. If a specific tool requires Mono, use an Ubuntu container to run that tool as well.
 
+### Add Swap File for Extra Memory
+
+I do this only on Steam Machine to avoid Unreal Engine getting killed due to insufficient memory.  
+This creates a 16 GB swap file at `/home/swap-extra`.
+
+1. Create the swap file
+```bash
+# Create a 16 GB swap file at /home/swap-extra
+sudo dd if=/dev/zero of=/home/swap-extra bs=1M count=16384 conv=excl status=progress
+
+# Set permissions and enable the swap file
+sudo chmod 600 /home/swap-extra
+sudo mkswap /home/swap-extra
+sudo swapon /home/swap-extra
+
+# Verify that the swap file is active
+swapon --show
+free -h
+```
+
+2. Edit /etc/fstab to make the swap file permanent
+```bash
+code /etc/fstab
+```
+
+3. Add the following line at the end of the file:
+`/home/swap-extra none swap defaults,nofail 0 0`
+
+4. Save and close the file and check:
+```bash
+sudo findmnt --verify --verbose
+```
+
 # More Information
 - [Unreal Engine 5.4 Linux Development Requirements](https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine?application_version=5.4)
 - [Distrobox Steam Deck Guide](https://distrobox.it/posts/steamdeck_guide/)
