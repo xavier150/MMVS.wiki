@@ -22,6 +22,12 @@ The modding files are not included in the main SVN repository because they are n
 mkdir -p "$project_root"
 cd "$project_root"
 svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
+```
+
+The modding files are not included in the main SVN repository because they are not part of the main project and cannot be shared publicly.
+
+Still in the console after checking out the main project:
+```bash
 svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
 ```
 
@@ -59,36 +65,52 @@ Wwise Launcher and Wwise are not supported on Linux, so handle Wwise integration
     - [ProjectFolder]/Plugins/WwiseSoundEngine
     - [ProjectFolder]/MMVS_WwiseProject/GeneratedSoundBanks
 
-## Get Steam Audio Plugin
-1. Download v4.8.0 of the Steam Audio plugin for Unreal Engine from the [GitHub release](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.8.0). Download `steamaudio_unreal_x.x.x.zip` and extract its contents.
-2. Copy the `SteamAudio` and `SteamAudioWwise` folders from `steamaudio_unreal/unreal` into `$project_root/UnrealProject/Plugins/`.
-3. In the `Modules` array of `$project_root/UnrealProject/Plugins/SteamAudio/SteamAudio.uplugin`, add `SteamAudioWwise` to the `AdditionalDependencies` for the `SteamAudio` module.
-```json
-    {
-      "Name": "SteamAudio",
-      "Type": "Runtime",
-      "LoadingPhase": "Default",
-      "WhitelistPlatforms": [ "Win64", "Linux", "Mac", "Android", "IOS" ],
-      "AdditionalDependencies": [ "SteamAudioWwise" ]
-    }
+## Get Cesium Plugin for MMVS
+MMVS uses a custom Cesium plugin fork for MMVS.
+
+```bash
+cd "$project_root/UnrealProject/Plugins"
+
+# Directly download the branch mmvs_dev into the "CesiumForUnreal" folder
+git clone --branch mmvs_dev --depth 1 git@github.com:xavier150/cesium-unreal-for-MMVS.git CesiumForUnreal
 ```
 
 ## Get Kdtree Plugin
-Download the Kdtree 1.3.0 plugin for Unreal Engine from the [GitHub release](https://github.com/nutti/UEPlugin-Kdtree/releases/tag/v1.3.0). Download `Kdtree_UE5.4.0_free.zip` and extract the `Kdtree` folder into `$project_root/UnrealProject/Plugins/`.
+MMVS use the Kdtree 1.7.0 plugin for Unreal Engine.
+
+```bash
+cd "$project_root/UnrealProject/Plugins"
+# 1. Create a temporary folder to clone the minimal structure
+git clone --filter=blob:none --no-checkout --branch release/v1.7 git@github.com:nutti/UEPlugin-Kdtree.git temp_kdtree
+cd temp_kdtree
+
+# 2. Enable sparse-checkout mode and target only the Kdtree folder
+git sparse-checkout init --cone
+git sparse-checkout set Kdtree
+
+# 3. Download/extract the files from the branch
+git checkout release/v1.7
+
+# 4. Move the Kdtree folder to the final location and clean up everything
+mv "Kdtree" "../Kdtree"
+cd ..
+rm -rf "temp_kdtree"
+```
+
 
 ## Get VaRest Plugin
-Install VaRest from Fab in Unreal Engine 5.4 using the [Fab listing](https://www.fab.com/listings/5b751595-fe3e-4e85-b217-9b5496ab6d3f). Copy the `VaRestPlugin` folder from the Windows Unreal Engine 5.4 installation into `$project_root/UnrealProject/Plugins/`.
+MMVS use the VaRest plugin for Unreal Engine.
 
-## Update Unreal Engine Source Code
-Macro Micro VR Service uses a custom source build of Unreal Engine 5.4.  
-This script updates the source, but this step will be removed in the future.  
-You will then download the custom source from a dedicated repository during the engine preparation step.
-
-Run the script "run_source_engine_update.py"
 ```bash
-cd "$project_root"
-python3 "$project_root/Tools/SourceEngineUpdate/run_source_engine_update.py"
+cd "$project_root/UnrealProject/Plugins"
+
+# Directly download the tag v1.2.0 into the "VaRest" folder
+git clone --branch v1.2.0 --depth 1 git@github.com:vengaunt/VaRest.git VaRest
 ```
+
+### Get Assets Cleaner Plugin (Optional)
+- Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
+- Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `M:\MMVS_EngineFiles_v2\Engine\Plugins\Marketplace`
 
 ## Generate Project Files
 
