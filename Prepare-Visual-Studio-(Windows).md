@@ -17,7 +17,7 @@ Install Visual Studio Installer and then use it to install Visual Studio Communi
 2. In **Installation Details** -> **Game development with C++**, enable the following options:
     - C++ profiling tools
     - C++ AddressSanitizer
-    - Windows 10 and 11 SDK
+    - Windows 11 SDKs
     - Unreal Engine installer
     - Unreal Engine Test Adapter
 

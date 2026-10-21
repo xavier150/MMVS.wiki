@@ -65,14 +65,36 @@ Wwise Launcher and Wwise are not supported on Linux, so handle Wwise integration
     - [ProjectFolder]/Plugins/WwiseSoundEngine
     - [ProjectFolder]/MMVS_WwiseProject/GeneratedSoundBanks
 
-## Get Cesium Plugin for MMVS
+## Get Cesium Plugin for MMVS and Build It
 MMVS uses a custom Cesium plugin fork for MMVS.
+
+- In the terminal, follow the next steps to get the Cesium plugin for MMVS:
 
 ```bash
 cd "$project_root/UnrealProject/Plugins"
 
-# Directly download the branch mmvs_dev into the "CesiumForUnreal" folder
-git clone --branch mmvs_dev --depth 1 git@github.com:xavier150/cesium-unreal-for-MMVS.git CesiumForUnreal
+# 1. Directly download the branch mmvs_dev into the "CesiumForUnreal" folder
+git clone --branch mmvs_dev git@github.com:xavier150/cesium-unreal-for-MMVS.git CesiumForUnreal
+cd CesiumForUnreal
+
+# 2. Fix submodule URL because we using a custom fork, then update submodules
+git submodule set-url extern/cesium-native https://github.com/CesiumGS/cesium-native.git
+git submodule sync --recursive
+git submodule update --init --recursive
+
+# 3. Prepare Build
+cd "$project_root/UnrealProject/Plugins/CesiumForUnreal/extern"
+export UNREAL_ENGINE_ROOT="/path/to/UnrealEngine"
+if [ -d "build" ]; then rm -rf "build"; fi # Clean up previous build if exists
+
+# 4. Configure + install Release
+cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE="unreal-linux-toolchain.cmake" -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_BUILD_TYPE=Release
+cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE="unreal-linux-toolchain.cmake" -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_BUILD_TYPE=Debug
+cmake --build build --target install -j$(nproc)
+
+# 5. Check if the build produced the expected files
+test -d "$project_root/UnrealProject/Plugins/CesiumForUnreal/Source/ThirdParty/include"
+test -d "$project_root/UnrealProject/Plugins/CesiumForUnreal/Source/ThirdParty/lib/Linux-AMD64-Release"
 ```
 
 ## Get Kdtree Plugin
@@ -101,12 +123,23 @@ rm -rf "temp_kdtree"
 ## Get VaRest Plugin
 MMVS use the VaRest plugin for Unreal Engine.
 
+- Install VaRest following the next commands:
 ```bash
 cd "$project_root/UnrealProject/Plugins"
 
 # Directly download the tag v1.2.0 into the "VaRest" folder
 git clone --branch v1.2.0 --depth 1 git@github.com:vengaunt/VaRest.git VaRest
 ```
+
+VaRest plugin repository still use "Oculus" in PlatformAllowList for VaRest and VaRestEditor. You need to remove it because it is deprecated.
+
+- Open VaRest.uplugin
+```bash
+code $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
+```
+- And remove "Oculus" lines from the "PlatformAllowList" array for both VaRest and VaRestEditor.
+
+![Oculus lines to remove](images/prepare_project/varest_oculus_lines_to_remove.png)
 
 ### Get Assets Cleaner Plugin (Optional)
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
