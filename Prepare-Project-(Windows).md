@@ -30,21 +30,10 @@ The engine-side installation has issues, so I install it in the project instead.
 
 1. Install Audiokinetic Launcher and run it. https://www.audiokinetic.com/en/download/
 2. In the left column, click Wwise
-3. In "Install A new Version" Section: All -> 2025.1 -> 2025.1.11.9262 -> Install
+3. In "Install A new Version" Section: All -> 2026.1 -> 2025.1.12.9287 -> Install
 4. A panel opens. Check **SDK(C++)**
 5. Deployment Platforms: Check **Linux**, **Windows**
 6. Click "Next" and "Install"
-
-### Get Steam Audio for Wwise (Install Before Integrating Wwise)
-1. Download the v4.8.1 of the Steam Audio Wwise integration.  
-    - In [GitHub v4.8.1](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.8.1), Releases, steamaudio_wwise_4.8.1.zip
-    - Extract the contents of this file to any directory of your choosing.
-2. Open the Wwise Launcher.
-3. In the left column, click Plugins, then click the "Add from directory" button that appears.
-4. In the dialog box that appears, select the "wwise" subdirectory of the directory you extracted steamaudio_wwise_4.8.1.zip into, then click "Select Folder".
-5. Click "Modify" to complete the installation.
-
-More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-started.html
 
 ### Integrate Wwise in MMVS Project
 - Open the Wwise Launcher.
@@ -52,7 +41,7 @@ More details: https://valvesoftware.github.io/steam-audio/doc/wwise/getting-star
     In "Recent Unreal Engine Projects", "MacroMicroVRService" should appear. 
 - Click "Integrate Wwise in Project..." for MacroMicroVRService.
     Now, set the following options:
-    - **Integration Version**: All -> 2025.1 -> 2025.1.11.9262.4509
+    - **Integration Version**: All -> 2025.1 -> 2025.1.12.9284.4547
     - **Unreal Engine Version**: 5.8  
     - **Wwise Project**: Keep by default
     - Click "Integrate".

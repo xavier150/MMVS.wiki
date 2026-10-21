@@ -3,6 +3,7 @@ Open a new PowerShell window for Engine preparation.
 ```powershell
 $engine_root = "M:\MMVS_EngineFiles_v2"
 $project_root = "M:\MMVS_ProjectFiles_v2"
+$dev_branch = "mmvs_dev" # The development branch for MMVS updates.
 ```
 
 ### Get Sources from GitHub
@@ -15,10 +16,8 @@ mkdir -p $engine_root
 cd $engine_root
 
 # Initialize Git and clone the repository
-git init
-git remote add origin git@github.com:xavier150/UnrealEngine_MMVSBuild.git
-git fetch origin mmvs_dev --depth 1
-git checkout -b mmvs_dev FETCH_HEAD
+git clone --depth 1 --branch $dev_branch git@github.com:xavier150/UnrealEngine_MMVSBuild.git "$engine_root"
+git remote add upstream git@github.com:EpicGames/UnrealEngine.git
 
 # Check that the working tree is clean
 git status
@@ -29,9 +28,9 @@ If the source checkout is corrupted or you need to reset it, follow these steps.
 
 ```powershell
 # Update local references with the latest changes from the server
-cd $engine_root/UnrealEngine
-git fetch origin mmvs_dev --depth 1
-git checkout -b mmvs_dev FETCH_HEAD
+cd $engine_root
+git fetch origin $dev_branch --depth 1
+git checkout -b $dev_branch FETCH_HEAD
 
 # Reset all local changes and switch branches
 git clean -fdx

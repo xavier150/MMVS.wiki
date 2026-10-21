@@ -4,6 +4,7 @@ Open a new terminal for Engine preparation.
 # Ubuntu/Arch Linux
 engine_root="/media/$USER/MMVS_EngineFiles_v2"
 project_root="/media/$USER/MMVS_ProjectFiles_v2"
+dev_branch="mmvs_dev" # The development branch for MMVS updates.
 
 # SteamOS with an external drive: use these paths instead
 # engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles_v2"
@@ -20,10 +21,8 @@ mkdir -p "$engine_root"
 cd "$engine_root"
 
 # Initialize Git and clone the repository
-git init
-git remote add origin git@github.com:xavier150/UnrealEngine_MMVSBuild.git
-git fetch origin mmvs_dev --depth 1
-git checkout -b mmvs_dev FETCH_HEAD
+git clone --depth 1 --branch "$dev_branch" git@github.com:xavier150/UnrealEngine_MMVSBuild.git "$engine_root"
+git remote add upstream git@github.com:EpicGames/UnrealEngine.git
 
 # Check that the working tree is clean
 git status
@@ -35,8 +34,8 @@ If the source checkout is corrupted or you need to reset it, follow these steps.
 ```bash
 # Update local references with the latest changes from the server
 cd "$engine_root"
-git fetch origin mmvs_dev --depth 1
-git checkout -b mmvs_dev FETCH_HEAD
+git fetch origin $dev_branch --depth 1
+git checkout -b $dev_branch FETCH_HEAD
 
 # Reset all local changes and switch branches
 git clean -fdx
