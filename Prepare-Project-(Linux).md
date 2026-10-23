@@ -66,11 +66,13 @@ Run the following commands in a Bash terminal. On SteamOS, run them on the host.
 ```bash
 cd "$project_root/UnrealProject/Plugins"
 
-# Download and extract the Cesium plugin in the MMVS project
+# Define Cesium plugin download parameters
 Cesium_GitTag="v2.30.0"
 Cesium_ZipFileName="CesiumForUnreal-58-v2.30.0.zip"
 Cesium_zipPath="${TMPDIR:-/tmp}/$Cesium_ZipFileName"
 Cesium_extractPath="$project_root/UnrealProject/Plugins"
+
+# Download and extract the Cesium plugin in the MMVS project
 curl -L --fail --output "$Cesium_zipPath" \\
     "https://github.com/CesiumGS/cesium-unreal/releases/download/$Cesium_GitTag/$Cesium_ZipFileName"
 unzip -o "$Cesium_zipPath" -d "$Cesium_extractPath"
@@ -79,11 +81,18 @@ rm "$Cesium_zipPath"
 
 2. Apply the MMVS patch to the Cesium plugin
 ```bash
+# Clone the custom Cesium plugin fork for MMVS
 cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
 git init
 git remote add origin git@github.com:xavier150/cesium-unreal-for-MMVS.git
 git fetch origin
 git checkout -f -b mmvs_dev origin/mmvs_dev
+
+# Update the engine version to use Unreal Engine 5.8
+cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
+plugin="$project_root/UnrealProject/Plugins/CesiumForUnreal/CesiumForUnreal.uplugin"
+
+sed -i 's/^[[:space:]]*"EngineVersion":.*/\t"EngineVersion": "5.8.0",/' "$plugin"
 
 # Fix the submodule URL for the custom fork, then update the submodules
 git submodule set-url extern/cesium-native https://github.com/CesiumGS/cesium-native.git

@@ -128,11 +128,17 @@ Expand-Archive -Path $Cesium_zipPath -DestinationPath $Cesium_extractPath -Force
 
 2. Apply the MMVS patch to the Cesium plugin
 ```powershell
+# Clone the custom Cesium plugin fork for MMVS
 cd $project_root/UnrealProject/Plugins/CesiumForUnreal
 git init
 git remote add origin git@github.com:xavier150/cesium-unreal-for-MMVS.git
 git fetch origin
 git checkout -f -b mmvs_dev origin/mmvs_dev
+
+# Update the engine version to use Unreal Engine 5.8
+cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
+$plugin = "$project_root/UnrealProject/Plugins/CesiumForUnreal/CesiumForUnreal.uplugin"
+(Get-Content $plugin) -replace '^\s*"EngineVersion":.*', "`t`"EngineVersion`": `"5.8.0`"," | Set-Content $plugin -Encoding utf8
 
 # Fix the submodule URL for the custom fork, then update the submodules
 git submodule set-url extern/cesium-native https://github.com/CesiumGS/cesium-native.git
