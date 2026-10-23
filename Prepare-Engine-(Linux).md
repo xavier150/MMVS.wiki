@@ -1,15 +1,19 @@
 ### Set Variables
-Open a new terminal for Engine preparation.
+Open a new terminal for Engine preparation. Use the block that matches your system.
 ```bash
 # Ubuntu/Arch Linux
 engine_root="/media/$USER/MMVS_EngineFiles_v2"
 project_root="/media/$USER/MMVS_ProjectFiles_v2"
 dev_branch="mmvs_dev" # The development branch for MMVS updates.
-
-# SteamOS with an external drive: use these paths instead
-# engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles_v2"
-# project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
 ```
+```bash
+# SteamOS with an external drive
+engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles_v2"
+project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
+dev_branch="mmvs_dev" # The development branch for MMVS updates.
+```
+
+On SteamOS, run all the commands on this page directly on the host. The engine does not need the `mmvs-dev` container.
 
 ### Get Sources from GitHub
 Since v0.4.8 MMVS uses a custom build of Unreal Engine.  

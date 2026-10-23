@@ -6,12 +6,17 @@ This page covers Linux system preparation for the Unreal Engine and project setu
 To create a Distrobox container for SteamOS, run the following commands from the host terminal:
 ```bash
 distrobox create --name mmvs-dev --image ubuntu:22.04
-cat /etc/os-release
-exit
+distrobox enter mmvs-dev -- cat /etc/os-release
 ```
 
+The container shares your home folder and the removable drives under `/run/media`, so the same paths work on the host and in the container.
 
-To use the container later, run `distrobox enter mmvs-dev` and launch Visual Studio Code from inside it.
+You can run a single command in the container without entering it. The command starts in the current host folder, and host variables are expanded before they are sent:
+```bash
+distrobox enter mmvs-dev -- cmake --version
+```
+
+To open an interactive shell in the container instead, run `distrobox enter mmvs-dev`, then `exit` when you are done.
 
 ## Install Visual Studio Code
 
@@ -76,15 +81,34 @@ sudo pacman -S subversion
 ```
 
 ### SteamOS
-Use Distrobox to install Subversion in an Ubuntu container instead of modifying the SteamOS system partition. Create the container once, then enter it to install Subversion:
+Use Distrobox to install Subversion in the `mmvs-dev` container instead of modifying the read-only SteamOS system partition:
 ```bash
-distrobox enter mmvs-dev
-sudo apt update
-sudo apt install subversion
-exit
+distrobox enter mmvs-dev -- sudo apt update
+distrobox enter mmvs-dev -- sudo apt install subversion
 ```
 
-To use the container later, run `distrobox enter mmvs-dev` and execute the `svn checkout` commands from inside it. Distrobox gives the container access to the host's removable storage. Unreal Engine builds run directly on the SteamOS host using `Build.sh`, as described in [Prepare Engine (Linux)].
+Run the `svn` commands through the container, as shown in [Prepare Project (Linux)](Prepare-Project-(Linux)). Unreal Engine builds run directly on the SteamOS host using `Build.sh`, as described in [Prepare Engine (Linux)](Prepare-Engine-(Linux)).
+
+## Install Build Tools for Cesium
+The Cesium plugin is built with CMake and vcpkg. Unreal Engine provides the Clang compiler, so do not install a system compiler for this step.
+
+### Ubuntu/Debian
+```bash
+sudo apt update
+sudo apt install cmake make pkg-config curl zip unzip tar
+```
+
+### Arch Linux
+```bash
+sudo pacman -S cmake make pkgconf curl zip unzip tar
+```
+
+### SteamOS
+SteamOS does not include CMake, so install the tools in the `mmvs-dev` container:
+```bash
+distrobox enter mmvs-dev -- sudo apt update
+distrobox enter mmvs-dev -- sudo apt install cmake make pkg-config curl zip unzip tar
+```
 
 ## Prepare Unreal Engine Tools
 
@@ -104,7 +128,7 @@ sudo pacman -S mono
 ```
 
 ### SteamOS
-Avoid installing Mono in the SteamOS host just for Unreal Engine setup. Mono installed in the `mmvs-dev` container is available only inside that container; it will not satisfy a dependency of Unreal Engine scripts run on the SteamOS host. If a specific tool requires Mono, use an Ubuntu container to run that tool as well.
+Avoid installing Mono in the SteamOS host just for Unreal Engine setup. Mono installed in the `mmvs-dev` container is available only inside that container. It will not satisfy a dependency of Unreal Engine scripts that run on the SteamOS host. If a specific tool requires Mono, run that tool in the container as well.
 
 ### Add Swap File for Extra Memory
 

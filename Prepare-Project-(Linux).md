@@ -1,49 +1,40 @@
 ### Set Variables
-Open a new terminal for Project preparation.
+Open a new terminal for Project preparation. Use the block that matches your system.
 ```bash
 # Ubuntu/Arch Linux
-engine_root="/media/$USER/MMVS_EngineFiles"
+engine_root="/media/$USER/MMVS_EngineFiles_v2"
 project_root="/media/$USER/MMVS_ProjectFiles_v2"
-
-# SteamOS with an external drive: use these paths instead
-# engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles"
-# project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
 ```
+```bash
+# SteamOS with an external drive
+engine_root="/run/media/$USER/MMVS_Linux/MMVS_EngineFiles_v2"
+project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
+```
+
+On SteamOS, run all the commands on this page from the host terminal. Only the commands prefixed with `distrobox enter mmvs-dev --` run in the container. See [Prepare System (Linux)](Prepare-System-(Linux)).
 
 ### Install SVN Client
 Before checking out the project, follow the distro-specific SVN setup in [Prepare System (Linux)](Prepare-System-(Linux)).
 
 ### Get Project Sources from SVN
-For Ubuntu/Debian and Arch Linux, check out both repositories from a terminal with `svn` installed. Skip this step if the project directory already exists.
+Skip this step if the project directory already exists.
 
 The modding files are not included in the main SVN repository because they are not part of the main project and cannot be shared publicly.
 
+For Ubuntu/Debian and Arch Linux:
 ```bash
 mkdir -p "$project_root"
 cd "$project_root"
 svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
-```
-
-The modding files are not included in the main SVN repository because they are not part of the main project and cannot be shared publicly.
-
-Still in the console after checking out the main project:
-```bash
 svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
 ```
 
-For SteamOS, enter the SVN container from the host terminal:
+For SteamOS, run `svn` through the container:
 ```bash
-distrobox enter mmvs-dev
-```
-Then, inside the container, set the project path and check out both repositories:
-```bash
-project_root="/run/media/$USER/MMVS_Linux/MMVS_ProjectFiles_v2"
 mkdir -p "$project_root"
 cd "$project_root"
-
-svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
-svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
-exit
+distrobox enter mmvs-dev -- svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
+distrobox enter mmvs-dev -- svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
 ```
 
 
@@ -61,40 +52,49 @@ Wwise Launcher and Wwise are not supported on Linux, so handle Wwise integration
 2. Copy the Wwise plugins and soundbank folders from Windows to Linux:
 
     - [ProjectFolder]/Plugins/Wwise
+    - [ProjectFolder]/Plugins/WwiseMotionOpenXRHelpers
     - [ProjectFolder]/Plugins/WwiseNiagara
     - [ProjectFolder]/Plugins/WwiseSoundEngine
     - [ProjectFolder]/MMVS_WwiseProject/GeneratedSoundBanks
 
-## Get Cesium Plugin for MMVS and Build It
+## Get Cesium Plugin and Patch it for MMVS
 MMVS uses a custom Cesium plugin fork for MMVS.
 
-- In the terminal, follow the next steps to get the Cesium plugin for MMVS:
+Run the following commands in a Bash terminal. On SteamOS, run them on the host.
 
+1. Download the prebuilt Cesium plugin v2.30.0 for Unreal Engine 5.8
 ```bash
 cd "$project_root/UnrealProject/Plugins"
 
-# 1. Directly download the branch mmvs_dev into the "CesiumForUnreal" folder
-git clone --branch mmvs_dev git@github.com:xavier150/cesium-unreal-for-MMVS.git CesiumForUnreal
-cd CesiumForUnreal
+# Download and extract the Cesium plugin in the MMVS project
+Cesium_GitTag="v2.30.0"
+Cesium_ZipFileName="CesiumForUnreal-58-v2.30.0.zip"
+Cesium_zipPath="${TMPDIR:-/tmp}/$Cesium_ZipFileName"
+Cesium_extractPath="$project_root/UnrealProject/Plugins"
+curl -L --fail --output "$Cesium_zipPath" \\
+    "https://github.com/CesiumGS/cesium-unreal/releases/download/$Cesium_GitTag/$Cesium_ZipFileName"
+unzip -o "$Cesium_zipPath" -d "$Cesium_extractPath"
+rm "$Cesium_zipPath"
+```
 
-# 2. Fix submodule URL because we using a custom fork, then update submodules
+2. Apply the MMVS patch to the Cesium plugin
+```bash
+cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
+git init
+git remote add origin git@github.com:xavier150/cesium-unreal-for-MMVS.git
+git fetch origin
+git checkout -f -b mmvs_dev origin/mmvs_dev
+
+# Fix the submodule URL for the custom fork, then update the submodules
 git submodule set-url extern/cesium-native https://github.com/CesiumGS/cesium-native.git
 git submodule sync --recursive
 git submodule update --init --recursive
+```
 
-# 3. Prepare Build
-cd "$project_root/UnrealProject/Plugins/CesiumForUnreal/extern"
-export UNREAL_ENGINE_ROOT="/path/to/UnrealEngine"
-if [ -d "build" ]; then rm -rf "build"; fi # Clean up previous build if exists
-
-# 4. Configure + install Release
-cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE="unreal-linux-toolchain.cmake" -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_BUILD_TYPE=Release
-cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE="unreal-linux-toolchain.cmake" -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_BUILD_TYPE=Debug
-cmake --build build --target install -j$(nproc)
-
-# 5. Check if the build produced the expected files
-test -d "$project_root/UnrealProject/Plugins/CesiumForUnreal/Source/ThirdParty/include"
-test -d "$project_root/UnrealProject/Plugins/CesiumForUnreal/Source/ThirdParty/lib/Linux-AMD64-Release"
+3. Remove the prebuilt folders so Unreal Engine rebuilds the plugin
+```bash
+cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
+rm -rf Binaries Intermediate
 ```
 
 ## Get Kdtree Plugin
@@ -149,7 +149,7 @@ code $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
 
 Open a terminal and run the project files generation command:
 ```bash
-"$engine_root/UnrealEngine/GenerateProjectFiles.sh" -project="$project_root/UnrealProject/MacroMicroVRService.uproject" -game -engine -vscode
+"$engine_root/GenerateProjectFiles.sh" -project="$project_root/UnrealProject/MacroMicroVRService.uproject" -game -engine -vscode
 ```
 
 ### Build Project

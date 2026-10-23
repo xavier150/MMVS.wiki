@@ -1,27 +1,61 @@
 Since v0.4.8 MMVS uses Unreal Engine 5.8.
 So the previous Visual Studio issues with Unreal Engine 5.4 are gone. Check the previous wiki revision for more details.
 
-## Set Up Visual Studio for Unreal Engine 5.8
-For Unreal Engine 5.8.3 on Windows, you need Visual Studio Community 2026 (version 18.0) or later.
-[Version Compatibility](https://dev.epicgames.com/documentation/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)
+## Set Up Visual Studio
+For Unreal Engine 5.8.4 on Windows, work with Visual Studio 2022 or 2026.
+[Doc](https://dev.epicgames.com/documentation/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)  
+But Cesium for Unreal need to use Visual Studio 2022. [Doc](https://cesium.com/learn/cesium-unreal/ref-doc/developer-setup-windows.html)  
+So we will use Visual Studio 2022.
 
-### Visual Studio Community 2026
-Install Visual Studio Installer and then use it to install Visual Studio Community 2026.
+<!--
+### Visual Studio Community 2022
+You can't install Visual Studio 2022 from the launcher.
+1. Got here [Visual Studio 2022 Release History](https://learn.microsoft.com/fr-fr/visualstudio/releases/2022/release-history) 
+2. Download and install Visual Studio Community 2022 (17.14).
 
-1. At installation, select the following workloads:
+3. At installation, select the following workloads:
     - .NET Multi-platform App UI development
     - .NET desktop development
     - Desktop development with C++
     - Game development with C++
 
-2. In **Installation Details** -> **Game development with C++**, enable the following options:
+4. In **Installation Details** -> **Game development with C++**, enable the following options:
+    - C++ profiling tools
+    - C++ AddressSanitizer
+    - Windows 10 and 11 SDKs
+    - Unreal Engine installer
+    - Unreal Engine Test Adapter
+
+![Visual Studio Installer](images/prepare_visual_studio_windows/visual_studio_installer_vs2022.png)
+
+5. In **Language packs**, select English and deselect all other languages to avoid Visual Studio issues.
+6. Click **Install** in the lower-right corner.
+7. You may get a popup about outdate Win 10 SDK. Ignore it click continue.
+-->
+
+### Visual Studio Community 2026
+1. Install Visual Studio Community 2026 from the launcher.
+
+2. At installation, select the following workloads:
+    - .NET Multi-platform App UI development
+    - .NET desktop development
+    - Desktop development with C++
+    - Game development with C++
+
+3. In **Installation Details** -> **Game development with C++**, enable the following options:
     - C++ profiling tools
     - C++ AddressSanitizer
     - Windows 11 SDKs
     - Unreal Engine installer
     - Unreal Engine Test Adapter
 
-![Visual Studio Installer](images/prepare_visual_studio_windows/ue5_8/visual_studio_installer_ue5_8.png)
+![Visual Studio Installer](images/prepare_visual_studio_windows/visual_studio_installer_vs2026.png)
+
+4. In **Individual components**, Check the following options:
+    - MSCV Build Tools v14.50 for ARM64/ARM64EC
+    - MSCV Build Tools v14.50 for x64/x86
+
+![Visual Studio Installer Individual Components](images/prepare_visual_studio_windows/visual_studio_installer_individual_components_vs2026.png)
 
 4. In **Language packs**, select English and deselect all other languages to avoid Visual Studio issues.
 5. Click **Install** in the lower-right corner.

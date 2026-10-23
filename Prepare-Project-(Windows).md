@@ -64,7 +64,7 @@ git remote add origin git@github.com:xavier150/Wwise-for-MMVS.git
 git fetch origin
 git checkout -f -b mmvs_dev origin/mmvs_dev
 ```
-
+<!-- OLD Using Build with VS 2022
 ## Get Cesium Plugin for MMVS and Build It
 MMVS uses a custom Cesium plugin fork for MMVS.
 
@@ -76,26 +76,76 @@ cd "$project_root/UnrealProject/Plugins"
 git clone --branch mmvs_dev git@github.com:xavier150/cesium-unreal-for-MMVS.git CesiumForUnreal
 cd CesiumForUnreal
 
+# 1.5 Clear previous build if exists
+if (Test-Path .\extern\build) { Remove-Item .\extern\build -Recurse -Force } # Clean up previous build if exists
+
 # 2. Fix submodule URL because we using a custom fork, then update submodules
 git submodule set-url extern/cesium-native https://github.com/CesiumGS/cesium-native.git
 git submodule sync --recursive
 git submodule update --init --recursive
 
 # 3. Prepare Build
-cd $project_root/UnrealProject/Plugins/CesiumForUnreal
+cd M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\CesiumForUnreal\extern
+$env:VCPKG_PLATFORM_TOOLSET_VERSION = "14.38"
 $env:UNREAL_ENGINE_ROOT = $engine_root
-if (Test-Path .\extern\build) { Remove-Item .\extern\build -Recurse -Force } # Clean up previous build if exists
 
 # 4. Configure + install Release
-cmake -S .\extern -B .\extern\build -A x64
-cmake --build .\extern\build --config Release --target install
-cmake --build .\extern\build --config Debug --target install
+cd M:\MMVS_ProjectFiles_v2\UnrealProject\Plugins\CesiumForUnreal\extern
+cmake -B build -S . -G "Visual Studio 17 2022" -A x64
+cmake --build .\build --config Release --target install
+cmake --build .\build --config Debug --target install
 
 # 5. Check if the build produced the expected files
 Test-Path .\Source\ThirdParty\include
 Test-Path .\Source\ThirdParty\lib\Windows-AMD64-Release
+
+# 5.5 Exit if you forced to use MSVC in VsDevCmd
+exit
+```
+-->
+
+## Get Cesium Plugin and Patch it for MMVS
+MMVS uses a custom Cesium plugin fork for MMVS.
+
+In PowerShell, follow these steps to get the Cesium plugin for MMVS:
+
+1. Download the prebuilt Cesium plugin v2.30.0 for Unreal Engine 5.8
+```powershell
+cd "$project_root/UnrealProject/Plugins"
+
+# Define Cesium plugin download parameters
+$Cesium_GitTag = "v2.30.0"
+$Cesium_ZipFileName = "CesiumForUnreal-58-v2.30.0.zip"
+$Cesium_zipPath = "$env:TEMP\$Cesium_ZipFileName"
+$Cesium_extractPath = "$project_root/UnrealProject/Plugins"
+
+# Download and extract the Cesium plugin in MMVS project
+Invoke-WebRequest `
+    -Uri "https://github.com/CesiumGS/cesium-unreal/releases/download/$Cesium_GitTag/$Cesium_ZipFileName" `
+    -OutFile $Cesium_zipPath
+Expand-Archive -Path $Cesium_zipPath -DestinationPath $Cesium_extractPath -Force
 ```
 
+2. Apply the MMVS patch to the Cesium plugin
+```powershell
+cd $project_root/UnrealProject/Plugins/CesiumForUnreal
+git init
+git remote add origin git@github.com:xavier150/cesium-unreal-for-MMVS.git
+git fetch origin
+git checkout -f -b mmvs_dev origin/mmvs_dev
+
+# Fix the submodule URL for the custom fork, then update the submodules
+git submodule set-url extern/cesium-native https://github.com/CesiumGS/cesium-native.git
+git submodule sync --recursive
+git submodule update --init --recursive
+```
+
+3. Remove the prebuilt folders so Unreal Engine rebuilds the plugin
+```powershell
+cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
+Remove-Item -Path "Binaries" -Recurse -Force
+Remove-Item -Path "Intermediate" -Recurse -Force
+```
 
 ## Get Kdtree Plugin
 MMVS use the Kdtree 1.7.0 plugin for Unreal Engine.
