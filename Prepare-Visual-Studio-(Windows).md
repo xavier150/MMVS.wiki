@@ -60,11 +60,37 @@ You can't install Visual Studio 2022 from the launcher.
 4. In **Language packs**, select English and deselect all other languages to avoid Visual Studio issues.
 5. Click **Install** in the lower-right corner.
 
-## Additional Settings
+## Additional Visual Studio Settings
 If you want to allow Inline Suggestions while in debug mode:
+- Tools -> Options to Open the Options dialog.
+- Text Editor -> Inline Suggestions -> Preferences
+- Enable "Show suggestions while in debug mode".
 
-- Tools -> Options -> Text Editor -> Inline Suggestions -> Preferences -> Show suggestions while in debug mode
+Turning Off the Error List Window:
+- Tools -> Options
+- Select Projects and Solutions -> General
+- Disable "Always show Error List if build finished with errors".
 
+Use 64-bit IntelliSense engine:
+- Tools -> Options
+- Text Editor -> C/C++ -> IntelliSense
+- Enable "Use 64-bit IntelliSense engine".
+
+## Speed up compilations
+
+1. Navigate to the UnrealBuildTool configuration directory:
+%APPDATA%\Unreal Engine\UnrealBuildTool
+
+2. Create or edit the `BuildConfiguration.xml` file with the following content:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
+  <BuildConfiguration>
+    <MaxParallelActions>32</MaxParallelActions>
+    <bAllCores>true</bAllCores>
+  </BuildConfiguration>
+</Configuration>
+```
 
 # More Information
 - Visual Studio for Unreal Engine (Windows):  
