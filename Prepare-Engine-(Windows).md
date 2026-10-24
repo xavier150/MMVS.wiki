@@ -94,6 +94,15 @@ cd $engine_root
 .\Engine\Binaries\Win64\UnrealEditor.exe -log
 ```
 
+## Recommended Engine Configuration
+
+Use Offset Scale for Gizmo Interaction:
+
+1. Open the Unreal Editor.
+2. Go to Edit -> Editor Preferences.
+3. Navigate to General -> Gizmo Interaction.
+4. Set "Scale Type" to "Offset".
+
 # More Information
 https://github.com/EpicGames/UnrealEngine
 
