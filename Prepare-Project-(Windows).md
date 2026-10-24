@@ -158,6 +158,7 @@ MMVS use the Kdtree 1.7.0 plugin for Unreal Engine.
 
 ```powershell
 cd "$project_root/UnrealProject/Plugins"
+
 # 1. Create a temporary folder to clone the minimal structure
 git clone --filter=blob:none --no-checkout --branch release/v1.7 git@github.com:nutti/UEPlugin-Kdtree.git temp_kdtree
 cd temp_kdtree
@@ -196,10 +197,37 @@ notepad $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
 
 ![Oculus lines to remove](images/prepare_project/varest_oculus_lines_to_remove.png)
 
+## Get Advanced Sessions Plugin
+MMVS uses the Advanced Sessions plugin for Unreal Engine.
+
+<!--
+Download the plugin binaries from:
+https://vreue4.com/advanced-sessions-binaries
+-->
+```powershell
+cd "$project_root/UnrealProject/Plugins"
+$asp_branch="5.7-Locked" # Use 5.7 because 5.8 was not yet released
+
+# 1. Create a temporary folder to clone the minimal structure
+git clone --filter=blob:none --no-checkout --branch $asp_branch git@github.com:mordentral/AdvancedSessionsPlugin.git temp_advanced_sessions
+cd temp_advanced_sessions
+
+# 2. Enable sparse-checkout mode and target only the AdvancedSessions folder
+git sparse-checkout init --cone
+git sparse-checkout set AdvancedSessions
+
+# 3. Download/extract the files from the branch
+git checkout $asp_branch
+
+# 4. Move the AdvancedSessions folder to the final location and clean up everything
+Move-Item -Path "AdvancedSessions" -Destination "../AdvancedSessions"
+cd ..
+Remove-Item -Path "temp_advanced_sessions" -Recurse -Force
+```
 
 ## Get Assets Cleaner Plugin (Optional)
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
-- Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `M:\MMVS_EngineFiles_v2\Engine\Plugins\Marketplace`
+- Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `$engine_root/Plugins/Marketplace`
 
 ## Generate Project Files
 Still in PowerShell, run the following command to generate the project files:
