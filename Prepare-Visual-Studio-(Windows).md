@@ -60,6 +60,12 @@ You can't install Visual Studio 2022 from the launcher.
 4. In **Language packs**, select English and deselect all other languages to avoid Visual Studio issues.
 5. Click **Install** in the lower-right corner.
 
+## Additional Settings
+If you want to allow Inline Suggestions while in debug mode:
+
+- Tools -> Options -> Text Editor -> Inline Suggestions -> Preferences -> Show suggestions while in debug mode
+
+
 # More Information
 - Visual Studio for Unreal Engine (Windows):  
 https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine  
