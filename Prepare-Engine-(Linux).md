@@ -113,6 +113,15 @@ If Unreal crashes in a Wayland session, try:
 SDL_VIDEODRIVER=x11 ./Engine/Binaries/Linux/UnrealEditor
 ```
 
+## Steps before any packaging
+
+No idea why but Cesium requires a connected account before packaging any project that uses it. Make sure you are logged in to your Cesium account within the Unreal Editor.
+
+Else you will get that error during packaging:
+```log
+LogPluginManager: Error: Plugin 'CesiumForUnreal' failed to load because module 'CesiumRuntime' could not be found.  Please ensure the plugin is properly installed, otherwise consider disabling the plugin for this project.
+```
+
 # More Information
 https://github.com/EpicGames/UnrealEngine
 https://youtu.be/Pt8oudvCPUA?si=CVZyrb8ixdmLFTGG

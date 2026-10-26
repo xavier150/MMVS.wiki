@@ -103,6 +103,15 @@ Use Offset Scale for Gizmo Interaction:
 3. Navigate to General -> Gizmo Interaction.
 4. Set "Scale Type" to "Offset".
 
+## Steps before any packaging
+
+No idea why but Cesium requires a connected account before packaging any project that uses it. Make sure you are logged in to your Cesium account within the Unreal Editor.
+
+Else you will get that error during packaging:
+```log
+LogPluginManager: Error: Plugin 'CesiumForUnreal' failed to load because module 'CesiumRuntime' could not be found.  Please ensure the plugin is properly installed, otherwise consider disabling the plugin for this project.
+```
+
 # More Information
 https://github.com/EpicGames/UnrealEngine
 
