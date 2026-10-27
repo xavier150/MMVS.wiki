@@ -7,8 +7,8 @@ MMVS will turn Open Source? Yes but not soon here it just note for the other dev
 The following instructions will update with the version progress.
 
 ### Windows
-1. [Prepare Visual Studio (Windows)](Prepare-Visual-Studio-(Windows))
-2. [Prepare Additional Tools (Windows)](Prepare-Additional-Tools-(Windows))
+1. [Prepare System (Windows)](Prepare-System-(Windows))
+2. [Prepare Visual Studio (Windows)](Prepare-Visual-Studio-(Windows))
 3. [Prepare Engine (Windows)](Prepare-Engine-(Windows))
 4. [Prepare Project (Windows)](Prepare-Project-(Windows))
 
@@ -26,9 +26,6 @@ The following instructions will update with the version progress.
 ...
 
 # Other
-
-### Build Project
-- [Cross‐Compilation](Cross‐Compilation)
 
 ### Debug Crashes
 - [Debug Crashes (Windows)](Debug-Crashes-(Windows))
