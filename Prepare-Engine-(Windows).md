@@ -79,7 +79,7 @@ cd $engine_root
 You can also build the engine from Visual Studio by following these steps:
 * Open "UE5.sln"
 * Set Development Editor, Win64, UE5  
-    <img width="559" height="32" alt="Build Output Info" src="images/prepare_engine_windows/build_output_info.png" />  
+    <img width="559" height="32" alt="Build Output Info" src="images/dev_notes/prepare_engine_windows/build_output_info.png" />
 1. Right Click on Solution -> Build Solution
 2. Go in Solution/Programs/UnrealLightmass, Right Click -> Build
 

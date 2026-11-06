@@ -22,3 +22,5 @@ Update translation source in Crowdin:
 
 - Go in Crowdin -> MMVS -> Sources: https://crowdin.com/project/MMVS/sources/files
 - In en -> MacroMicroVRService.po, Click "Upload" and select the exported "MacroMicroVRService.po" file.
+
+Return to [Dev Notes](Dev-Notes)
