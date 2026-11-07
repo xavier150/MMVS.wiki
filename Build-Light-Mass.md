@@ -47,22 +47,23 @@ $project_root = "M:\MMVS_ProjectFiles_v2"
 $level = "ConcreteDesert" #ConcreteDesert 
 ```
 
-### Talas' Cozy House Level (Standard Level)
-
-HLODs Clusters and Static Lighting need to be done in the editor.
-
-
 ### Talas' Cozy House Level (World Partition Level)
 
 ```powershell
 $level = "TalasCozyHouse"
 
-# Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -BuildHLODs
+# Build HLODs (-SetupHLODs is required to create/delete HLOD actors after actors were added, removed or changed;
+# -BuildHLODs alone only rebuilds existing HLOD actors and will report "Building 0 HLOD actors")
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 
-# Build Static Lighting
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build
+# Build Static Lighting (Preview)
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build -QualityLevel=0
+
+# Build Static Lighting (Production)
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build -QualityLevel=3
 ```
+
+Add `-abslog="$project_root\UnrealProject\Saved\Logs\<name>.log"` to any command to get a dedicated log file.
 
 ### Concrete Desert Level (World Partition Level)
 
@@ -70,7 +71,7 @@ $level = "TalasCozyHouse"
 $level = "ConcreteDesert"
 
 # Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 ```
 
 ### Nano Talas Sole Level (World Partition Level)
@@ -79,7 +80,7 @@ $level = "ConcreteDesert"
 $level = "NanoTalasSole"
 
 # Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 
 # Build Static Lighting
 & "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build
@@ -91,7 +92,7 @@ $level = "NanoTalasSole"
 $level = "WhiteMur"
 
 # Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 ```
 
 ### MainmenuMap Level (Standard Level)
