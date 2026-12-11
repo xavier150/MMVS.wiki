@@ -57,7 +57,14 @@ Wwise Launcher and Wwise are not supported on Linux, so handle Wwise integration
     - [ProjectFolder]/Plugins/WwiseSoundEngine
     - [ProjectFolder]/MMVS_WwiseProject/GeneratedSoundBanks
 
-## Get Cesium Plugin and Patch it for MMVS
+## Setup MMVS Project with the Auto Setup
+
+``` bash
+cd $project_root/Tools/ProjectSetup
+python -m project_setup
+```
+
+## Get Cesium Plugin and Patch it for MMVS (OLD)
 MMVS uses a custom Cesium plugin fork for MMVS.
 
 Run the following commands in a Bash terminal. On SteamOS, run them on the host.

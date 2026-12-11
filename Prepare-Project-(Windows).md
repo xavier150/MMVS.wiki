@@ -60,7 +60,14 @@ Now, set the following options:
 - "Generate All"
 - Wait for generation to finish, then close Wwise.
 
-## Patch Wwise for MMVS
+## Setup MMVS Project with the Auto Setup
+
+``` powershell
+cd $project_root/Tools/ProjectSetup
+python -m project_setup
+```
+
+## Patch Wwise for MMVS (OLD)
 We use a custom version of the Wwise Unreal Engine integration for MMVS, so you need to patch the Wwise plugin after integrate it in the project.
 
 ```powershell
@@ -110,7 +117,7 @@ exit
 ```
 -->
 
-## Get Cesium Plugin and Patch it for MMVS
+## Get Cesium Plugin and Patch it for MMVS (OLD)
 MMVS uses a custom Cesium plugin fork for MMVS.
 
 In PowerShell, follow these steps to get the Cesium plugin for MMVS:
