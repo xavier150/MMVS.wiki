@@ -117,10 +117,13 @@ SDL_VIDEODRIVER=x11 ./Engine/Binaries/Linux/UnrealEditor
 
 Use Offset Scale for Gizmo Interaction:
 
-1. Open the Unreal Editor.
-2. Go to Edit -> Editor Preferences.
-3. Navigate to General -> Gizmo Interaction.
-4. Set "Scale Type" to "Offset".
+- Open the Unreal Editor.
+- Go to Edit -> Editor Preferences:
+    - General -> Gizmos -> Gizmo Interaction -> Scale Type: Set "Offset"
+    - General -> Region & Language -> Internationalization -> Editor Language: Set "English"
+- Edit -> Keyboard Shortcuts:
+    - Click `Import...` -> `$project_root/Tools/Keyboard Shortcuts Backup 2026-10-24 021702.ini`
+- Restart
 
 ## Steps before any packaging
 
