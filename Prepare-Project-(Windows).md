@@ -30,21 +30,27 @@ The engine-side installation has issues, so I install it in the project instead.
 
 1. Install Audiokinetic Launcher and run it. https://www.audiokinetic.com/en/download/
 2. In the left column, click Wwise
-3. In "Install A new Version" Section: All -> 2026.1 -> 2025.1.12.9287 -> Install
+3. In "Install A new Version" Section: All -> 2026.1 -> 2026.1.5.9357 -> Install
 4. A panel opens. Check **SDK(C++)**
 5. Deployment Platforms: Check **Linux**, **Windows**
-6. Click "Next" and "Install"
+6. Target Directory: `U:\Wwise[xxx]`
+7. Click "Next" and "Install"
 
 ### Integrate Wwise in MMVS Project
 - Open the Wwise Launcher.
-- In the left column, click Unreal Engine, then Open Other -> Navigate to MMVS UProject `M:\MMVS_ProjectFiles_v2\UnrealProject\MacroMicroVRService.uproject` -> Open.
-    In "Recent Unreal Engine Projects", "MacroMicroVRService" should appear. 
-- Click "Integrate Wwise in Project..." for MacroMicroVRService.
-    Now, set the following options:
-    - **Integration Version**: All -> 2025.1 -> 2025.1.12.9284.4547
-    - **Unreal Engine Version**: 5.8  
-    - **Wwise Project**: Keep by default
-    - Click "Integrate".
+- In the left column, click Unreal Engine, then Open Other.
+- Navigate to MMVS UProject `M:\MMVS_ProjectFiles_v2\UnrealProject\MacroMicroVrService.uproject` -> Open.
+    In "Recent Unreal Engine Projects", "MacroMicroVrService" should appear. 
+- Click "Integrate Wwise in Project..." for MacroMicroVrService.
+
+<img width="50%" alt="Wwise Launcher Open Other" src="images/dev_notes/prepare_project/wwise_launcher_open_other.png" />
+
+Now, set the following options:
+- **Integration Version**: All -> 2025.1 -> 2026.1.5.9357.4769
+- **Unreal Engine Version**: 5.8  
+- **Wwise SDK**: Keep by default
+- **Wwise Project**: Keep by default
+- Click "Integrate".
 
 ## Update Wwise Soundbank
 - Run Audiokinetic Launcher.
@@ -233,11 +239,11 @@ Remove-Item -Path "temp_advanced_sessions" -Recurse -Force
 Still in PowerShell, run the following command to generate the project files:
 ```powershell
 cd "$project_root/UnrealProject"
-& "$engine_root/GenerateProjectFiles.bat" "-project=$project_root/UnrealProject/MacroMicroVRService.uproject" -game -engine
+& "$engine_root/GenerateProjectFiles.bat" "-project=$project_root/UnrealProject/MacroMicroVrService.uproject" -game -engine
 ```
 
 ### Install Visual Studio Integration Tool
-- Open "MacroMicroVRService.sln" with Visual Studio
+- Open "MacroMicroVrService.sln" with Visual Studio
     A new tab "Unreal Engine Integration Configuration" will appear.
 - Run the checks by clicking the the blue circle arrows.
 For the check "Visual Studio Integration Tool Status" it will fail.
@@ -248,7 +254,7 @@ For the check "Visual Studio Integration Tool Status" it will fail.
 
 ### Build Project
 Still in Visual Studio, follow the steps below to build the project.
-* Set Development Editor, Win64, MacroMicroVRService
+* Set Development Editor, Win64, MacroMicroVrService
 
 ![Prepare Project Windows](images/dev_notes/prepare_project_windows/prepare_project_windows.png)
 * Right Click Solution -> Build Solution  
