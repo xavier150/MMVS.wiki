@@ -83,10 +83,6 @@ You can also build the engine from Visual Studio by following these steps:
 1. Right Click on Solution -> Build Solution
 2. Go in Solution/Programs/UnrealLightmass, Right Click -> Build
 
-## External Engine Plugins
-MMVS uses some external plugins.
-The following plugins need to be installed in the engine, not in the project.
-
 ### Open Unreal Editor
 Open the editor once to compile the base shaders.
 ```powershell

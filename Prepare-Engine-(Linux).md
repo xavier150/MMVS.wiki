@@ -113,6 +113,15 @@ If Unreal crashes in a Wayland session, try:
 SDL_VIDEODRIVER=x11 ./Engine/Binaries/Linux/UnrealEditor
 ```
 
+## Recommended Engine Configuration
+
+Use Offset Scale for Gizmo Interaction:
+
+1. Open the Unreal Editor.
+2. Go to Edit -> Editor Preferences.
+3. Navigate to General -> Gizmo Interaction.
+4. Set "Scale Type" to "Offset".
+
 ## Steps before any packaging
 
 No idea why but Cesium requires a connected account before packaging any project that uses it. Make sure you are logged in to your Cesium account within the Unreal Editor.
