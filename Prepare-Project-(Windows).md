@@ -67,7 +67,7 @@ cd $project_root/Tools/ProjectSetup
 python -m project_setup
 ```
 
-## Patch Wwise for MMVS (OLD)
+## Patch Wwise for MMVS (OLD: now use the auto setup)
 We use a custom version of the Wwise Unreal Engine integration for MMVS, so you need to patch the Wwise plugin after integrate it in the project.
 
 ```powershell
@@ -117,7 +117,7 @@ exit
 ```
 -->
 
-## Get Cesium Plugin and Patch it for MMVS (OLD)
+## Get Cesium Plugin and Patch it for MMVS (OLD: now use the auto setup)
 MMVS uses a custom Cesium plugin fork for MMVS.
 
 In PowerShell, follow these steps to get the Cesium plugin for MMVS:
@@ -166,7 +166,7 @@ Remove-Item -Path "Binaries" -Recurse -Force
 Remove-Item -Path "Intermediate" -Recurse -Force
 ```
 
-## Get Kdtree Plugin
+## Get Kdtree Plugin (OLD: now use the auto setup)
 MMVS use the Kdtree 1.7.0 plugin for Unreal Engine.
 
 ```powershell
@@ -189,7 +189,7 @@ cd ..
 Remove-Item -Path "temp_kdtree" -Recurse -Force
 ```
 
-## Get VaRest Plugin
+## Get VaRest Plugin (OLD: now use the auto setup)
 MMVS use the VaRest plugin for Unreal Engine.
 
 - Install VaRest following the next commands:
@@ -210,7 +210,7 @@ notepad $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
 
 ![Oculus lines to remove](images/dev_notes/prepare_project/varest_oculus_lines_to_remove.png)
 
-## Get Advanced Sessions Plugin
+## Get Advanced Sessions Plugin (OLD: now use the auto setup)
 MMVS uses the Advanced Sessions plugin for Unreal Engine.
 
 <!--

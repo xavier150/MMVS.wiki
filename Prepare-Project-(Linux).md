@@ -64,7 +64,7 @@ cd $project_root/Tools/ProjectSetup
 python -m project_setup
 ```
 
-## Get Cesium Plugin and Patch it for MMVS (OLD)
+## Get Cesium Plugin and Patch it for MMVS (OLD: now use the auto setup)
 MMVS uses a custom Cesium plugin fork for MMVS.
 
 Run the following commands in a Bash terminal. On SteamOS, run them on the host.
@@ -113,7 +113,7 @@ cd "$project_root/UnrealProject/Plugins/CesiumForUnreal"
 rm -rf Binaries Intermediate
 ```
 
-## Get Kdtree Plugin
+## Get Kdtree Plugin (OLD: now use the auto setup)
 MMVS use the Kdtree 1.7.0 plugin for Unreal Engine.
 
 ```bash
@@ -136,7 +136,7 @@ cd ..
 rm -rf "temp_kdtree"
 ```
 
-## Get VaRest Plugin
+## Get VaRest Plugin (OLD: now use the auto setup)
 MMVS use the VaRest plugin for Unreal Engine.
 
 - Install VaRest following the next commands:
@@ -157,7 +157,7 @@ code $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
 
 ![Oculus lines to remove](images/dev_notes/prepare_project/varest_oculus_lines_to_remove.png)
 
-## Get Advanced Sessions Plugin
+## Get Advanced Sessions Plugin (OLD: now use the auto setup)
 MMVS uses the Advanced Sessions plugin for Unreal Engine.
 
 <!--
@@ -188,12 +188,6 @@ rm -rf "temp_advanced_sessions"
 ### Get Assets Cleaner Plugin (Optional)
 - Install it from Fab in Unreal Engine 5.4 [Fab link](https://www.fab.com/listings/907039cf-f267-489e-afe4-7e74768e9b7a)
 - Then copy the folder "AssetsCleaner" from Unreal Engine 5.4 to the source build in `$engine_root/Plugins/Marketplace`
-
-## Get Advanced Sessions Plugin
-MMVS uses the Advanced Sessions plugin for Unreal Engine.
-
-Download the plugin binaries from:
-https://vreue4.com/advanced-sessions-binaries
 
 ## Generate Project Files
 Still in the terminal, run the project files generation command:
