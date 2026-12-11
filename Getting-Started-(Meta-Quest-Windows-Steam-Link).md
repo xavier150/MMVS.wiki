@@ -28,14 +28,14 @@ See the [official Steam Link VR requirements and setup guide](https://help.steam
 
 ## Launch the game
 - Connect the headset to your PC through Steam Link.
-- Find `MacroMicroVRService.exe` in the extracted game folder and run it.
+- Find `MacroMicroVrService.exe` in the extracted game folder and run it.
 
 ## Optional: Add the game to Steam
-You can add `MacroMicroVRService.exe` as a "Non-Steam Game" in the Steam app.
+You can add `MacroMicroVrService.exe` as a "Non-Steam Game" in the Steam app.
 - Open your Steam Library.
 - Click "Add a Game" in the bottom-left corner.
 - Select "Add a Non-Steam Game..."
-- Browse to the location of `MacroMicroVRService.exe` and add it.
+- Browse to the location of `MacroMicroVrService.exe` and add it.
 
 You can now launch the game directly from your Steam Library in the Non-Steam section.
 

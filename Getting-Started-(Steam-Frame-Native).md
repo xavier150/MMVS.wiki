@@ -25,7 +25,7 @@ The extracted content is the game folder. Remember where you extracted it; you w
 - In the SteamOS Devkit Client, click **Title Upload** and fill in the fields:
   - **Name**: `Macro_Micro_Vr_Service`
   - **Local Folder**: the extracted game folder.
-  - **Start Command**: `MacroMicroVRService-Arm64.sh`
+  - **Start Command**: `MacroMicroVrService-Arm64.sh`
   - **Runtime**: **Not specified**
 - Click **Upload** and wait for the transfer to finish. The game is about 10 GB, so this can take a while depending on your network.
 

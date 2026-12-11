@@ -28,13 +28,13 @@ The extracted content is the game folder. You can extract it to a folder of your
 
 ## Launch the game
 - Connect your headset to the PC with Air Link.
-- Find `MacroMicroVRService.exe` in the extracted game folder and run it.
+- Find `MacroMicroVrService.exe` in the extracted game folder and run it.
 
 ## Optional: Add the game to Meta Horizon Link
 You can add the game to your Meta Horizon Link library to launch it directly from VR after connecting to your PC.
 - Open "Library" in the Meta Horizon Link app on your PC.
 - Select the `+` button to add a desktop app.
-- If the game is not detected automatically, browse to `MacroMicroVRService.exe` and add it.
+- If the game is not detected automatically, browse to `MacroMicroVrService.exe` and add it.
 
 After connecting with Air Link, open your Meta Horizon Link library in VR and launch Macro Micro VR Service.
 

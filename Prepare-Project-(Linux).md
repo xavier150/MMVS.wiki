@@ -191,11 +191,11 @@ https://vreue4.com/advanced-sessions-binaries
 ## Generate Project Files
 Still in the terminal, run the project files generation command:
 ```bash
-"$engine_root/GenerateProjectFiles.sh" -project="$project_root/UnrealProject/MacroMicroVRService.uproject" -game -engine -vscode
+"$engine_root/GenerateProjectFiles.sh" -project="$project_root/UnrealProject/MacroMicroVrService.uproject" -game -engine -vscode
 ```
 
 ### Build Project
-* Open "MacroMicroVRService.code-workspace"
+* Open "MacroMicroVrService.code-workspace"
 * Set LaunchTagEditor (Development)
 * Run Build (Ctrl+F5)
 

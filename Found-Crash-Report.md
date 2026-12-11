@@ -18,9 +18,9 @@ Warning! The crash reports may contain private information from your computer.
 
 # Found Crash Report (Linux)
 If the game crashes, you can find the crash report here:  
-`/home/[USER]/.config/Epic/MacroMicroVRService/Saved/Crashes`
-- Open a file manager and type `~/.config/Epic/MacroMicroVRService/Saved/Crashes` in the address bar to go to the crash reports folder.
-- Or open a terminal and type `xdg-open ~/.config/Epic/MacroMicroVRService/Saved/Crashes` to open the folder.
+`/home/[USER]/.config/Epic/MacroMicroVrService/Saved/Crashes`
+- Open a file manager and type `~/.config/Epic/MacroMicroVrService/Saved/Crashes` in the address bar to go to the crash reports folder.
+- Or open a terminal and type `xdg-open ~/.config/Epic/MacroMicroVrService/Saved/Crashes` to open the folder.
 
 <img src="images/found_crash_report/crash_report_step_linux_1.jpg" alt="Crash Report Location" style="max-width: 50%; height: auto;">
 

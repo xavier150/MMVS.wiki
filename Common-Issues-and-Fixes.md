@@ -30,7 +30,7 @@ If you try to run the game without extracting it, it will just not run.
 Depending on your location and download speed, it is possible that the download will stop before completion.
 To avoid this, you can try using the Dropbox Desktop App or MEGA Desktop App to download the game.
 
-- The MacroMicroVRService.exe must have a talon icon.  
+- The MacroMicroVrService.exe must have a talon icon.  
 If not, it is possible that the .zip file got corrupted during the download.
 
 ![Corrupted file example](images/common_issues/file_with_correct_icon.png)
@@ -42,7 +42,7 @@ You can check if the downloaded file fit with the expected size on the download 
 
 ## No DLL (Windows)
 If you encounter missing DLL issues, try running the Unreal Engine Prerequisite Setup.  
-After extracting the game, run the file `UEPrereqSetup_x64.exe` inside `MacroMicroVRService\Engine\Extras\Redist\en-us\`.
+After extracting the game, run the file `UEPrereqSetup_x64.exe` inside `MacroMicroVrService\Engine\Extras\Redist\en-us\`.
 
 <img src="images/common_issues/unreal_engine_prerequisite_setup.png" alt="Unreal Engine Prerequisite Setup" width="80%"/>
 

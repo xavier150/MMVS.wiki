@@ -54,13 +54,13 @@ $level = "TalasCozyHouse"
 
 # Build HLODs (-SetupHLODs is required to create/delete HLOD actors after actors were added, removed or changed;
 # -BuildHLODs alone only rebuilds existing HLOD actors and will report "Building 0 HLOD actors")
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 
 # Build Static Lighting (Preview)
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build -QualityLevel=0
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build -QualityLevel=0
 
 # Build Static Lighting (Production)
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build -QualityLevel=3
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build -QualityLevel=3
 ```
 
 Add `-abslog="$project_root\UnrealProject\Saved\Logs\<name>.log"` to any command to get a dedicated log file.
@@ -71,7 +71,7 @@ Add `-abslog="$project_root\UnrealProject\Saved\Logs\<name>.log"` to any command
 $level = "ConcreteDesert"
 
 # Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 ```
 
 ### Nano Talas Sole Level (World Partition Level)
@@ -80,10 +80,10 @@ $level = "ConcreteDesert"
 $level = "NanoTalasSole"
 
 # Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 
 # Build Static Lighting
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionStaticLightingBuilder -AllowCommandletRendering -Build
 ```
 
 ### White Mur Level (World Partition Level)
@@ -92,7 +92,7 @@ $level = "NanoTalasSole"
 $level = "WhiteMur"
 
 # Build HLODs
-& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVRService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
+& "$engine_root\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "$project_root\UnrealProject\MacroMicroVrService.uproject" "$level" -run=WorldPartitionBuilderCommandlet -Builder=WorldPartitionHLODsBuilder -AllowCommandletRendering -SetupHLODs -BuildHLODs
 ```
 
 ### MainmenuMap Level (Standard Level)

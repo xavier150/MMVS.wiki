@@ -7,14 +7,14 @@ Be careful to download the Linux game build, not the Windows build or the dedica
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to your Desktop or Downloads folder.
 
-- Find `MacroMicroVRService.sh` in the game folder and enable "Is executable" in its properties.
+- Find `MacroMicroVrService.sh` in the game folder and enable "Is executable" in its properties.
 
 <img src="images/getting_started/install/set_as_executable_linux.jpg" alt="Set As Executable" width="80%">
 
-- Alternatively, open a terminal in the extracted game folder and type `chmod +x MacroMicroVRService.sh`.
+- Alternatively, open a terminal in the extracted game folder and type `chmod +x MacroMicroVrService.sh`.
 
 ## Launch the game
-Double-click `MacroMicroVRService.sh` or type `./MacroMicroVRService.sh` in the terminal to launch the game.
+Double-click `MacroMicroVrService.sh` or type `./MacroMicroVrService.sh` in the terminal to launch the game.
 
 
 Return to [Getting Started](Getting-Started)

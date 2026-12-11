@@ -19,7 +19,7 @@ python3 /path/to/UnrealLocalization/run_mmvs_localization.py export "/path/to/Un
 You can now import them into Unreal Engine.
 - Tools -> Localization Dashboard
 1) In Localization Dashboard -> Game Targets, Click "Gather Text for all targets in the project".
-2) Go in Localization Dashboard -> Game Targets -> MacroMicroVRService 
+2) Go in Localization Dashboard -> Game Targets -> MacroMicroVrService 
 3) Click "Import Text", import from the `project_export_path` configured in the JSON (currently `M:\MMVS_ProjectFiles_v2\UnrealProject\Localization\MacroMicroVrService`).
 4) Return in Localization Dashboard -> Game Targets. Click again "Gather Text for all targets in the project".
 5) And Click "Compile Translations for all targets in the project".
@@ -29,12 +29,12 @@ You can now import them into Unreal Engine.
 ## Update Translation Source in Crowdin
 
 Update translation source in Crowdin:
-- Tools -> Localization Dashboard -> Game Targets -> MacroMicroVRService -> English -> Export Translations for this culture.
-- Save as "MacroMicroVRService.po" in a temporary location.
+- Tools -> Localization Dashboard -> Game Targets -> MacroMicroVrService -> English -> Export Translations for this culture.
+- Save as "MacroMicroVrService.po" in a temporary location.
 
 ![Upload Translation](images/dev_notes/update_localization/upload_translation.png)
 
 - Go in Crowdin -> MMVS -> Sources: https://crowdin.com/project/MMVS/sources/files
-- In en -> MacroMicroVRService.po, Click "Upload" and select the exported "MacroMicroVRService.po" file.
+- In en -> MacroMicroVrService.po, Click "Upload" and select the exported "MacroMicroVrService.po" file.
 
 Return to [Dev Notes](Dev-Notes)

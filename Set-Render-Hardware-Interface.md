@@ -16,7 +16,7 @@ Name | Flag or Key-Value Pair | Description
 </html>
 
 # Windows
-Right-click on MacroMicroVRService.exe.
+Right-click on MacroMicroVrService.exe.
 Select "New" and choose "Shortcut".
-Provide the path to "MacroMicroVRService.exe" and add options like "-vulkan".
+Provide the path to "MacroMicroVrService.exe" and add options like "-vulkan".
 Give the shortcut a name and finish.

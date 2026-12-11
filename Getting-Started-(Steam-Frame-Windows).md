@@ -32,14 +32,14 @@ See the [official Steam Frame feature and troubleshooting guide](https://help.st
 
 ## Launch the game
 - Connect the headset to your PC from the VR dashboard.
-- Find `MacroMicroVRService.exe` in the extracted game folder and run it.
+- Find `MacroMicroVrService.exe` in the extracted game folder and run it.
 
 ## Optional: Add the game to Steam
-You can add `MacroMicroVRService.exe` as a "Non-Steam Game" in the Steam app to launch it directly from the headset.
+You can add `MacroMicroVrService.exe` as a "Non-Steam Game" in the Steam app to launch it directly from the headset.
 - Open your Steam Library on your PC.
 - Click "Add a Game" in the bottom-left corner.
 - Select "Add a Non-Steam Game..."
-- Browse to the location of `MacroMicroVRService.exe` and add it.
+- Browse to the location of `MacroMicroVrService.exe` and add it.
 
 You can now find the game in your Steam Library, in the Non-Steam section. In the headset, open your Steam Library and select "Stream" on the game to launch it on your PC and stream it to the Steam Frame.
 

@@ -30,7 +30,7 @@ Once you have an account, please send me your username or email used on the site
 
 # Translate on Crowdin
 You can translate texts directly on the Crowdin site.  
-- After logging in, click on the language you want to translate and open the file `MacroMicroVRService.po`.
+- After logging in, click on the language you want to translate and open the file `MacroMicroVrService.po`.
 - By default, Crowdin does not show the context. "Translation" on the right side.  
 
 ![Crowdin Comfortable Mode](images/translation_apps/translation_button.png)
@@ -59,7 +59,7 @@ You can also translate texts using Poedit on your computer.  (Not recommended fo
 - Open Poedit and click `File > Settings` to open the Settings popup.
 - Go to `Accounts` and add a new Crowdin account if it’s not already set up.
 - Return to the welcome page and click `Translate cloud project`.
-- Select `MMVS` as the project, choose the language you’re translating, and open the file `MacroMicroVRService.po`, then click OK.  
+- Select `MMVS` as the project, choose the language you’re translating, and open the file `MacroMicroVrService.po`, then click OK.  
 
 ![Poedit Project Selection](images/translation_apps/translation_app_5.png)
 

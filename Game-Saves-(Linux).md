@@ -4,9 +4,9 @@ On Linux, the game files and saves are stored in the `.config` folder.
 For other Platforms -> [Game Files and Saves](Game-Saves)
 
 ## Access the Saved folder
-- Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/Saved/`  
-- The full path will look like this: `/home/[YourUserName]/.config/Epic/MacroMicroVRService/Saved/`  
-- Alternatively, open a terminal and type `xdg-open ~/.config/Epic/MacroMicroVRService/Saved/`  
+- Open your file manager and go to the path `~/.config/Epic/MacroMicroVrService/Saved/`  
+- The full path will look like this: `/home/[YourUserName]/.config/Epic/MacroMicroVrService/Saved/`  
+- Alternatively, open a terminal and type `xdg-open ~/.config/Epic/MacroMicroVrService/Saved/`  
 
 Note: the `.config` folder is hidden by default. Press `Ctrl + H` in most file managers to show hidden files.
 
@@ -31,7 +31,7 @@ If you want to save your skin customization outside the game save system, you ca
 ### Remove All Saved Files
 If you want to remove all saved files:
 - Close the game if it is running.
-- Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/`  
+- Open your file manager and go to the path `~/.config/Epic/MacroMicroVrService/`  
 - Locate the folder named `Saved`. This folder contains all your game save files.
 - Remove the folder named `Saved` to delete all your game save files.  
     (You can also rename the folder to `Saved_old` if you want to keep a backup of your old saves.)
@@ -39,7 +39,7 @@ If you want to remove all saved files:
 ### Reset Debug Saves
 If you want to reset the debug settings:
 - Close the game if it is running.
-- Open your file manager and go to the path `~/.config/Epic/MacroMicroVRService/Saved/SaveGames/`  
+- Open your file manager and go to the path `~/.config/Epic/MacroMicroVrService/Saved/SaveGames/`  
 - Then remove the file `DebugV2.sav`.
 
 Return to [Game Files and Saves](Game-Saves)

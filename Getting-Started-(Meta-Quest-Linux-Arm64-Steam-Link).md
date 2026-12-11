@@ -10,11 +10,11 @@ Be careful to download the Linux ARM64 game build, not the Linux x64 build, the 
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to your Desktop or Downloads folder.
 
-- Find `MacroMicroVRService-Arm64.sh` in the game folder and enable "Is executable" in its properties.
+- Find `MacroMicroVrService-Arm64.sh` in the game folder and enable "Is executable" in its properties.
 
 <img src="images/getting_started/install/set_as_executable_linux_arm64.jpg" alt="Set As Executable" width="80%">
 
-- Alternatively, open a terminal in the extracted game folder and type `chmod +x MacroMicroVRService-Arm64.sh`.
+- Alternatively, open a terminal in the extracted game folder and type `chmod +x MacroMicroVrService-Arm64.sh`.
 
 ## Install SteamVR
 - Download and install [Steam](https://store.steampowered.com/about/) on your Linux ARM64 computer.
@@ -32,14 +32,14 @@ The extracted content is the game folder. You can extract it to your Desktop or 
 
 ## Launch the game
 - Connect the headset to your computer through Steam Link.
-- Run `./MacroMicroVRService-Arm64.sh` from the extracted game folder.
+- Run `./MacroMicroVrService-Arm64.sh` from the extracted game folder.
 
 ## Optional: Add the game to Steam
-You can add `MacroMicroVRService-Arm64.sh` as a "Non-Steam Game" in the Steam app.
+You can add `MacroMicroVrService-Arm64.sh` as a "Non-Steam Game" in the Steam app.
 - Open your Steam Library.
 - Click "Add a Game" in the bottom-left corner.
 - Select "Add a Non-Steam Game..."
-- Browse to `MacroMicroVRService-Arm64.sh` and add it.
+- Browse to `MacroMicroVrService-Arm64.sh` and add it.
 
 You can now launch the game directly from your Steam Library in the Non-Steam section.
 
