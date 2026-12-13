@@ -44,8 +44,8 @@ I **strongly** encourage you to check out the **devblogs** and **release logs** 
 - [v0.4.6 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6_Alpha.md) (Sept 27, 2025)
 - [v0.4.6.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6.1_Alpha.md) (Nov 15, 2025)
 - [v0.4.6.2 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.6.2_Alpha.md) (Nov 23, 2025)
-- [v0.4.7 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7_Alpha.md) (In progress...)
-- [v0.4.7.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7.1_Alpha.md) (In progress...)
+- [v0.4.7 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7_Alpha.md) (Sept 12, 2026)
+- [v0.4.7.1 - Alpha](https://github.com/xavier150/MMVS/blob/main/ReleaseLogs/v0.4.7.1_Alpha.md) (Oct 18, 2026)
 
 ## Related dev blogs
 - [October 2023](https://www.bleuraven.fr/mmvs/devblog/october-2023)
@@ -77,8 +77,8 @@ I **strongly** encourage you to check out the **devblogs** and **release logs** 
 - [December 2025](https://www.bleuraven.fr/mmvs/devblog/december-2025)
 - [January 2026](https://www.bleuraven.fr/mmvs/devblog/january-2026)
 - [February 2026](https://www.bleuraven.fr/mmvs/devblog/february-2026)
-- [March 2026](https://www.bleuraven.fr/mmvs/devblog/march-2026) (In progress...)
-- [April 2026](https://www.bleuraven.fr/mmvs/devblog/april-2026) (In progress...)
+- [March 2026](https://www.bleuraven.fr/mmvs/devblog/march-2026)
+- [April 2026](https://www.bleuraven.fr/mmvs/devblog/april-2026)
 
 ##
 Return to roadmap: [Milestone List](Road-Map#update-and-milestone-details)
