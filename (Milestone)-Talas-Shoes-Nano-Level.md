@@ -1,6 +1,6 @@
 # Talas Shoes Nano Level
 
-![Talas Shoes Nano Level](images/milestones/talas_shoes_nano_level/talas_shoes_nano_level.png)
+![Talas Shoes Nano Level](images/milestones/talas_shoes_nano_level/talas_shoes_nano_level.webp)
 
 The _Talas Shoes Nano Level_ is a voting option for a future update of Macro Micro VR Service.  
 This update will be available after the _Talas Sole Nano Level_ update and is expected to require **five months** of development.  

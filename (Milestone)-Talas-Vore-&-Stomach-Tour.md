@@ -1,6 +1,6 @@
 # Talas Vore & Stomach Tour
 
-![Talas Vore & Stomach Tour](images/milestones/talas_vore_stomach_tour/new_talas_vore_and_stomach_tour.jpg)
+![Talas Vore & Stomach Tour](images/milestones/talas_vore_stomach_tour/new_talas_vore_and_stomach_tour.webp)
 
 The _Talas Vore & Stomach Tour_ was a community-voted suggestion for a Macro Micro VR Service update.
 Originally planned to take **three months**, this update has ultimately required **over two years** of development due to the creation of new technologies and large-scale code refactoring.
@@ -11,7 +11,7 @@ Here is what was initially planned for this update:
 
 And I did **much more** than that.
 
-![Inside Talas' Stomach](images/milestones/talas_vore_stomach_tour/inside_talas_stomach.jpg)
+![Inside Talas' Stomach](images/milestones/talas_vore_stomach_tour/inside_talas_stomach.webp)
 
 This update has been divided into **three parts**:
 

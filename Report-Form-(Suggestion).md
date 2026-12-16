@@ -36,4 +36,4 @@ Micro could ride the toy train and macro could mess with it.
 ---
 
 ### Example
-![Example of a suggestions report](images/suggestions/example_suggestion_report.png)
+![Example of a suggestions report](images/suggestions/example_suggestion_report.webp)

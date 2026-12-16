@@ -1,6 +1,6 @@
 # In Game Character Import
 
-![In Game Character Import](images/milestones/in_game_character_import/in_game_character_import.jpg)
+![In Game Character Import](images/milestones/in_game_character_import/in_game_character_import.webp)
 
 The _In Game Character Import_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _MMVS SDK_ update and is expected to require **two months** of development.

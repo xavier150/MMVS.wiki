@@ -1,6 +1,6 @@
 # Blood & Gore
 
-![Blood & Gore](images/milestones/blood_gore/BloodAndGore.jpg)
+![Blood & Gore](images/milestones/blood_gore/BloodAndGore.webp)
 
 The _Blood and Gore_ update is a voting option for a future update to Macro Micro VR Service.  
 This voting option is available and is expected to require three months of development.

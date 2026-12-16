@@ -1,6 +1,6 @@
 # AI Improvements
 
-![AI Improvements](images/milestones/ai_improvements/ai_improvements.png)
+![AI Improvements](images/milestones/ai_improvements/ai_improvements.webp)
 
 The _AI Improvements_ is a voting option for a future update of Macro Micro VR Service.  
 This update is expected to require five months of development.

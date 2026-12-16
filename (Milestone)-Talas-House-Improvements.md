@@ -1,6 +1,6 @@
 # Talas House Improvements
 
-![Talas House Improvements](images/milestones/talas_house_improvements/talas_house_improvements.png)
+![Talas House Improvements](images/milestones/talas_house_improvements/talas_house_improvements.webp)
 
 The _Talas House Improvements_ is a voting option for a future update of Macro Micro VR Service.  
 This voting option has been available since the New Talas Animations update and is expected to require five months of development.

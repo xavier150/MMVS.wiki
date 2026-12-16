@@ -1,6 +1,6 @@
 # Photo Mode VR Support
 
-![Photo Mode VR Support](images/milestones/photo_mode_vr_support/photo_mode_vr_support.jpg)
+![Photo Mode VR Support](images/milestones/photo_mode_vr_support/photo_mode_vr_support.webp)
 
 The _Photo Mode VR Support_ is a voting option for a future update of Macro Micro VR Service.  
 This voting option will be available after the _Photo Mode_ and _Camera & Monitor_ updates are released.  

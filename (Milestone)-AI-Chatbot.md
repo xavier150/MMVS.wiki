@@ -1,6 +1,6 @@
 # AI Chatbot
 
-![AI Chatbot](images/milestones/ai_chatbot/TalasAIChatWithBob.jpg)
+![AI Chatbot](images/milestones/ai_chatbot/TalasAIChatWithBob.webp)
 
 The _AI Chatbot_ is a voting option for a future update of Macro Micro VR Service.  
 This planned option will be available after the _AI Improvements_ update and is expected to require **two months** of development.  

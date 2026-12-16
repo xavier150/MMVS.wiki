@@ -47,4 +47,4 @@ Adding a key to enable noclip mode would allow game testers to explore the game 
 ---
 
 ### Example
-![Example of a suggestions report](images/suggestions/example_tester_suggestions_report.png)
+![Example of a suggestions report](images/suggestions/example_tester_suggestions_report.webp)

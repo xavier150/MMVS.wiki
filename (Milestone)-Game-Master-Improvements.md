@@ -1,6 +1,6 @@
 # Game Master Improvements
 
-![Game Master Improvements](images/milestones/game_master_improvements/game_master_improvements.png)
+![Game Master Improvements](images/milestones/game_master_improvements/game_master_improvements.webp)
 
 The _Game Master Improvements_ update is a voting option for a future update of Macro Micro VR Service.  
 This voting option is available and is expected to require **three months** of development.
@@ -17,14 +17,14 @@ It will also be possible to possess characters like Talas or other NPCs and cont
 I will also add dynamic floating UI and 3D interactions to control actions.  
 For example, when Talas is on the sofa, you will be able to click directly on it to choose where Talas should move or place his paws.
 
-<img src="images/milestones/game_master_improvements/game_master_floating_ui.png" alt="Old Example of Floating UI" width="50%">
+<img src="images/milestones/game_master_improvements/game_master_floating_ui.webp" alt="Old Example of Floating UI" width="50%">
 
 This update will also add the possibility to create your own minigames and scenarios.
 - It will be possible to set up **Objectives** and **win/lose conditions**.
 - Place decorative objects or **invisible walls** to set up the play area.
 - Set routines for the **AI** and trigger sequences of actions.
 
-<img src="images/milestones/game_master_improvements/game_master_minigame_example.png" alt="Old Example of Minigame" width="50%">
+<img src="images/milestones/game_master_improvements/game_master_minigame_example.webp" alt="Old Example of Minigame" width="50%">
 
 This update will also add **preset management**, allowing the Game Master to **save** and **load configurations**.  
 

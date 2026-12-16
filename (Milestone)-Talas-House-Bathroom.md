@@ -1,6 +1,6 @@
 # Talas House Bathroom
 
-![Talas House Bathroom](images/milestones/talas_house_bathroom/Talas_House_Bathroom.jpg)
+![Talas House Bathroom](images/milestones/talas_house_bathroom/Talas_House_Bathroom.webp)
 
 The _Talas House Bathroom_ is a voting option for a future update of Macro Micro VR Service.  
 This voting option will be available after _Talas House Improvements_ is released. This update is expected to require three months of development.

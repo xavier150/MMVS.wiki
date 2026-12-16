@@ -26,7 +26,7 @@ You can't install Visual Studio 2022 from the launcher.
     - Unreal Engine installer
     - Unreal Engine Test Adapter
 
-![Visual Studio Installer](images/dev_notes/prepare_visual_studio_windows/visual_studio_installer_vs2022.png)
+![Visual Studio Installer](images/dev_notes/prepare_visual_studio_windows/visual_studio_installer_vs2022.webp)
 
 5. In **Language packs**, select English and deselect all other languages to avoid Visual Studio issues.
 6. Click **Install** in the lower-right corner.
@@ -49,13 +49,13 @@ You can't install Visual Studio 2022 from the launcher.
     - Unreal Engine installer
     - Unreal Engine Test Adapter
 
-![Visual Studio Installer](images/dev_notes/prepare_visual_studio_windows/visual_studio_installer_vs2026.png)
+![Visual Studio Installer](images/dev_notes/prepare_visual_studio_windows/visual_studio_installer_vs2026.webp)
 
 4. In **Individual components**, Check the following options:
     - MSCV Build Tools v14.50 for ARM64/ARM64EC
     - MSCV Build Tools v14.50 for x64/x86
 
-![Visual Studio Installer Individual Components](images/dev_notes/prepare_visual_studio_windows/visual_studio_installer_individual_components_vs2026.png)
+![Visual Studio Installer Individual Components](images/dev_notes/prepare_visual_studio_windows/visual_studio_installer_individual_components_vs2026.webp)
 
 4. In **Language packs**, select English and deselect all other languages to avoid Visual Studio issues.
 5. Click **Install** in the lower-right corner.

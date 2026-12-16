@@ -1,6 +1,6 @@
 # Walk Animation & Motion Matching
 
-![Walk Animation & Motion Matching](images/milestones/walk_animation_motion_matching/walk_animation_motion_matching.jpg)
+![Walk Animation & Motion Matching](images/milestones/walk_animation_motion_matching/walk_animation_motion_matching.webp)
 
 The _Talas Motion Matching_ is a suggested voting option for a future update of Macro Micro VR Service.  
 This update will overhaul character movement handling and improve movement animations.
@@ -24,7 +24,7 @@ This system will eliminate stiff transitions when Talas moves freely, making his
 - His steps will feel much smoother and more natural, but still heavy.
 
 I invite you to watch the example video I did with Cobble and the Motion Matching Sample.
-![Walk Animation & Motion Matching](images/milestones/walk_animation_motion_matching/walk_animation_motion_matching_2.gif)
+![Walk Animation & Motion Matching](images/milestones/walk_animation_motion_matching/walk_animation_motion_matching_2.webp)
 
 - Youtube: [https://youtu.be/uEsjSYCoTBc](https://youtu.be/uEsjSYCoTBc)
 - Download: [Video](images/milestones/walk_animation_motion_matching/walk_animation_motion_matching.mp4)

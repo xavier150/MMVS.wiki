@@ -75,6 +75,6 @@ Please read the Suggestions Info page before post.
 - For medias you can find useful tips here: [Tips to reports](Report-Tips)
 
 On github bug and suggestion are reported in "Issues" so please add the label "Suggestion / Enhancement" to your post.  
-![Suggestions Form Screenshot](images/suggestion_report/suggestions_github_label.png)
+![Suggestions Form Screenshot](images/suggestion_report/suggestions_github_label.webp)
 
 @TODO, Page not finished, more details will be added.

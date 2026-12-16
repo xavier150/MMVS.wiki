@@ -10,7 +10,7 @@ For other Platforms -> [Game Files and Saves](Game-Saves)
 
 Note: the `.config` folder is hidden by default. Press `Ctrl + H` in most file managers to show hidden files.
 
-![Save Location Screenshot](images/save_game/linux/linux_save_location_screenshot.png)
+![Save Location Screenshot](images/save_game/linux/linux_save_location_screenshot.webp)
 
 ## Folder info
 - Settings, Preferences, Character Customization, and User Options are stored in `Saved/SaveGames`

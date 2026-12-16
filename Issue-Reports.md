@@ -94,6 +94,6 @@ Please read the Bug Reports Info page before post.
 - For crash reports, you can find them here: [Found Crash Report](Found-Crash-Report)
 
 On github bug and suggestion are reported in "Issues" so please add the label "Bug / Issue" to your post.  
-![Suggestions Form Screenshot](images/bug_report/bug_github_label.png)
+![Suggestions Form Screenshot](images/bug_report/bug_github_label.webp)
 
 @TODO, Page not finished, more details will be added.

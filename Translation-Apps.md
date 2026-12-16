@@ -21,6 +21,12 @@ So we add new string to have a specific translation.
 - `VRUserSettings,Title_VR_PlayingModeOption_StandUp` -> "Stand Up"
 - `CommonSituationActions,Body_StandUp_Title` -> "Stand Up"
 
+### Developer notes
+In Crowdin, you can also find developer notes in the context under `#. DevNotes:`. These notes provide additional explanations to help you translate a string.
+
+For now, notes have only been added for character names. More detailed explanations can be added for other strings if needed.
+
+![Developer notes in Crowdin](images/translation_apps/crowdin_dev_notes.webp)
 
 ### Crowdin Account 
 First, you need to create a [Crowdin.com](https://crowdin.com) account to edit and manage the texts.  
@@ -33,24 +39,24 @@ You can translate texts directly on the Crowdin site.
 - After logging in, click on the language you want to translate and open the file `MacroMicroVrService.po`.
 - By default, Crowdin does not show the context. "Translation" on the right side.  
 
-![Crowdin Comfortable Mode](images/translation_apps/translation_button.png)
+![Crowdin Comfortable Mode](images/translation_apps/translation_button.webp)
 
 You can now show the context for each string in Crowdin.  
 The text at the right if "#: " is the context key for the string.
 
 - Copy it and paste in the search section to quickly find all the strings with the same context.
 
-![Crowdin Translation View](images/translation_apps/crowdin_translation_view.png)
+![Crowdin Translation View](images/translation_apps/crowdin_translation_view.webp)
 
 
 - After each change, click Save to submit the translation.
 - Then click Approve to add the translation to the file.  
 
-![Crowdin Approve Translation](images/translation_apps/translation_app_3.png)
+![Crowdin Approve Translation](images/translation_apps/translation_app_3.webp)
 
 - You can find all submitted translations below and approve the correct one.  
 
-![Crowdin Suggestions](images/translation_apps/translation_app_4.png)
+![Crowdin Suggestions](images/translation_apps/translation_app_4.webp)
 
 # Translating on Poedit
 You can also translate texts using Poedit on your computer.  (Not recommended for the moment)
@@ -61,10 +67,10 @@ You can also translate texts using Poedit on your computer.  (Not recommended fo
 - Return to the welcome page and click `Translate cloud project`.
 - Select `MMVS` as the project, choose the language you’re translating, and open the file `MacroMicroVrService.po`, then click OK.  
 
-![Poedit Project Selection](images/translation_apps/translation_app_5.png)
+![Poedit Project Selection](images/translation_apps/translation_app_5.webp)
 
 Editor view example:  
-![Poedit Editor View](images/translation_apps/translation_app_6.png)
+![Poedit Editor View](images/translation_apps/translation_app_6.webp)
 
 - After each change, click Save to submit the translation.
 

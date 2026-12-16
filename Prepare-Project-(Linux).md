@@ -155,7 +155,7 @@ code $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
 ```
 - And remove "Oculus" lines from the "PlatformAllowList" array for both VaRest and VaRestEditor.
 
-![Oculus lines to remove](images/dev_notes/prepare_project/varest_oculus_lines_to_remove.png)
+![Oculus lines to remove](images/dev_notes/prepare_project/varest_oculus_lines_to_remove.webp)
 
 ## Get Advanced Sessions Plugin (OLD: now use the auto setup)
 MMVS uses the Advanced Sessions plugin for Unreal Engine.

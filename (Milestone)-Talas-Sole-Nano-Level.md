@@ -1,6 +1,6 @@
 # Talas Sole Nano Level
 
-![Talas Sole Nano Level](images/milestones/talas_sole_nano_level/talas_nano_sole.jpg)
+![Talas Sole Nano Level](images/milestones/talas_sole_nano_level/talas_nano_sole.webp)
 
 The _Talas Sole Nano Level_ is a voting option for a future update of Macro Micro VR Service.  
 This update will refresh the **Talas Nano Sole** level and is expected to require **four months** of development.  

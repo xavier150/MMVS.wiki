@@ -2,7 +2,7 @@
 - Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
 Be careful to download the Win64 game build, not a Linux build or the dedicated server.
 
-<img src="images/getting_started/downloads/download_win64_build.png" alt="Download Game Build Windows" width="80%" height="80%">
+<img src="images/getting_started/downloads/download_win64_build.webp" alt="Download Game Build Windows" width="80%" height="80%">
 
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to a folder of your choice, such as your Desktop.
@@ -12,7 +12,7 @@ The extracted content is the game folder. You can extract it to a folder of your
 - In the Meta Horizon Link app settings, open "General" and enable "Unknown Sources."
 - In the app settings, set Meta Horizon Link as the active OpenXR runtime.
 
-<img width="50%" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.png">
+<img width="50%" alt="Meta Quest Setup" src="images/getting_started/meta_quest/meta_quest_setup.webp">
 
 ## Set up Air Link
 - Connect your PC and Meta Quest headset to the same local network.
@@ -24,7 +24,7 @@ The extracted content is the game folder. You can extract it to a folder of your
 - Select "Pair" and verify that the pairing code shown in the headset matches the code shown on your PC.
 - Confirm the pairing on your PC, then select "Launch" in the headset to start Air Link.
 
-<img src="images/getting_started/meta_quest/air_link_setup.png" alt="Air Link Setup" width="80%" height="80%">
+<img src="images/getting_started/meta_quest/air_link_setup.webp" alt="Air Link Setup" width="80%" height="80%">
 
 ## Launch the game
 - Connect your headset to the PC with Air Link.
@@ -38,6 +38,6 @@ You can add the game to your Meta Horizon Link library to launch it directly fro
 
 After connecting with Air Link, open your Meta Horizon Link library in VR and launch Macro Micro VR Service.
 
-<img src="images/getting_started/meta_quest/mmvs_in_meta_horizon_link_library.png" alt="MMVS in Meta Horizon Link Library">
+<img src="images/getting_started/meta_quest/mmvs_in_meta_horizon_link_library.webp" alt="MMVS in Meta Horizon Link Library">
 
 Return to [Getting Started](Getting-Started)

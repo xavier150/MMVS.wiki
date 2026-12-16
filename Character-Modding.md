@@ -49,8 +49,8 @@ UTagCharacterConfigComponent* ConfigComponent = Cast<UTagCharacterConfigComponen
 ConfigComponent->AddCharacterModConfig(CharacterModConfig);
 ```
 
-![Step 1 Character Tools](images/character_modding_updates/step_1_character_tools.png)
-![Step 2 Character Tools](images/character_modding_updates/step_2_character_tools.png)
+![Step 1 Character Tools](images/character_modding_updates/step_1_character_tools.webp)
+![Step 2 Character Tools](images/character_modding_updates/step_2_character_tools.webp)
 
 I don't know how to do code injection, but you can add details if you want.
 
@@ -80,18 +80,18 @@ We want the limb to stay straight, so it better to use a single bone per limb se
 If you use twist bones that not an issue you just have to reparent the bone chain the not include them in the IK Rig chain.
 
 Before:  
-<img width="418" height="679" alt="Blender Head Setup" src="images/character_modding_updates/blender_head_setup.png" />
-<img width="480" height="240" alt="Blender Body Setup" src="images/character_modding_updates/blender_body_setup.png" />
+<img width="418" height="679" alt="Blender Head Setup" src="images/character_modding_updates/blender_head_setup.webp" />
+<img width="480" height="240" alt="Blender Body Setup" src="images/character_modding_updates/blender_body_setup.webp" />
 
 After:  
-<img width="352" height="603" alt="Blender Hand Setup" src="images/character_modding_updates/blender_hand_setup.png" />
-<img width="436" height="236" alt="Blender Foot Setup" src="images/character_modding_updates/blender_foot_setup.png" />
+<img width="352" height="603" alt="Blender Hand Setup" src="images/character_modding_updates/blender_hand_setup.webp" />
+<img width="436" height="236" alt="Blender Foot Setup" src="images/character_modding_updates/blender_foot_setup.webp" />
 
 ### Animations overwrite
 Depending your character you may want to force specific poses or override, you can do that directly in the animation blueprint.
 
 Here for Talas I disable the Tail animation and open the eye lips.
-<img width="857" height="372" alt="Blender Animation Setup" src="images/character_modding_updates/blender_animation_setup.png" />
+<img width="857" height="372" alt="Blender Animation Setup" src="images/character_modding_updates/blender_animation_setup.webp" />
 
 
 ## Blender to Unreal Engine
@@ -106,7 +106,7 @@ Download and install the add-on [Blender For Unreal Engine](https://github.com/x
 3. Open Unreal Engine Panel > Object > General.
 4. Set the export Type property to "Export Recursive"
 5. Set the Export Procedure property to "Blender Standard (glTF 2.0)
-![Blender Addon Plugin](images/character_modding_updates/blender_addon_plugin.png)  
+![Blender Addon Plugin](images/character_modding_updates/blender_addon_plugin.webp)
 
 More details: [Skeletal Meshs ‐ Quick Start](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Skeletal-Meshs-%E2%80%90-Quick-Start)
 
@@ -131,7 +131,7 @@ Or use several collections for each character mix
 - Body + Accessories
 - etc.
 
-![Character Import Script](images/character_modding_updates/character_import_script.png)
+![Character Import Script](images/character_modding_updates/character_import_script.webp)
 
 Now in the export panel -> Nomenclature
 Set the value Unreal Import Module to "MMVS_ModsRoot"
@@ -144,10 +144,10 @@ Then if all is clean you can export the character.
 
 1. In the export panel click on "Export For Unreal Engine" 
 2. Copy import script with "Copy import script (Assets)"  
-![Export For Unreal Engine](images/character_modding_updates/export_for_unreal_engine.png)  
+![Export For Unreal Engine](images/character_modding_updates/export_for_unreal_engine.webp)
 
 3. In Unreal Engine paste with Ctrl+V in console and press enter.  
-![Paste Import Script In Console](images/character_modding_updates/paste_import_script_console.png)
+![Paste Import Script In Console](images/character_modding_updates/paste_import_script_console.webp)
 
 
 ## Materials and Textures
@@ -160,7 +160,7 @@ Or you can fix that manually by exporting the textures from Blender and recreate
 If a material use procedural it may better to bake the texture than fully recreate it in Unreal Engine.
 Check the vote update [Modding Character Tool Update](https://github.com/xavier150/MMVS/wiki/Modding-Character-Tool-Update)
 
-![Character Materials Setup](images/character_modding_updates/character_materials_setup.png)
+![Character Materials Setup](images/character_modding_updates/character_materials_setup.webp)
 
 Useful tuto: [How to bake textures in Blender](https://youtu.be/ikeC0MXZBKE?si=TSn57nVs8jm9mS7f)
 
@@ -263,7 +263,7 @@ Note: This step may complicated I will try to automate in future.
 			- RightRingToes
 			- RightPinkyToes
 
-<img width="480" height="246.75" alt="Character Finalization" src="images/character_modding_updates/character_finalization.png" />
+<img width="480" height="246.75" alt="Character Finalization" src="images/character_modding_updates/character_finalization.webp" />
 
 You can now save and close the IK Rig asset.
 

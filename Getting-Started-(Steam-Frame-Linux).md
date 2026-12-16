@@ -5,14 +5,14 @@
 - Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
 Be careful to download the Linux game build, not the Windows build, the Linux ARM64 build, or the dedicated server.
 
-<img src="images/getting_started/downloads/download_linux_build.png" alt="Download Game Build Linux" width="80%" height="80%">
+<img src="images/getting_started/downloads/download_linux_build.webp" alt="Download Game Build Linux" width="80%" height="80%">
 
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to your Desktop or Downloads folder.
 
 - Find `MacroMicroVrService.sh` in the game folder and enable "Is executable" in its properties.
 
-<img src="images/getting_started/install/set_as_executable_linux.jpg" alt="Set As Executable" width="80%">
+<img src="images/getting_started/install/set_as_executable_linux.webp" alt="Set As Executable" width="80%">
 
 - Alternatively, open a terminal in the extracted game folder and type `chmod +x MacroMicroVrService.sh`.
 
@@ -49,7 +49,7 @@ You can add `MacroMicroVrService.sh` as a "Non-Steam Game" in the Steam app to l
 
 You can now find the game in your Steam Library, in the Non-Steam section. In the headset, open your Steam Library and select "Stream" on the game to launch it on your computer and stream it to the Steam Frame.
 
-<img src="images/getting_started/steam_os/mmvs_in_steam_library.jpg" alt="MMVS in Steam Library" width="40%">
+<img src="images/getting_started/steam_os/mmvs_in_steam_library.webp" alt="MMVS in Steam Library" width="40%">
 
 ## Troubleshooting
 

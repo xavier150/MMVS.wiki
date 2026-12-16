@@ -1,6 +1,6 @@
 # Game Launcher
 
-![Game Launcher](images/milestones/game_launcher/game_launcher.png)
+![Game Launcher](images/milestones/game_launcher/game_launcher.webp)
 
 The _Game Launcher_ is a voting option for a future update of Macro Micro VR Service.  
 This voting option will be available after the _Online SubSystem_ update and is expected to require **four months** of development.

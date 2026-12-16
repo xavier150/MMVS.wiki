@@ -5,7 +5,7 @@
 - Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
 Be careful to download the Win64 game build, not a Linux build or the dedicated server.
 
-<img src="images/getting_started/downloads/download_win64_build.png" alt="Download Game Build Windows" width="80%" height="80%">
+<img src="images/getting_started/downloads/download_win64_build.webp" alt="Download Game Build Windows" width="80%" height="80%">
 
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to a folder of your choice, such as your Desktop.
@@ -43,7 +43,7 @@ You can add `MacroMicroVrService.exe` as a "Non-Steam Game" in the Steam app to 
 
 You can now find the game in your Steam Library, in the Non-Steam section. In the headset, open your Steam Library and select "Stream" on the game to launch it on your PC and stream it to the Steam Frame.
 
-<img src="images/getting_started/steam_os/mmvs_in_steam_library.jpg" alt="MMVS in Steam Library" width="40%">
+<img src="images/getting_started/steam_os/mmvs_in_steam_library.webp" alt="MMVS in Steam Library" width="40%">
 
 ## Troubleshooting
 

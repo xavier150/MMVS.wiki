@@ -1,6 +1,6 @@
 # Light Parkour
 
-![Light Parkour](images/milestones/light_parkour/light_parkour.png)
+![Light Parkour](images/milestones/light_parkour/light_parkour.webp)
 
 The _Light Parkour_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _Physical Interactions & Animations_ update and is expected to require **two months** of development.

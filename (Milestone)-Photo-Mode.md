@@ -1,6 +1,6 @@
 # Photo Mode
 
-![Photo Mode](images/milestones/photo_mode/photo_mode.jpg)
+![Photo Mode](images/milestones/photo_mode/photo_mode.webp)
 
 The _Photo Mode_ is a voting option for a future update of Macro Micro VR Service.  
 This voting option is available and is expected to require **three months** of development.

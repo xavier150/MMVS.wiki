@@ -24,7 +24,7 @@ You can now import them into Unreal Engine.
 4) Return in Localization Dashboard -> Game Targets. Click again "Gather Text for all targets in the project".
 5) And Click "Compile Translations for all targets in the project".
 
-![Localization Dashboard](images/dev_notes/update_localization/localization_dashboard_01.png)
+![Localization Dashboard](images/dev_notes/update_localization/localization_dashboard_01.webp)
 
 ## Update Translation Source in Crowdin
 
@@ -32,7 +32,7 @@ Update translation source in Crowdin:
 - Tools -> Localization Dashboard -> Game Targets -> MacroMicroVrService -> English -> Export Translations for this culture.
 - Save as "MacroMicroVrService.po" in a temporary location.
 
-![Upload Translation](images/dev_notes/update_localization/upload_translation.png)
+![Upload Translation](images/dev_notes/update_localization/upload_translation.webp)
 
 - Go in Crowdin -> MMVS -> Sources: https://crowdin.com/project/MMVS/sources/files
 - In en -> MacroMicroVrService.po, Click "Upload" and select the exported "MacroMicroVrService.po" file.

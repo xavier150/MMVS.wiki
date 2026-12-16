@@ -78,4 +78,4 @@ For multiplayer bugs, please add whether it happened on client side, server side
 ---
 
 ### Example
-![Example of a issue report](images/issue_report/example_tester_issue_report.png)
+![Example of a issue report](images/issue_report/example_tester_issue_report.webp)

@@ -1,7 +1,7 @@
 # Road Map, Updates, Goals
 
 (Right-click → "Open in a new tab" to zoom in)
-![Last Road Map](images/road_map/last_road_map.png)
+![Last Road Map](images/road_map/last_road_map.webp)
 
 This roadmap outlines the different updates planned for the game **Macro Micro VR Service**.  
 You'll be able to vote on the different support platforms to determine which update will be developed first.

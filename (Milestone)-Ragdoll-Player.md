@@ -1,6 +1,6 @@
 # Ragdoll Player
 
-![Ragdoll Player](images/milestones/ragdoll_player/cobble_ragdoll.png)
+![Ragdoll Player](images/milestones/ragdoll_player/cobble_ragdoll.webp)
 
 The _Ragdoll Player_ is a voting option for a future update of Macro Micro VR Service.  
 This update will be available after the _Physical Interactions & Animations_ update and is expected to require **one month** of development.

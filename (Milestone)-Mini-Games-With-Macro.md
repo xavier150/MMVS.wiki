@@ -1,6 +1,6 @@
 # Mini Games With Macro
 
-![Mini Games With Macro](images/milestones/mini_games_with_macro/mini_games_with_macro.png)
+![Mini Games With Macro](images/milestones/mini_games_with_macro/mini_games_with_macro.webp)
 
 The _Mini Games With Macro_ is a voting option for a future update of Macro Micro VR Service.  
 

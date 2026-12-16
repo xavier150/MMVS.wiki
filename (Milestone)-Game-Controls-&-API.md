@@ -1,6 +1,6 @@
 # Game Controls & API
 
-![Game Controls & API](images/milestones/game_controls_api/game_controls_api.png)
+![Game Controls & API](images/milestones/game_controls_api/game_controls_api.webp)
 
 The __Game Controls & API__ is a voting option for a future update to Macro Micro VR Service.  
 This voting option is available since the release of _New Talas Animations_ and is expected to require **one month** of development.

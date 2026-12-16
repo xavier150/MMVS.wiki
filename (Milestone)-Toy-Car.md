@@ -1,6 +1,6 @@
 # Toy Car
 
-![Toy Car](images/milestones/toy_car/new_toy_car.png)
+![Toy Car](images/milestones/toy_car/new_toy_car.webp)
 
 The _Toy Car_ update is a voting option for a future update of Macro Micro VR Service.  
 This voting option is available and is expected to require **two months** of development.

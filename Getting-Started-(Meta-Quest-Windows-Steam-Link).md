@@ -5,7 +5,7 @@
 - Download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
 Be careful to download the Win64 game build, not a Linux build or the dedicated server.
 
-<img src="images/getting_started/downloads/download_win64_build.png" alt="Download Game Build Windows" width="80%" height="80%">
+<img src="images/getting_started/downloads/download_win64_build.webp" alt="Download Game Build Windows" width="80%" height="80%">
 
 - Extract the content of the Zip file.  
 The extracted content is the game folder. You can extract it to a folder of your choice, such as your Desktop.
@@ -22,7 +22,7 @@ The extracted content is the game folder. You can extract it to a folder of your
 - Start Steam on your PC and sign in.
 - Open Steam Link in the headset and follow the on-screen instructions to connect it to your PC.
 
-<img src="images/getting_started/meta_quest/steam_link_setup.png" alt="Steam Link Setup" width="80%" height="80%">
+<img src="images/getting_started/meta_quest/steam_link_setup.webp" alt="Steam Link Setup" width="80%" height="80%">
 
 See the [official Steam Link VR requirements and setup guide](https://help.steampowered.com/en/faqs/view/0E2C-406B-9135-38A4) for more details.
 
@@ -39,6 +39,6 @@ You can add `MacroMicroVrService.exe` as a "Non-Steam Game" in the Steam app.
 
 You can now launch the game directly from your Steam Library in the Non-Steam section.
 
-<img src="images/getting_started/steam_os/mmvs_in_steam_library.jpg" alt="MMVS in Steam Library" width="40%">
+<img src="images/getting_started/steam_os/mmvs_in_steam_library.webp" alt="MMVS in Steam Library" width="40%">
 
 Return to [Getting Started](Getting-Started)

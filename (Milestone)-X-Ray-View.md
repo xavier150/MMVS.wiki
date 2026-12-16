@@ -1,6 +1,6 @@
 # X-Ray View
 
-![X-Ray View](images/milestones/x_ray_view/cobble_in_shoe_xray.png)
+![X-Ray View](images/milestones/x_ray_view/cobble_in_shoe_xray.webp)
 
 The _X-Ray View_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _Talas Paws_ update and is expected to require **one month** of development.

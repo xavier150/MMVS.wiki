@@ -43,7 +43,7 @@ The engine-side installation has issues, so I install it in the project instead.
     In "Recent Unreal Engine Projects", "MacroMicroVrService" should appear. 
 - Click "Integrate Wwise in Project..." for MacroMicroVrService.
 
-<img width="50%" alt="Wwise Launcher Open Other" src="images/dev_notes/prepare_project/wwise_launcher_open_other.png" />
+<img width="50%" alt="Wwise Launcher Open Other" src="images/dev_notes/prepare_project/wwise_launcher_open_other.webp" />
 
 Now, set the following options:
 - **Integration Version**: All -> 2025.1 -> 2026.1.5.9357.4769
@@ -208,7 +208,7 @@ notepad $project_root/UnrealProject/Plugins/VaRest/VaRest.uplugin
 ```
 - And remove "Oculus" lines from the "PlatformAllowList" array for both VaRest and VaRestEditor.
 
-![Oculus lines to remove](images/dev_notes/prepare_project/varest_oculus_lines_to_remove.png)
+![Oculus lines to remove](images/dev_notes/prepare_project/varest_oculus_lines_to_remove.webp)
 
 ## Get Advanced Sessions Plugin (OLD: now use the auto setup)
 MMVS uses the Advanced Sessions plugin for Unreal Engine.
@@ -263,7 +263,7 @@ For the check "Visual Studio Integration Tool Status" it will fail.
 Still in Visual Studio, follow the steps below to build the project.
 * Set Development Editor, Win64, MacroMicroVrService
 
-![Prepare Project Windows](images/dev_notes/prepare_project_windows/prepare_project_windows.png)
+![Prepare Project Windows](images/dev_notes/prepare_project_windows/prepare_project_windows.webp)
 * Right Click Solution -> Build Solution  
     (This will also rebuild the new changes with Cesium, Wwise and source code edits)
 

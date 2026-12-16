@@ -7,7 +7,7 @@
 - On your PC, download the game from the [Game Site](https://www.bleuraven.fr/mmvs/download).  
 Be careful to download the Linux ARM64 game build, not the Linux x64 build, the Windows build, or the dedicated server.
 
-<img src="images/getting_started/downloads/download_linux_arm64_build.png" alt="Download Game Build Linux ARM64" width="80%" height="80%">
+<img src="images/getting_started/downloads/download_linux_arm64_build.webp" alt="Download Game Build Linux ARM64" width="80%" height="80%">
 
 - Extract the content of the Zip file.  
 The extracted content is the game folder. Remember where you extracted it; you will need this folder in the next steps.
@@ -29,7 +29,7 @@ The extracted content is the game folder. Remember where you extracted it; you w
   - **Runtime**: **Not specified**
 - Click **Upload** and wait for the transfer to finish. The game is about 10 GB, so this can take a while depending on your network.
 
-<img src="images/getting_started/steam_frame/steam_devkit_title_upload.png" alt="Steam Devkit Title Upload" width="80%" height="80%">
+<img src="images/getting_started/steam_frame/steam_devkit_title_upload.webp" alt="Steam Devkit Title Upload" width="80%" height="80%">
 
 ## Launch the game
 - Click **Start** in the SteamOS Devkit Client to launch the game on the headset.

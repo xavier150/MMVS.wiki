@@ -7,7 +7,7 @@ For other Platforms -> [Game Files and Saves](Game-Saves)
 - Press `Windows + R`, type `%LOCALAPPDATA%\MacroMicroVrService\Saved` and press Enter. This will open the folder.  
 - The full path will look like this: `C:\Users\[YourUserName]\AppData\Local\MacroMicroVrService\Saved`  
 
-![Save Location Screenshot](images/save_game/windows/windows_save_location_screenshot.png)
+![Save Location Screenshot](images/save_game/windows/windows_save_location_screenshot.webp)
 
 ## Folder info
 - Settings, Preferences, Character Customization, and User Options are stored in `Saved/SaveGames`

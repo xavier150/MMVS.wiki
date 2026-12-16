@@ -5,7 +5,7 @@ In Unreal Engine:
 - Build -> Map Check
 Check the potential issues and fix them before building the lighting.
 
-![Map Check](images/dev_notes/build_cpu_lightmass/map_check.png)
+![Map Check](images/dev_notes/build_cpu_lightmass/map_check.webp)
 
 ### Build the HLOD
 - Windows -> Hierarchical LOD Outliner
@@ -15,7 +15,7 @@ Check the potential issues and fix them before building the lighting.
     4. Build All
     5. Save
 
-![Build HLOD](images/dev_notes/build_cpu_lightmass/build_hlod.png)
+![Build HLOD](images/dev_notes/build_cpu_lightmass/build_hlod.webp)
 - Build -> Map Check
 - Play to check if you have HLOD issues on the screen.
 
@@ -28,7 +28,7 @@ Now check the light potential issues:
 - Windows -> Message Log
     - Lighting Results
 
-![Lighting Results](images/dev_notes/build_cpu_lightmass/lighting_results.png)
+![Lighting Results](images/dev_notes/build_cpu_lightmass/lighting_results.webp)
 
 ### Build the final lighting
 - Restart the build computers.

@@ -1,6 +1,6 @@
 # Talas Paws
 
-![Talas Paws](images/milestones/talas_paws/talas_paws.jpg)
+![Talas Paws](images/milestones/talas_paws/talas_paws.webp)
 
 The _Talas Paws_ is a voting option for a future update to Macro Micro VR Service.  
 This update focuses on expanding the gameplay and improving the visual quality of Talas’ paws.

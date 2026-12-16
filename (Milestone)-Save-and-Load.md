@@ -1,6 +1,6 @@
 # Save and Load
 
-![Save and Load](images/milestones/save_and_load/jump_in_blender.png)
+![Save and Load](images/milestones/save_and_load/jump_in_blender.webp)
 
 The _Save and Load_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _MMVS SDK_ update and is expected to require **three months** of development.  

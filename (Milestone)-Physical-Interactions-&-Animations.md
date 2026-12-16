@@ -1,6 +1,6 @@
 # Physical Interactions & Animations
 
-![Physical Interactions & Animations](images/milestones/physical_interactions_animations/physical_interactions_animations.jpg)
+![Physical Interactions & Animations](images/milestones/physical_interactions_animations/physical_interactions_animations.webp)
 
 The _Physical Interactions & Animations_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _MMVS SDK_ update and is expected to require **six months** of development.

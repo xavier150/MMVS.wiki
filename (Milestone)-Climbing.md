@@ -1,6 +1,6 @@
 # Climbing
 
-![Climbing](images/milestones/climbing/climbing.png)
+![Climbing](images/milestones/climbing/climbing.webp)
 
 The _Climbing_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _Light Parkour_ update and is expected to require **two months** of development.

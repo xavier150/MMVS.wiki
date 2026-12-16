@@ -1,6 +1,6 @@
 # MMVS SDK
 
-![MMVS SDK](images/milestones/mmvs_sdk/mmvs_sdk.jpg)
+![MMVS SDK](images/milestones/mmvs_sdk/mmvs_sdk.webp)
 
 The _MMVS SDK_ is a voting option for a future update to Macro Micro VR Service.  
 This update will be available after the _Game Controls & API_ update and is expected to require **three months** of development.

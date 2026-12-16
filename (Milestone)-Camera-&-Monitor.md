@@ -1,6 +1,6 @@
 # Camera & Monitor
 
-![Camera & Monitor](images/milestones/camera_monitor/camera_and_monitor.jpg)
+![Camera & Monitor](images/milestones/camera_monitor/camera_and_monitor.webp)
 
 The _Camera and Monitor_ update is a voting option for a future update of Macro Micro VR Service.  
 This voting option will be available after the _Toy Car_ update, and is expected to require **two months** of development.

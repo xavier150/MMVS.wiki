@@ -99,4 +99,4 @@ For multiplayer bugs, please add whether it happened on client side, server side
 ---
 
 ### Example
-![Example of a bug report](images/bug_report/example_bug_report.png)
+![Example of a bug report](images/bug_report/example_bug_report.webp)
