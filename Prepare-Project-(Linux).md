@@ -26,7 +26,8 @@ For Ubuntu/Debian and Arch Linux:
 mkdir -p "$project_root"
 cd "$project_root"
 svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
-svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
+svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/GameFeatures/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
+svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/Mods/MMVS_Add "$project_root/UnrealProject/Plugins/Mods/MMVS_Add"
 ```
 
 For SteamOS, run `svn` through the container:
@@ -34,7 +35,8 @@ For SteamOS, run `svn` through the container:
 mkdir -p "$project_root"
 cd "$project_root"
 distrobox enter mmvs-dev -- svn checkout svn://nastycore/MacroMicroVrService_v2/branches/dev "$project_root"
-distrobox enter mmvs-dev -- svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
+distrobox enter mmvs-dev -- svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/GameFeatures/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
+distrobox enter mmvs-dev -- svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/Mods/MMVS_Add "$project_root/UnrealProject/Plugins/Mods/MMVS_Add"
 ```
 
 
