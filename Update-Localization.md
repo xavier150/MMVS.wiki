@@ -5,13 +5,13 @@ Run the localization tool with the project configuration to download the latest 
 On Windows, using PowerShell:
 
 ```powershell
-py P:\github_repos\other_projects\UnrealLocalization\run_mmvs_localization.py export "M:\MMVS_ProjectFiles_v2\UnrealProject\Config\mmvs_localization.json"
+py P:\github_repos\other_projects\Unreal-Localization\run_mmvs_localization.py export "M:\MMVS_ProjectFiles_v2\UnrealProject\Config\mmvs_localization.json"
 ```
 
 On Linux, using Bash (replace the paths with your local locations):
 
 ```bash
-python3 /path/to/UnrealLocalization/run_mmvs_localization.py export "/path/to/UnrealProject/Config/mmvs_localization.json"
+python3 /path/to/Unreal-Localization/run_mmvs_localization.py export "/path/to/UnrealProject/Config/mmvs_localization.json"
 ```
 
 ### Import into Unreal Engine
