@@ -21,8 +21,9 @@ The modding files are not included in the main SVN repository because they are n
 
 Still in the console after checking out the main project:
 ```powershell
-svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/GameFeatures/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
+svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/MMVS_Add "$project_root/UnrealProject/Plugins/MMVS_Add"
 svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/Mods/MMVS_Add "$project_root/UnrealProject/Plugins/Mods/MMVS_Add"
+svn checkout svn://nastycore/MMVS_Additional/branches/dev/engine/Plugins/GameFeatures/MMVS_Add "$project_root/UnrealProject/Plugins/GameFeatures/MMVS_Add"
 ```
 
 ## Get Wwise
